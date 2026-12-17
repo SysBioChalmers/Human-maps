@@ -1,0 +1,23 @@
+# Lists the maps of a pull request that need a person, as one comment on the pull request, with the reusable workflow
+# of MetabolicAtlas/data-generation (maps/check_maps.py). The check only reports and never fails.
+
+name: Check maps
+
+on:
+  pull_request:
+    paths:
+      - "subsystem/**"
+      - "compartment/**"
+      - "subsystemSVG.tsv"
+      - "compartmentSVG.tsv"
+      - "README.md"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  check:
+    uses: MetabolicAtlas/data-generation/.github/workflows/check-maps.yml@main
+    with:
+      model: Human-GEM
