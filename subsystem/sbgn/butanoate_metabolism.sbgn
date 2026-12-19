@@ -286,38 +286,34 @@
       <bbox x="820.1" y="898.2" w="60.0" h="30.0"/>
     </glyph>
     <glyph class="macromolecule" id="gene10">
-      <label text="LDHAL6A"/>
-      <bbox x="820.1" y="928.2" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene11">
       <label text="AACS"/>
       <bbox x="450.5" y="923.2" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene12" compartmentRef="comp1">
+    <glyph class="macromolecule" id="gene11" compartmentRef="comp1">
       <label text="ECHDC2"/>
       <bbox x="2035.6" y="869.0" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene13">
+    <glyph class="macromolecule" id="gene12">
       <label text="MDH2"/>
       <bbox x="462.0" y="1785.4" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene14" compartmentRef="comp1">
+    <glyph class="macromolecule" id="gene13" compartmentRef="comp1">
       <label text="D2HGDH"/>
       <bbox x="2750.1" y="849.0" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene15">
+    <glyph class="macromolecule" id="gene14">
       <label text="MDH1"/>
       <bbox x="1050.0" y="1866.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene16">
+    <glyph class="macromolecule" id="gene15">
       <label text="LDHA"/>
       <bbox x="1110.0" y="1866.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene17">
+    <glyph class="macromolecule" id="gene16">
       <label text="GPT"/>
       <bbox x="966.3" y="1226.0" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene18" compartmentRef="comp1">
+    <glyph class="macromolecule" id="gene17" compartmentRef="comp1">
       <label text="ADHFE1"/>
       <bbox x="2359.4" y="1054.7" w="60.0" h="30.0"/>
     </glyph>
@@ -530,7 +526,7 @@
       <start x="941.5" y="968.2"/>
       <end x="1019.3" y="1066.4"/>
     </arc>
-    <arc class="catalysis" id="process_MAR05351_e0" source="gene10" target="process_MAR05351">
+    <arc class="catalysis" id="process_MAR05351_e0" source="gene9" target="process_MAR05351">
       <start x="850.1" y="943.2"/>
       <end x="940.1" y="943.2"/>
     </arc>
@@ -558,7 +554,7 @@
       <start x="570.2" y="963.2"/>
       <end x="649.7" y="1061.4"/>
     </arc>
-    <arc class="catalysis" id="process_MAR01436_e0" source="gene11" target="process_MAR01436">
+    <arc class="catalysis" id="process_MAR01436_e0" source="gene10" target="process_MAR01436">
       <start x="480.5" y="938.2"/>
       <end x="570.5" y="938.2"/>
     </arc>
@@ -598,7 +594,7 @@
       <start x="2040.8" y="805.8"/>
       <end x="1989.7" y="733.2"/>
     </arc>
-    <arc class="catalysis" id="process_MAR07709_e0" source="gene12" target="process_MAR07709">
+    <arc class="catalysis" id="process_MAR07709_e0" source="gene11" target="process_MAR07709">
       <start x="2065.6" y="884.0"/>
       <end x="2065.6" y="809.0"/>
     </arc>
@@ -624,7 +620,7 @@
       <start x="313.0" y="1715.4"/>
       <end x="258.4" y="1705.8"/>
     </arc>
-    <arc class="catalysis" id="process_MAR20205_e0" source="gene13" target="process_MAR20205">
+    <arc class="catalysis" id="process_MAR20205_e0" source="gene12" target="process_MAR20205">
       <start x="462.0" y="1785.4"/>
       <end x="334.5" y="1747.9"/>
     </arc>
@@ -644,7 +640,7 @@
       <start x="2805.1" y="934.0"/>
       <end x="2814.7" y="987.6"/>
     </arc>
-    <arc class="catalysis" id="process_MAR20204_e0" source="gene14" target="process_MAR20204">
+    <arc class="catalysis" id="process_MAR20204_e0" source="gene13" target="process_MAR20204">
       <start x="2780.1" y="879.0"/>
       <end x="2780.1" y="904.0"/>
     </arc>
@@ -668,7 +664,7 @@
       <start x="1135.0" y="1951.6"/>
       <end x="1144.6" y="2005.3"/>
     </arc>
-    <arc class="catalysis" id="process_MAR20206_e0" source="gene15" target="process_MAR20206">
+    <arc class="catalysis" id="process_MAR20206_e0" source="gene14" target="process_MAR20206">
       <start x="1110.0" y="1896.7"/>
       <end x="1110.0" y="1921.7"/>
     </arc>
@@ -691,7 +687,7 @@
       <start x="1030.6" y="1349.7"/>
       <end x="1107.4" y="1547.0"/>
     </arc>
-    <arc class="catalysis" id="process_MAR06970_e0" source="gene17" target="process_MAR06970">
+    <arc class="catalysis" id="process_MAR06970_e0" source="gene16" target="process_MAR06970">
       <start x="1026.3" y="1256.0"/>
       <end x="1028.9" y="1351.0"/>
     </arc>
@@ -713,7 +709,7 @@
       <next x="2570.1" y="1012.5"/>
       <end x="2570.1" y="956.0"/>
     </arc>
-    <arc class="catalysis" id="process_MAR20013_e0" source="gene18" target="process_MAR20013">
+    <arc class="catalysis" id="process_MAR20013_e0" source="gene17" target="process_MAR20013">
       <start x="2359.4" y="1054.7"/>
       <end x="2333.8" y="1025.8"/>
     </arc>

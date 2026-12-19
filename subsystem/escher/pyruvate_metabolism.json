@@ -1,19 +1,19 @@
 [
  {
-  "map_name": "Pyruvate metabolism (Human-GEM 2.1.1)",
+  "map_name": "Pyruvate metabolism (Human-GEM 2.2.0)",
   "map_id": "pyruvate_metabolism",
-  "map_description": "Pyruvate metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Pyruvate metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
  {
   "reactions": {
    "149": {
-    "name": "propane-1,2-diol oxidation",
+    "name": "propane-1,2-diol oxidation to D-lactaldehyde",
     "bigg_id": "MAR08507",
     "reversibility": false,
-    "label_x": 524.1,
-    "label_y": 2565.6,
+    "label_x": 383.2,
+    "label_y": 2678.6,
     "gene_reaction_rule": "ENSG00000147576 or ENSG00000172955 or ENSG00000180011 or ENSG00000187758 or ENSG00000196344 or ENSG00000197894 or ENSG00000198099 or ENSG00000248144",
     "genes": [
      {
@@ -26,7 +26,7 @@
      },
      {
       "bigg_id": "ENSG00000180011",
-      "name": "ZADH2"
+      "name": "PTGR3"
      },
      {
       "bigg_id": "ENSG00000187758",
@@ -205,7 +205,7 @@
     }
    },
    "169": {
-    "name": "propane-1,2-diol oxidation",
+    "name": "propane-1,2-diol oxidation to lactaldehyde",
     "bigg_id": "MAR08508",
     "reversibility": false,
     "label_x": 999.7,
@@ -222,7 +222,7 @@
      },
      {
       "bigg_id": "ENSG00000180011",
-      "name": "ZADH2"
+      "name": "PTGR3"
      },
      {
       "bigg_id": "ENSG00000187758",
@@ -1454,8 +1454,8 @@
     "name": "aldose reductase (hydroxyacetone)",
     "bigg_id": "MAR08500",
     "reversibility": false,
-    "label_x": 1013.8,
-    "label_y": 2691.3,
+    "label_x": 999.7,
+    "label_y": 2473.2,
     "gene_reaction_rule": "ENSG00000053371 or ENSG00000085662 or ENSG00000117448",
     "genes": [
      {
@@ -1734,15 +1734,11 @@
     "reversibility": true,
     "label_x": 3387.9,
     "label_y": 1362.8,
-    "gene_reaction_rule": "ENSG00000111716 or ENSG00000171989",
+    "gene_reaction_rule": "ENSG00000111716",
     "genes": [
      {
       "bigg_id": "ENSG00000111716",
       "name": "LDHB"
-     },
-     {
-      "bigg_id": "ENSG00000171989",
-      "name": "LDHAL6B"
      }
     ],
     "metabolites": [
@@ -2524,8 +2520,8 @@
     "name": "cytochrome P450 (acetone)",
     "bigg_id": "MAR08498",
     "reversibility": false,
-    "label_x": 1013.8,
-    "label_y": 2491.3,
+    "label_x": 1059.7,
+    "label_y": 2423.2,
     "gene_reaction_rule": "ENSG00000130649",
     "genes": [
      {
@@ -2882,7 +2878,7 @@
     "reversibility": true,
     "label_x": 1418.5,
     "label_y": 905.5,
-    "gene_reaction_rule": "ENSG00000111716 or ENSG00000134333 or ENSG00000166796 or ENSG00000166800 or ENSG00000171989",
+    "gene_reaction_rule": "ENSG00000111716 or ENSG00000134333 or ENSG00000166796 or ENSG00000166800",
     "genes": [
      {
       "bigg_id": "ENSG00000111716",
@@ -2899,10 +2895,6 @@
      {
       "bigg_id": "ENSG00000166800",
       "name": "LDHAL6A"
-     },
-     {
-      "bigg_id": "ENSG00000171989",
-      "name": "LDHAL6B"
      }
     ],
     "metabolites": [

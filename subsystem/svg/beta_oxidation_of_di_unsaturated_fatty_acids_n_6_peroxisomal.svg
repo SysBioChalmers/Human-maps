@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" baseProfile="tiny" width="4128.5" height="2262.8" version="1.2" data-modelname="humanGEM" data-modelversion="2.1.1">
+<svg xmlns="http://www.w3.org/2000/svg" baseProfile="tiny" width="4128.5" height="2262.8" version="1.2" data-modelname="humanGEM" data-modelversion="2.2.0">
   <metadata>
     <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
       <rdf:Description about="license" dc:description="Copyright Department of Biology and Biological Engineering, Chalmers University of Technology. This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. Obtained from https://metabolicatlas.org" cc:license="http://creativecommons.org/licenses/by-sa/4.0/"/>
@@ -38,7 +38,7 @@
     <path class="fe MAR03305" d="M1531.8 882.5L1368.9 882.5M1411.7 806.6L1352.4 866.0M1302.9 882.5L1115.2 882.5M1319.4 866.0L1260.0 806.6"/>
     <path class="fe MAR03320" d="M2334.9 1653.1L2275.2 1714.0M2478.4 1730.6L2291.9 1730.6M2225.9 1730.6L2060.9 1730.6M2242.5 1714.0L2182.9 1653.1"/>
     <path class="fe MAR03310" d="M1254.6 1227.4L1313.9 1286.7M1110.6 1303.2L1297.4 1303.2M1346.9 1286.7L1406.3 1227.4M1363.4 1303.2L1529.4 1303.2"/>
-    <path class="fe MAR03321" d="M1994.9 1730.6L1832.0 1730.6M1766.0 1730.6L1595.4 1730.6M1782.5 1714.1L1723.2 1654.8"/>
+    <path class="fe MAR03321" d="M1994.9 1730.6L1832.0 1730.6M1766.0 1730.6L1595.4 1730.6M1782.5 1714.1L1723.2 1654.8M1860.1 1752.8L1821.0 1738.6"/>
     <path class="fe MAR02810" d="M1595.4 1303.2L1766.0 1303.2M1832.0 1303.2L1994.9 1303.2M1737.9 1325.4L1777.0 1311.2M1749.2 1261.4L1782.7 1289.5"/>
     <path class="fe MAR03312" d="M2060.9 1303.2L2225.9 1303.2M2183.0 1227.4L2242.4 1286.7M2291.9 1303.2L2478.4 1303.2"/>
     <path class="fe MAR03323" d="M564.4 1730.6L773.2 1730.6M839.2 1730.6L1044.6 1730.6"/>
@@ -420,12 +420,11 @@
       </text><text y="16">
         decadienoyl-CoA
       </text></g></g>
-    <g class="met MAM02039x MAR03321" transform="matrix(1,0,0,1,1709.0,1640.6)">
+    <g class="met MAM01803x MAR03321" transform="matrix(1,0,0,1,1709.0,1640.6)">
       <circle class="shape" r="7" fill="#222"/>
-      <text class="lbl" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="-29.7" y="6">
-        H+
-      </text>
-    </g>
+      <text class="lbl" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="end" x="-12" y="6">
+        FADH2
+      </text></g>
     <g class="met MAM03030x MAR02810 MAR03312" transform="matrix(1,0,0,1,2027.9,1303.2)">
       <ellipse class="shape" rx="30" ry="20" fill="#9df" stroke="#333"/>
       <g class="lbl" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">
@@ -551,39 +550,15 @@
         EHHADH
       </text>
     </g>
-    <g class="enz ENSG00000084754 MAR03302">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2200.6,942.5)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2200.6,942.5)">
-        HADHA
-      </text>
-    </g>
-    <g class="enz ENSG00000198721 MAR03302">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2260.6,942.5)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2260.6,942.5)">
-        ECI2
-      </text>
-    </g>
-    <g class="enz ENSG00000167969 MAR03302">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2320.6,942.5)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2320.6,942.5)">
-        ECI1
-      </text>
-    </g>
     <g class="enz ENSG00000113790 MAR03314">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2675.5,1363.2)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2675.5,1363.2)">
         EHHADH
       </text>
     </g>
-    <g class="enz ENSG00000060971 MAR03314">
+    <g class="enz ENSG00000133835 MAR03314">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2735.5,1363.2)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2735.5,1363.2)">
-        ACAA1
-      </text>
-    </g>
-    <g class="enz ENSG00000133835 MAR03314">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2795.5,1363.2)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2795.5,1363.2)">
         HSD17B4
       </text>
     </g>
@@ -599,15 +574,9 @@
         EHHADH
       </text>
     </g>
-    <g class="enz ENSG00000060971 MAR03304">
+    <g class="enz ENSG00000133835 MAR03304">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1773.3,942.5)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1773.3,942.5)">
-        ACAA1
-      </text>
-    </g>
-    <g class="enz ENSG00000133835 MAR03304">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1833.3,942.5)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1833.3,942.5)">
         HSD17B4
       </text>
     </g>
@@ -617,22 +586,10 @@
         EHHADH
       </text>
     </g>
-    <g class="enz ENSG00000084754 MAR03316">
+    <g class="enz ENSG00000198721 MAR03316">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,3442.6,1494.8)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,3442.6,1494.8)">
-        HADHA
-      </text>
-    </g>
-    <g class="enz ENSG00000198721 MAR03316">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,3442.6,1524.8)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,3442.6,1524.8)">
         ECI2
-      </text>
-    </g>
-    <g class="enz ENSG00000167969 MAR03316">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,3442.6,1554.8)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,3442.6,1554.8)">
-        ECI1
       </text>
     </g>
     <g class="enz ENSG00000060971 MAR03305">
@@ -641,34 +598,16 @@
         ACAA1
       </text>
     </g>
-    <g class="enz ENSG00000167306 MAR03305">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1335.9,942.5)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1335.9,942.5)">
-        MYO5B
-      </text>
-    </g>
     <g class="enz ENSG00000060971 MAR03320">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2198.9,1788.9)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2198.9,1788.9)">
         ACAA1
       </text>
     </g>
-    <g class="enz ENSG00000167306 MAR03320">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2258.9,1788.9)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2258.9,1788.9)">
-        MYO5B
-      </text>
-    </g>
     <g class="enz ENSG00000060971 MAR03310">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1270.4,1363.2)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1270.4,1363.2)">
         ACAA1
-      </text>
-    </g>
-    <g class="enz ENSG00000167306 MAR03310">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1330.4,1363.2)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1330.4,1363.2)">
-        MYO5B
       </text>
     </g>
     <g class="enz ENSG00000087008 MAR03321">
@@ -701,46 +640,16 @@
         EHHADH
       </text>
     </g>
-    <g class="enz ENSG00000084754 MAR03312">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2198.9,1363.2)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2198.9,1363.2)">
-        HADHA
-      </text>
-    </g>
-    <g class="enz ENSG00000198721 MAR03312">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2258.9,1363.2)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2258.9,1363.2)">
-        ECI2
-      </text>
-    </g>
-    <g class="enz ENSG00000167969 MAR03312">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2318.9,1363.2)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2318.9,1363.2)">
-        ECI1
-      </text>
-    </g>
     <g class="enz ENSG00000113790 MAR03323">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,686.2,1793.7)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,686.2,1793.7)">
         EHHADH
       </text>
     </g>
-    <g class="enz ENSG00000084754 MAR03323">
+    <g class="enz ENSG00000198721 MAR03323">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,746.2,1793.7)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,746.2,1793.7)">
-        HADHA
-      </text>
-    </g>
-    <g class="enz ENSG00000198721 MAR03323">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,806.2,1793.7)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,806.2,1793.7)">
         ECI2
-      </text>
-    </g>
-    <g class="enz ENSG00000167969 MAR03323">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,866.2,1793.7)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,866.2,1793.7)">
-        ECI1
       </text>
     </g>
     <g class="enz ENSG00000087008 MAR02804">
@@ -761,24 +670,6 @@
         EHHADH
       </text>
     </g>
-    <g class="enz ENSG00000084754 MAR03317">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,3234.9,1794.1)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,3234.9,1794.1)">
-        HADHA
-      </text>
-    </g>
-    <g class="enz ENSG00000198721 MAR03317">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,3294.9,1794.1)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,3294.9,1794.1)">
-        ECI2
-      </text>
-    </g>
-    <g class="enz ENSG00000167969 MAR03317">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,3354.9,1794.1)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,3354.9,1794.1)">
-        ECI1
-      </text>
-    </g>
     <g class="enz ENSG00000087008 MAR02808">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,752.4,942.5)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,752.4,942.5)">
@@ -797,39 +688,15 @@
         EHHADH
       </text>
     </g>
-    <g class="enz ENSG00000084754 MAR03307">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,411.4,1118.8)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,411.4,1118.8)">
-        HADHA
-      </text>
-    </g>
-    <g class="enz ENSG00000198721 MAR03307">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,411.4,1088.8)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,411.4,1088.8)">
-        ECI2
-      </text>
-    </g>
-    <g class="enz ENSG00000167969 MAR03307">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,411.4,1028.8)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,411.4,1028.8)">
-        ECI1
-      </text>
-    </g>
     <g class="enz ENSG00000113790 MAR03319">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2675.5,1790.6)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2675.5,1790.6)">
         EHHADH
       </text>
     </g>
-    <g class="enz ENSG00000060971 MAR03319">
+    <g class="enz ENSG00000133835 MAR03319">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2735.5,1790.6)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2735.5,1790.6)">
-        ACAA1
-      </text>
-    </g>
-    <g class="enz ENSG00000133835 MAR03319">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2795.5,1790.6)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2795.5,1790.6)">
         HSD17B4
       </text>
     </g>
@@ -839,15 +706,9 @@
         EHHADH
       </text>
     </g>
-    <g class="enz ENSG00000060971 MAR03309">
+    <g class="enz ENSG00000133835 MAR03309">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,776.2,1363.2)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,776.2,1363.2)">
-        ACAA1
-      </text>
-    </g>
-    <g class="enz ENSG00000133835 MAR03309">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,836.2,1363.2)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,836.2,1363.2)">
         HSD17B4
       </text>
     </g>
@@ -882,6 +743,9 @@
         NADP+
       </text></g>
     <g class="enz ENSG00000242612 MAR04974"><path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1241.5,1785.6)"/><text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1241.5,1785.6)">DECR2</text></g>
+    <g class="met MAM01802x MAR03321" transform="matrix(1,0,0,1,1869.5,1756.3)"><circle class="shape" r="7" fill="#222"/><text class="lbl" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="start" x="12" y="6">
+        FAD
+      </text></g>
   </g>
   <g id="license" transform="translate(0.5,49.8)">
     <path d="M3.408.476l113.354.202c1.584 0 3-.235 3 3.16l-.14 37.33H.547V3.7C.547 2.026.71.476 3.407.476z" fill="#aab2ab" transform="matrix(1.5,0,0,1.5,3933.0,2138.0)"/>

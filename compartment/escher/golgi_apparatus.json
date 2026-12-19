@@ -1,24 +1,24 @@
 [
  {
-  "map_name": "Golgi apparatus (Human-GEM 2.1.1)",
+  "map_name": "Golgi apparatus (Human-GEM 2.2.0)",
   "map_id": "golgi_apparatus",
-  "map_description": "Golgi apparatus: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Golgi apparatus: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
  {
   "reactions": {
    "1214": {
-    "name": "solute carrier (acetyl-CoA)",
+    "name": "GT3 9-O-acetylation",
     "bigg_id": "MAR08228",
     "reversibility": false,
-    "label_x": 7195.8,
-    "label_y": 1220.6,
-    "gene_reaction_rule": "ENSG00000169359",
+    "label_x": 7149.9,
+    "label_y": 1198.6,
+    "gene_reaction_rule": "ENSG00000127995",
     "genes": [
      {
-      "bigg_id": "ENSG00000169359",
-      "name": "SLC33A1"
+      "bigg_id": "ENSG00000127995",
+      "name": "CASD1"
      }
     ],
     "metabolites": [
@@ -85,16 +85,16 @@
     }
    },
    "1224": {
-    "name": "solute carrier (acetyl-CoA)",
+    "name": "GD3 9-O-acetylation",
     "bigg_id": "MAR08226",
     "reversibility": false,
-    "label_x": 6595.8,
-    "label_y": 1070.6,
-    "gene_reaction_rule": "ENSG00000169359",
+    "label_x": 6549.9,
+    "label_y": 1075.1,
+    "gene_reaction_rule": "ENSG00000127995",
     "genes": [
      {
-      "bigg_id": "ENSG00000169359",
-      "name": "SLC33A1"
+      "bigg_id": "ENSG00000127995",
+      "name": "CASD1"
      }
     ],
     "metabolites": [
@@ -155,11 +155,11 @@
     }
    },
    "1235": {
-    "name": "chondroitin sulfate C (GalNAc6S-GlcA)... sulfation",
+    "name": "chondroitin sulfate C (GalNAc6S-GlcA) and D (GlcNAc6S-GlcA2S), precursor 1 sulfation",
     "bigg_id": "MAR07490",
     "reversibility": false,
     "label_x": 6501.1,
-    "label_y": 6416.6,
+    "label_y": 6506.6,
     "gene_reaction_rule": "",
     "genes": [],
     "metabolites": [
@@ -234,7 +234,7 @@
     "bigg_id": "MAR07491",
     "reversibility": false,
     "label_x": 6101.1,
-    "label_y": 6670.1,
+    "label_y": 6426.6,
     "gene_reaction_rule": "ENSG00000136213 or ENSG00000169105 or ENSG00000171310 or ENSG00000180767",
     "genes": [
      {
@@ -494,7 +494,7 @@
     }
    },
    "1279": {
-    "name": "carbohydrate sulfotransferase",
+    "name": "carbohydrate sulfotransferase (chondroitin sulfate A (GalNAc4S-GlcA) and B (IdoA2S-GalNAc4S), precursor 3)",
     "bigg_id": "MAR07498",
     "reversibility": false,
     "label_x": 7057.0,
@@ -592,11 +592,11 @@
     }
    },
    "1287": {
-    "name": "transport of chondroitin sulfate A... (extracellular to Golgi apparatus)",
+    "name": "transport of chondroitin sulfate A (GalNAc4S-GlcA) proteoglycan (Golgi apparatus to extracellular)",
     "bigg_id": "MAR07499",
     "reversibility": false,
     "label_x": 7553.2,
-    "label_y": 7475.1,
+    "label_y": 7505.1,
     "gene_reaction_rule": "",
     "genes": [],
     "metabolites": [
@@ -687,11 +687,11 @@
     }
    },
    "1306": {
-    "name": "N-acetylgalactosaminyl-proteoglycan 3-beta-glucuronosyltransferase",
+    "name": "N-acetylgalactosaminyl-proteoglycan 3-beta-glucuronosyltransferase (chondroitin sulfate A (GalNAc4S-GlcA) and B (IdoA2S-GalNAc4S), precursor 2)",
     "bigg_id": "MAR07496",
     "reversibility": false,
-    "label_x": 6701.1,
-    "label_y": 7009.1,
+    "label_x": 6627.0,
+    "label_y": 7219.6,
     "gene_reaction_rule": "ENSG00000123989 or ENSG00000131873 or ENSG00000147408 or ENSG00000169826 or ENSG00000198108",
     "genes": [
      {
@@ -783,11 +783,11 @@
     }
    },
    "1314": {
-    "name": "chondroitin sulfate A... to chondroitin sulfate B... conversion",
+    "name": "chondroitin sulfate A (GalNAc4S-GlcA) and B (IdoA2S-GalNAc4S), precursor 3 to chondroitin sulfate B (IdoA2S-GalNAc4S), precursor 4 conversion",
     "bigg_id": "MAR07497",
     "reversibility": false,
     "label_x": 7101.1,
-    "label_y": 7222.6,
+    "label_y": 7252.6,
     "gene_reaction_rule": "",
     "genes": [],
     "metabolites": [
@@ -828,11 +828,11 @@
     }
    },
    "1325": {
-    "name": "N-acetylgalactosaminyl-proteoglycan 3-beta-glucuronosyltransferase",
+    "name": "N-acetylgalactosaminyl-proteoglycan 3-beta-glucuronosyltransferase (chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 3)",
     "bigg_id": "MAR07494",
     "reversibility": false,
     "label_x": 7101.1,
-    "label_y": 6887.6,
+    "label_y": 6609.1,
     "gene_reaction_rule": "ENSG00000123989 or ENSG00000131873 or ENSG00000147408 or ENSG00000169826 or ENSG00000198108",
     "genes": [
      {
@@ -924,7 +924,7 @@
     }
    },
    "1336": {
-    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase (galactosylgloboside)",
+    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase (galactosylgloboside to fucosyl-galactosylgloboside)",
     "bigg_id": "MAR08221",
     "reversibility": false,
     "label_x": 6953.5,
@@ -1008,7 +1008,7 @@
     }
    },
    "1347": {
-    "name": "chondroitin sulfate A to chondroitin sulfate A (GalNAc4S-GlcA)... conversion",
+    "name": "chondroitin sulfate A to chondroitin sulfate A (GalNAc4S-GlcA), B (IdoA2S-GalNAc4S), and E (GalNAc4,6diS-GlcA), precursor 1 conversion",
     "bigg_id": "MAR07495",
     "reversibility": false,
     "label_x": 6301.1,
@@ -1106,11 +1106,11 @@
     }
    },
    "1358": {
-    "name": "carbohydrate sulfotransferase",
+    "name": "carbohydrate sulfotransferase (chondroitin sulfate A (GalNAc4S-GlcA), B (IdoA2S-GalNAc4S), and E (GalNAc4,6diS-GlcA), precursor 1)",
     "bigg_id": "MAR07492",
     "reversibility": false,
-    "label_x": 6345.8,
-    "label_y": 6676.0,
+    "label_x": 6301.1,
+    "label_y": 6887.6,
     "gene_reaction_rule": "ENSG00000147119",
     "genes": [
      {
@@ -1742,7 +1742,7 @@
     }
    },
    "1444": {
-    "name": "transport of cholesterol (cytosol to Golgi apparatus)",
+    "name": "transport of cholesterol (Golgi apparatus to cytosol)",
     "bigg_id": "MAR08661",
     "reversibility": false,
     "label_x": 587.4,
@@ -2232,7 +2232,7 @@
     }
    },
    "1492": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 24)",
     "bigg_id": "MAR07359",
     "reversibility": false,
     "label_x": 5399.9,
@@ -2332,7 +2332,7 @@
     }
    },
    "1503": {
-    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (sialyl-3-paragloboside)",
     "bigg_id": "MAR08327",
     "reversibility": false,
     "label_x": 4899.9,
@@ -2506,7 +2506,7 @@
     }
    },
    "1525": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate II (core 4-linked), biosynthesis, precursor 7)",
     "bigg_id": "MAR07478",
     "reversibility": false,
     "label_x": 4999.9,
@@ -2606,7 +2606,7 @@
     }
    },
    "1536": {
-    "name": "ST3 beta-galactoside alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST3 beta-galactoside alpha-2,3-sialyltransferase (lactoneotetraosylceramide)",
     "bigg_id": "MAR08325",
     "reversibility": false,
     "label_x": 5213.8,
@@ -2796,11 +2796,11 @@
     }
    },
    "1558": {
-    "name": "carbohydrate sulfotransferase",
+    "name": "carbohydrate sulfotransferase (keratan sulfate II (core 4-linked), biosynthesis, precursor 8)",
     "bigg_id": "MAR07479",
     "reversibility": false,
-    "label_x": 5355.8,
-    "label_y": 5220.6,
+    "label_x": 5399.9,
+    "label_y": 5010.1,
     "gene_reaction_rule": "ENSG00000140835 or ENSG00000175040 or ENSG00000183196",
     "genes": [
      {
@@ -2884,7 +2884,7 @@
     }
    },
    "1569": {
-    "name": "fucosyltransferase (GDP-L-fucose)",
+    "name": "fucosyltransferase (sialyl-3-paragloboside)",
     "bigg_id": "MAR08326",
     "reversibility": false,
     "label_x": 4899.9,
@@ -3056,7 +3056,7 @@
     }
    },
    "1591": {
-    "name": "carbohydrate sulfotransferase",
+    "name": "carbohydrate sulfotransferase (keratan sulfate II (core 4-linked), biosynthesis, precursor 5)",
     "bigg_id": "MAR07476",
     "reversibility": false,
     "label_x": 4199.9,
@@ -3144,7 +3144,7 @@
     }
    },
    "1602": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 21)",
     "bigg_id": "MAR07356",
     "reversibility": false,
     "label_x": 4985.8,
@@ -3244,11 +3244,11 @@
     }
    },
    "1613": {
-    "name": "beta-1,4-galactosyltransferase",
+    "name": "beta-1,4-galactosyltransferase (keratan sulfate II (core 4-linked), biosynthesis, precursor 6)",
     "bigg_id": "MAR07477",
     "reversibility": false,
-    "label_x": 4577.4,
-    "label_y": 5070.6,
+    "label_x": 4621.5,
+    "label_y": 5010.1,
     "gene_reaction_rule": "ENSG00000086062 or ENSG00000117411 or ENSG00000158470 or ENSG00000158850",
     "genes": [
      {
@@ -3336,11 +3336,11 @@
     }
    },
    "1624": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 18)",
     "bigg_id": "MAR07353",
     "reversibility": false,
     "label_x": 3799.9,
-    "label_y": 6210.1,
+    "label_y": 6488.6,
     "gene_reaction_rule": "ENSG00000156966 or ENSG00000170340 or ENSG00000174684 or ENSG00000176383 or ENSG00000177191 or ENSG00000179913",
     "genes": [
      {
@@ -3436,7 +3436,7 @@
     }
    },
    "1635": {
-    "name": "beta-1,4-galactosyltransferase",
+    "name": "beta-1,4-galactosyltransferase (keratan sulfate II (core 4-linked), biosynthesis, precursor 3)",
     "bigg_id": "MAR07474",
     "reversibility": false,
     "label_x": 3399.9,
@@ -3532,7 +3532,7 @@
     "bigg_id": "MAR07354",
     "reversibility": false,
     "label_x": 4199.9,
-    "label_y": 6488.6,
+    "label_y": 6210.1,
     "gene_reaction_rule": "ENSG00000140835 or ENSG00000175040 or ENSG00000183196",
     "genes": [
      {
@@ -3616,11 +3616,11 @@
     }
    },
    "1657": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate II (core 4-linked), biosynthesis, precursor 4)",
     "bigg_id": "MAR07475",
     "reversibility": false,
-    "label_x": 3785.8,
-    "label_y": 4995.6,
+    "label_x": 3799.9,
+    "label_y": 5288.6,
     "gene_reaction_rule": "ENSG00000156966 or ENSG00000170340 or ENSG00000174684 or ENSG00000176383 or ENSG00000177191 or ENSG00000179913",
     "genes": [
      {
@@ -3716,11 +3716,11 @@
     }
    },
    "1668": {
-    "name": "fucosyltransferase (GDP-L-fucose)",
+    "name": "fucosyltransferase (lactoneotetraosylceramide)",
     "bigg_id": "MAR08322",
     "reversibility": false,
     "label_x": 5699.9,
-    "label_y": 1823.6,
+    "label_y": 1610.1,
     "gene_reaction_rule": "ENSG00000172461",
     "genes": [
      {
@@ -3806,7 +3806,7 @@
     "bigg_id": "MAR07351",
     "reversibility": false,
     "label_x": 2999.9,
-    "label_y": 6488.6,
+    "label_y": 6210.1,
     "gene_reaction_rule": "ENSG00000140835 or ENSG00000175040 or ENSG00000183196",
     "genes": [
      {
@@ -3890,7 +3890,7 @@
     }
    },
    "1690": {
-    "name": "beta-galactoside alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "beta-galactoside alpha-2,3-sialyltransferase (keratan sulfate II (core 4-linked), biosynthesis, precursor 1)",
     "bigg_id": "MAR07472",
     "reversibility": false,
     "label_x": 2713.8,
@@ -3994,7 +3994,7 @@
     "bigg_id": "MAR07352",
     "reversibility": false,
     "label_x": 3399.9,
-    "label_y": 6210.1,
+    "label_y": 6488.6,
     "gene_reaction_rule": "ENSG00000086062 or ENSG00000117411 or ENSG00000158470 or ENSG00000158850",
     "genes": [
      {
@@ -4082,7 +4082,7 @@
     }
    },
    "1712": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate II (core 4-linked), biosynthesis, precursor 2)",
     "bigg_id": "MAR07473",
     "reversibility": false,
     "label_x": 2985.8,
@@ -4182,7 +4182,7 @@
     }
    },
    "1723": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 15)",
     "bigg_id": "MAR07350",
     "reversibility": false,
     "label_x": 2745.4,
@@ -4442,7 +4442,7 @@
     }
    },
    "1753": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 33)",
     "bigg_id": "MAR07368",
     "reversibility": false,
     "label_x": 3399.9,
@@ -4630,7 +4630,7 @@
     }
    },
    "1775": {
-    "name": "ST3 beta-galactoside alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST3 beta-galactoside alpha-2,3-sialyltransferase (nLc6Cer)",
     "bigg_id": "MAR08337",
     "reversibility": false,
     "label_x": 3499.9,
@@ -4882,11 +4882,11 @@
     }
    },
    "1807": {
-    "name": "beta-1,4-galactosyltransferase",
+    "name": "beta-1,4-galactosyltransferase (keratan sulfate II (core 4-linked), biosynthesis, precursor 9)",
     "bigg_id": "MAR07480",
     "reversibility": false,
-    "label_x": 5799.9,
-    "label_y": 5488.6,
+    "label_x": 5935.8,
+    "label_y": 5300.6,
     "gene_reaction_rule": "ENSG00000086062 or ENSG00000117411 or ENSG00000158470 or ENSG00000158850",
     "genes": [
      {
@@ -5086,7 +5086,7 @@
     }
    },
    "1829": {
-    "name": "fucosyltransferase (GDP-L-fucose)",
+    "name": "fucosyltransferase (nLc6Cer to III3Fuc-nLc6Cer)",
     "bigg_id": "MAR08334",
     "reversibility": false,
     "label_x": 2945.8,
@@ -5425,7 +5425,7 @@
     }
    },
    "1873": {
-    "name": "fucosyltransferase (GDP-L-fucose)",
+    "name": "fucosyltransferase (nLc6Cer to V3Fuc-nLc6Cer)",
     "bigg_id": "MAR08332",
     "reversibility": false,
     "label_x": 1431.3,
@@ -5585,7 +5585,7 @@
     }
    },
    "1895": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 30)",
     "bigg_id": "MAR07365",
     "reversibility": false,
     "label_x": 2999.9,
@@ -5685,7 +5685,7 @@
     }
    },
    "1906": {
-    "name": "fucosyltransferase (GDP-L-fucose)",
+    "name": "fucosyltransferase (V3Fuc-nLc6Cer)",
     "bigg_id": "MAR08333",
     "reversibility": false,
     "label_x": 1317.4,
@@ -5859,7 +5859,7 @@
     }
    },
    "1928": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 27)",
     "bigg_id": "MAR07362",
     "reversibility": false,
     "label_x": 4199.9,
@@ -5959,11 +5959,11 @@
     }
    },
    "1939": {
-    "name": "fucosyltransferase (GDP-L-fucose)",
+    "name": "fucosyltransferase (VI2Fuc-nLc6)",
     "bigg_id": "MAR08330",
     "reversibility": false,
     "label_x": 1499.9,
-    "label_y": 2088.6,
+    "label_y": 2023.6,
     "gene_reaction_rule": "ENSG00000172461",
     "genes": [
      {
@@ -6210,8 +6210,8 @@
     "name": "fucosyltransferase (fucfucgalacglcgal14acglcgalgluside heparan sulfate)",
     "bigg_id": "MAR08331",
     "reversibility": false,
-    "label_x": 1145.8,
-    "label_y": 2020.6,
+    "label_x": 1099.9,
+    "label_y": 2053.6,
     "gene_reaction_rule": "ENSG00000172461",
     "genes": [
      {
@@ -6375,11 +6375,11 @@
     }
    },
    "1994": {
-    "name": "carbohydrate sulfotransferase",
+    "name": "carbohydrate sulfotransferase (keratan sulfate II (core 4-linked), biosynthesis, precursor 10)",
     "bigg_id": "MAR07481",
     "reversibility": false,
-    "label_x": 5385.8,
-    "label_y": 5620.6,
+    "label_x": 5399.9,
+    "label_y": 5688.6,
     "gene_reaction_rule": "ENSG00000122863 or ENSG00000147119 or ENSG00000175264",
     "genes": [
      {
@@ -6883,7 +6883,7 @@
     }
    },
    "2060": {
-    "name": "fucosyltransferase (GDP-L-fucose)",
+    "name": "fucosyltransferase (nLc8Cer)",
     "bigg_id": "MAR08307",
     "reversibility": false,
     "label_x": 2969.9,
@@ -7477,11 +7477,11 @@
     }
    },
    "2136": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 3)",
     "bigg_id": "MAR07338",
     "reversibility": false,
-    "label_x": 4185.0,
-    "label_y": 7006.5,
+    "label_x": 4199.9,
+    "label_y": 7288.6,
     "gene_reaction_rule": "ENSG00000156966 or ENSG00000170340 or ENSG00000174684 or ENSG00000176383 or ENSG00000177191 or ENSG00000179913",
     "genes": [
      {
@@ -7577,18 +7577,13 @@
     }
    },
    "2147": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (nLc7Cer)",
+    "name": "beta-1,4-galactosyltransferase (nLc7Cer)",
     "bigg_id": "MAR08306",
     "reversibility": false,
     "label_x": 3369.9,
     "label_y": 1688.6,
-    "gene_reaction_rule": "ENSG00000179913",
-    "genes": [
-     {
-      "bigg_id": "ENSG00000179913",
-      "name": "B3GNT3"
-     }
-    ],
+    "gene_reaction_rule": "",
+    "genes": [],
     "metabolites": [
      {
       "bigg_id": "MAM02039g",
@@ -7657,7 +7652,7 @@
     }
    },
    "2158": {
-    "name": "exostosin glycosyltransferase (heparan sulfate)",
+    "name": "exostosin glycosyltransferase (heparan sulfate, precursor 7)",
     "bigg_id": "MAR07214",
     "reversibility": false,
     "label_x": 7301.1,
@@ -7741,7 +7736,7 @@
     }
    },
    "2169": {
-    "name": "N-acetyllactosaminide alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "N-acetyllactosaminide alpha-2,3-sialyltransferase (l2fn2m2masn)",
     "bigg_id": "MAR07335",
     "reversibility": false,
     "label_x": 2999.9,
@@ -7825,7 +7820,7 @@
     }
    },
    "2180": {
-    "name": "glucuronosyl-galactosyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase",
+    "name": "glucuronosyl-galactosyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase (heparan sulfate, precursor 8)",
     "bigg_id": "MAR07215",
     "reversibility": false,
     "label_x": 6901.1,
@@ -7917,11 +7912,11 @@
     }
    },
    "2191": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 1)",
     "bigg_id": "MAR07336",
     "reversibility": false,
-    "label_x": 3399.9,
-    "label_y": 7288.6,
+    "label_x": 3387.6,
+    "label_y": 7005.5,
     "gene_reaction_rule": "ENSG00000156966 or ENSG00000170340 or ENSG00000174684 or ENSG00000176383 or ENSG00000177191 or ENSG00000179913",
     "genes": [
      {
@@ -8247,7 +8242,7 @@
     }
    },
    "2232": {
-    "name": "exostosin glycosyltransferase (heparan sulfate)",
+    "name": "exostosin glycosyltransferase (heparan sulfate, precursor 5)",
     "bigg_id": "MAR07212",
     "reversibility": false,
     "label_x": 8101.1,
@@ -8433,7 +8428,7 @@
     }
    },
    "2254": {
-    "name": "glucuronosyl-galactosyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase",
+    "name": "glucuronosyl-galactosyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase (heparan sulfate, precursor 6)",
     "bigg_id": "MAR07213",
     "reversibility": false,
     "label_x": 7657.0,
@@ -8605,7 +8600,7 @@
     }
    },
    "2276": {
-    "name": "exostosin glycosyltransferase (heparan sulfate)",
+    "name": "exostosin glycosyltransferase (heparan sulfate, precursor 3)",
     "bigg_id": "MAR07210",
     "reversibility": false,
     "label_x": 7301.1,
@@ -8777,7 +8772,7 @@
     }
    },
    "2297": {
-    "name": "transport of H+ and K+ (cytosol to Golgi apparatus)",
+    "name": "transport of H+ (cytosol to Golgi apparatus) and K+ (Golgi apparatus to cytosol)",
     "bigg_id": "MAR07694",
     "reversibility": true,
     "label_x": 8645.8,
@@ -8847,7 +8842,7 @@
     }
    },
    "2308": {
-    "name": "fucosyltransferase (GDP-L-fucose)",
+    "name": "fucosyltransferase (n2m2masn)",
     "bigg_id": "MAR07332",
     "reversibility": false,
     "label_x": 2199.9,
@@ -8933,11 +8928,11 @@
     }
    },
    "2319": {
-    "name": "glucuronosyl-galactosyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase",
+    "name": "glucuronosyl-galactosyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase (heparan sulfate, precursor 4)",
     "bigg_id": "MAR07211",
     "reversibility": false,
-    "label_x": 7657.0,
-    "label_y": 5242.1,
+    "label_x": 7701.1,
+    "label_y": 5275.1,
     "gene_reaction_rule": "(ENSG00000151348 and ENSG00000182197) or ENSG00000012232 or ENSG00000158008",
     "genes": [
      {
@@ -9025,7 +9020,7 @@
     }
    },
    "2329": {
-    "name": "transport of H+ and Na+ (cytosol to Golgi apparatus)",
+    "name": "transport of H+ (cytosol to Golgi apparatus) and Na+ (Golgi apparatus to cytosol)",
     "bigg_id": "MAR07695",
     "reversibility": true,
     "label_x": 4187.4,
@@ -9283,7 +9278,7 @@
     }
    },
    "2361": {
-    "name": "transport of CMP and CMP-N-acetylneuraminate (cytosol to Golgi apparatus)",
+    "name": "transport of CMP (Golgi apparatus to cytosol) and CMP-N-acetylneuraminate (cytosol to Golgi apparatus)",
     "bigg_id": "MAR07693",
     "reversibility": true,
     "label_x": 8636.2,
@@ -9407,7 +9402,7 @@
     }
    },
    "2380": {
-    "name": "N-acetyllactosaminide alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "N-acetyllactosaminide alpha-2,3-sialyltransferase (lc4Cer to acngalacglcgalgluside heparan sulfate)",
     "bigg_id": "MAR08318",
     "reversibility": false,
     "label_x": 5613.8,
@@ -9843,7 +9838,7 @@
     }
    },
    "2435": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 12)",
     "bigg_id": "MAR07347",
     "reversibility": false,
     "label_x": 3799.9,
@@ -10013,7 +10008,7 @@
     }
    },
    "2456": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 9)",
     "bigg_id": "MAR07344",
     "reversibility": false,
     "label_x": 4988.1,
@@ -10201,7 +10196,7 @@
     }
    },
    "2478": {
-    "name": "heparan sulfate-glucosamine 3-sulfotransferase (heparan sulfate)",
+    "name": "heparan sulfate-glucosamine 3-sulfotransferase (heparan sulfate, precursor 14)",
     "bigg_id": "MAR07221",
     "reversibility": false,
     "label_x": 7701.1,
@@ -10493,7 +10488,7 @@
     "bigg_id": "MAR07343",
     "reversibility": false,
     "label_x": 5399.9,
-    "label_y": 6888.6,
+    "label_y": 6700.1,
     "gene_reaction_rule": "ENSG00000086062 or ENSG00000117411 or ENSG00000158470 or ENSG00000158850",
     "genes": [
      {
@@ -10743,7 +10738,7 @@
     }
    },
    "2543": {
-    "name": "heparan sulfate-glucosamine 3-sulfotransferase (heparan sulfate)",
+    "name": "heparan sulfate-glucosamine 3-sulfotransferase (heparan sulfate, precursor 13)",
     "bigg_id": "MAR07220",
     "reversibility": false,
     "label_x": 7301.1,
@@ -10831,11 +10826,11 @@
     }
    },
    "2554": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate I biosynthesis, precursor 6)",
     "bigg_id": "MAR07341",
     "reversibility": false,
     "label_x": 5399.9,
-    "label_y": 7198.6,
+    "label_y": 7288.6,
     "gene_reaction_rule": "ENSG00000156966 or ENSG00000170340 or ENSG00000174684 or ENSG00000176383 or ENSG00000177191 or ENSG00000179913",
     "genes": [
      {
@@ -10931,11 +10926,11 @@
     }
    },
    "2564": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (C))",
     "bigg_id": "MAR07319",
     "reversibility": false,
     "label_x": 1799.9,
-    "label_y": 5075.1,
+    "label_y": 5288.6,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -11109,11 +11104,11 @@
     }
    },
    "2585": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (B2) to (alpha-D-mannosyl)5-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (B1))",
     "bigg_id": "MAR07317",
     "reversibility": false,
-    "label_x": 1085.8,
-    "label_y": 5875.6,
+    "label_x": 949.9,
+    "label_y": 6063.6,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -11191,11 +11186,11 @@
     }
    },
    "2595": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (B2) to (alpha-D-mannosyl)5-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (B2))",
     "bigg_id": "MAR07318",
     "reversibility": false,
     "label_x": 1639.9,
-    "label_y": 6245.1,
+    "label_y": 6210.1,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -11431,11 +11426,11 @@
     }
    },
    "2616": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (A))",
     "bigg_id": "MAR07315",
     "reversibility": false,
-    "label_x": 2335.8,
-    "label_y": 4900.6,
+    "label_x": 2199.9,
+    "label_y": 4810.1,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -11519,7 +11514,7 @@
     }
    },
    "2627": {
-    "name": "phosphatidylinositol 3-kinase (1-phosphatidyl-1D-myo-inositol-5-phosphate)",
+    "name": "phosphatidylinositol 3-kinase (1-phosphatidyl-1D-myo-inositol-5-phosphate to 1-phosphatidyl-myo-inositol-3,5-bisphosphate)",
     "bigg_id": "MAR06588",
     "reversibility": false,
     "label_x": 8663.3,
@@ -11599,11 +11594,11 @@
     }
    },
    "2637": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (B1))",
     "bigg_id": "MAR07316",
     "reversibility": false,
-    "label_x": 1280.1,
-    "label_y": 5680.7,
+    "label_x": 1324.2,
+    "label_y": 5685.2,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -11687,11 +11682,11 @@
     }
    },
    "2647": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform A (protein) to (alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (C))",
     "bigg_id": "MAR07313",
     "reversibility": false,
     "label_x": 1799.9,
-    "label_y": 4823.6,
+    "label_y": 4610.1,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -11865,11 +11860,11 @@
     }
    },
    "2668": {
-    "name": "transport of UDP-N-acetylglucosamine and UMP (cytosol to Golgi apparatus)",
+    "name": "transport of UDP-N-acetylglucosamine (cytosol to Golgi apparatus) and UMP (Golgi apparatus to cytosol)",
     "bigg_id": "MAR07434",
     "reversibility": true,
     "label_x": 3769.9,
-    "label_y": 685.1,
+    "label_y": 620.1,
     "gene_reaction_rule": "ENSG00000130958",
     "genes": [
      {
@@ -11935,11 +11930,11 @@
     }
    },
    "2678": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform C (protein))",
     "bigg_id": "MAR07314",
     "reversibility": false,
-    "label_x": 1399.9,
-    "label_y": 5023.6,
+    "label_x": 1535.8,
+    "label_y": 4900.6,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -12186,7 +12181,7 @@
      },
      {
       "bigg_id": "ENSG00000172728",
-      "name": "FUT10"
+      "name": "POFUT3"
      },
      {
       "bigg_id": "ENSG00000182272",
@@ -12202,7 +12197,7 @@
      },
      {
       "bigg_id": "ENSG00000196968",
-      "name": "FUT11"
+      "name": "POFUT4"
      },
      {
       "bigg_id": "ENSG00000204007",
@@ -12423,7 +12418,7 @@
     }
    },
    "2720": {
-    "name": "transport of UDP-galactose and UMP (cytosol to Golgi apparatus)",
+    "name": "transport of UDP-galactose (cytosol to Golgi apparatus) and UMP (Golgi apparatus to cytosol)",
     "bigg_id": "MAR00918",
     "reversibility": true,
     "label_x": 531.1,
@@ -12581,7 +12576,7 @@
     }
    },
    "2741": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform B (protein) to (alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (B1))",
     "bigg_id": "MAR07311",
     "reversibility": false,
     "label_x": 1567.4,
@@ -12663,11 +12658,11 @@
     }
    },
    "2752": {
-    "name": "carbohydrate sulfotransferase (chondroitin sulfate E)",
+    "name": "carbohydrate sulfotransferase (chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 5a)",
     "bigg_id": "MAR07553",
     "reversibility": false,
-    "label_x": 7901.1,
-    "label_y": 6609.1,
+    "label_x": 7947.0,
+    "label_y": 6669.6,
     "gene_reaction_rule": "ENSG00000147119",
     "genes": [
      {
@@ -12749,7 +12744,7 @@
     }
    },
    "2762": {
-    "name": "phosphatidylinositol-3,4,5-trisphosphate 3-phosphatase",
+    "name": "phosphatidylinositol-3,4,5-trisphosphate 3-phosphatase (1-phosphatidyl-1D-myo-inositol-5-phosphate)",
     "bigg_id": "MAR06584",
     "reversibility": false,
     "label_x": 8172.8,
@@ -12829,11 +12824,11 @@
     }
    },
    "2772": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform B (protein) to (alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (B2))",
     "bigg_id": "MAR07312",
     "reversibility": false,
     "label_x": 1324.2,
-    "label_y": 6303.1,
+    "label_y": 6213.1,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -12998,11 +12993,11 @@
     }
    },
    "2793": {
-    "name": "transport of UDP-N-acetyl-D-galactosamine and UMP (cytosol to Golgi apparatus)",
+    "name": "transport of UDP-N-acetyl-D-galactosamine (cytosol to Golgi apparatus) and UMP (Golgi apparatus to cytosol)",
     "bigg_id": "MAR07433",
     "reversibility": true,
     "label_x": 5057.4,
-    "label_y": 612.0,
+    "label_y": 800.5,
     "gene_reaction_rule": "ENSG00000102100",
     "genes": [
      {
@@ -13118,11 +13113,11 @@
     }
    },
    "2812": {
-    "name": "carbohydrate sulfotransferase (chondroitin sulfate E)",
+    "name": "carbohydrate sulfotransferase (chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 4 to chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 5a)",
     "bigg_id": "MAR07551",
     "reversibility": false,
-    "label_x": 7457.0,
-    "label_y": 6669.6,
+    "label_x": 7501.1,
+    "label_y": 6609.1,
     "gene_reaction_rule": "ENSG00000136213 or ENSG00000169105 or ENSG00000171310 or ENSG00000180767",
     "genes": [
      {
@@ -13210,7 +13205,7 @@
     }
    },
    "2822": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform A (protein) to (alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (A))",
     "bigg_id": "MAR07310",
     "reversibility": false,
     "label_x": 2335.8,
@@ -13304,7 +13299,7 @@
     }
    },
    "2833": {
-    "name": "carbohydrate sulfotransferase (chondroitin sulfate E)",
+    "name": "carbohydrate sulfotransferase (chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 4 to chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 5b)",
     "bigg_id": "MAR07552",
     "reversibility": false,
     "label_x": 7437.0,
@@ -13640,7 +13635,7 @@
     }
    },
    "2865": {
-    "name": "glucuronosyl-galactosyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase",
+    "name": "glucuronosyl-galactosyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase (heparan sulfate, precursor 2)",
     "bigg_id": "MAR07209",
     "reversibility": false,
     "label_x": 6901.1,
@@ -13812,7 +13807,7 @@
     }
    },
    "2887": {
-    "name": "glucuronosyl-galactosyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase",
+    "name": "glucuronosyl-galactosyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase (3-beta-D-glucuronosyl-3-beta-D-galactosyl-4-beta-D-galactosyl-O-beta-D-xylosylprotein)",
     "bigg_id": "MAR07207",
     "reversibility": false,
     "label_x": 6215.0,
@@ -13902,7 +13897,7 @@
     }
    },
    "2898": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate II biosynthesis, precursor 7)",
     "bigg_id": "MAR07449",
     "reversibility": false,
     "label_x": 4999.9,
@@ -14082,11 +14077,11 @@
     }
    },
    "2920": {
-    "name": "exostosin glycosyltransferase (heparan sulfate)",
+    "name": "exostosin glycosyltransferase (heparan sulfate, precursor 1)",
     "bigg_id": "MAR07208",
     "reversibility": false,
     "label_x": 6501.1,
-    "label_y": 5031.6,
+    "label_y": 5310.1,
     "gene_reaction_rule": "ENSG00000151348 and ENSG00000182197",
     "genes": [
      {
@@ -14348,7 +14343,7 @@
     "bigg_id": "MAR07205",
     "reversibility": false,
     "label_x": 6301.1,
-    "label_y": 5687.6,
+    "label_y": 5409.1,
     "gene_reaction_rule": "ENSG00000109956 or ENSG00000112309 or ENSG00000149541",
     "genes": [
      {
@@ -15134,11 +15129,11 @@
     }
    },
    "3051": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate II biosynthesis, precursor 4)",
     "bigg_id": "MAR07446",
     "reversibility": false,
     "label_x": 5399.9,
-    "label_y": 4275.1,
+    "label_y": 4210.1,
     "gene_reaction_rule": "ENSG00000156966 or ENSG00000170340 or ENSG00000174684 or ENSG00000176383 or ENSG00000177191 or ENSG00000179913",
     "genes": [
      {
@@ -15234,11 +15229,11 @@
     }
    },
    "3061": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)5-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (B2))",
     "bigg_id": "MAR07322",
     "reversibility": false,
     "label_x": 1799.9,
-    "label_y": 5845.1,
+    "label_y": 5810.1,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -15574,7 +15569,7 @@
     }
    },
    "3105": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (keratan sulfate II biosynthesis, precursor 2)",
     "bigg_id": "MAR07444",
     "reversibility": false,
     "label_x": 4585.8,
@@ -15674,7 +15669,7 @@
     }
    },
    "3115": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)5-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (C))",
     "bigg_id": "MAR07320",
     "reversibility": false,
     "label_x": 2199.9,
@@ -15756,11 +15751,11 @@
     }
    },
    "3125": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)5-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (B1))",
     "bigg_id": "MAR07321",
     "reversibility": false,
     "label_x": 1399.9,
-    "label_y": 5445.1,
+    "label_y": 5410.1,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -15838,7 +15833,7 @@
     }
    },
    "3136": {
-    "name": "beta-galactoside alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "beta-galactoside alpha-2,3-sialyltransferase (core 2)",
     "bigg_id": "MAR07442",
     "reversibility": false,
     "label_x": 3799.9,
@@ -16253,7 +16248,7 @@
     }
    },
    "3190": {
-    "name": "chondroitin sulfate D (GlcNAc6S-GlcA2S)... to chondroitin sulfate D conversion",
+    "name": "chondroitin sulfate D (GlcNAc6S-GlcA2S) precursor 2 to chondroitin sulfate D conversion",
     "bigg_id": "MAR07535",
     "reversibility": false,
     "label_x": 6857.0,
@@ -16345,7 +16340,7 @@
     }
    },
    "3201": {
-    "name": "N-acetylgalactosaminyl-proteoglycan 3-beta-glucuronosyltransferase",
+    "name": "N-acetylgalactosaminyl-proteoglycan 3-beta-glucuronosyltransferase (chondroitin sulfate D (GlcNAc6S-GlcA2S), precursor 3)",
     "bigg_id": "MAR07536",
     "reversibility": false,
     "label_x": 7427.0,
@@ -16533,7 +16528,7 @@
     }
    },
    "3223": {
-    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (GQ1c to GP1calpha)",
     "bigg_id": "MAR08183",
     "reversibility": false,
     "label_x": 8460.5,
@@ -16613,7 +16608,7 @@
     }
    },
    "3234": {
-    "name": "ST3 beta-galactoside alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST3 beta-galactoside alpha-2,3-sialyltransferase (LacCer pool)",
     "bigg_id": "MAR08184",
     "reversibility": false,
     "label_x": 6349.9,
@@ -16699,7 +16694,7 @@
     }
    },
    "3245": {
-    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (GT1b)",
     "bigg_id": "MAR08181",
     "reversibility": false,
     "label_x": 7628.3,
@@ -16779,7 +16774,7 @@
     }
    },
    "3256": {
-    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (GD1a to GT1a)",
     "bigg_id": "MAR08182",
     "reversibility": false,
     "label_x": 8195.8,
@@ -16859,7 +16854,7 @@
     }
    },
    "3267": {
-    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (GD3)",
     "bigg_id": "MAR08180",
     "reversibility": false,
     "label_x": 6749.9,
@@ -17015,7 +17010,7 @@
     }
    },
    "3288": {
-    "name": "beta-galactoside alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "beta-galactoside alpha-2,3-sialyltransferase (GD1b)",
     "bigg_id": "MAR08189",
     "reversibility": false,
     "label_x": 7135.8,
@@ -17183,7 +17178,7 @@
     }
    },
    "3310": {
-    "name": "beta-galactoside alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "beta-galactoside alpha-2,3-sialyltransferase (GM1)",
     "bigg_id": "MAR08188",
     "reversibility": false,
     "label_x": 7749.9,
@@ -17431,11 +17426,11 @@
     }
    },
    "3342": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)8-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) to (alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform A (protein))",
     "bigg_id": "MAR07308",
     "reversibility": false,
-    "label_x": 1399.9,
-    "label_y": 4410.1,
+    "label_x": 1535.8,
+    "label_y": 4500.6,
     "gene_reaction_rule": "ENSG00000111885 or ENSG00000117643 or ENSG00000177239 or ENSG00000198162",
     "genes": [
      {
@@ -17513,7 +17508,7 @@
     }
    },
    "3352": {
-    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase",
+    "name": "mannosyl-oligosaccharide 1,2-alpha-mannosidase ((alpha-D-mannosyl)8-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) to (alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform C (protein))",
     "bigg_id": "MAR07309",
     "reversibility": false,
     "label_x": 1199.9,
@@ -17758,11 +17753,11 @@
     }
    },
    "3384": {
-    "name": "glucosyl-(alpha-D-mannosyl)6... hydrolysis",
+    "name": "glucosyl-(alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) hydrolysis",
     "bigg_id": "MAR07306",
     "reversibility": false,
     "label_x": 756.5,
-    "label_y": 5798.6,
+    "label_y": 5610.1,
     "gene_reaction_rule": "",
     "genes": [],
     "metabolites": [
@@ -17839,11 +17834,11 @@
     }
    },
    "3395": {
-    "name": "glucosyl-(alpha-D-mannosyl)7... hydrolysis",
+    "name": "glucosyl-(alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform C (protein) hydrolysis",
     "bigg_id": "MAR07304",
     "reversibility": false,
     "label_x": 1076.6,
-    "label_y": 5270.1,
+    "label_y": 5483.6,
     "gene_reaction_rule": "",
     "genes": [],
     "metabolites": [
@@ -17920,11 +17915,11 @@
     }
    },
    "3406": {
-    "name": "glucosyl-(alpha-D-mannosyl)7... hydrolysis",
+    "name": "glucosyl-(alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform B (protein) hydrolysis to (alpha-D-mannosyl)6-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) (B2)",
     "bigg_id": "MAR07305",
     "reversibility": false,
     "label_x": 949.9,
-    "label_y": 6410.1,
+    "label_y": 6598.6,
     "gene_reaction_rule": "",
     "genes": [],
     "metabolites": [
@@ -17995,7 +17990,7 @@
     }
    },
    "3417": {
-    "name": "(alpha-D-Glucosyl)2-(alpha-D... hydrolysis",
+    "name": "(alpha-D-Glucosyl)2-(alpha-D-mannosyl)8-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) hydrolysis",
     "bigg_id": "MAR07302",
     "reversibility": false,
     "label_x": 1274.9,
@@ -18076,11 +18071,11 @@
     }
    },
    "3428": {
-    "name": "(alpha-D-Glucosyl)-(alpha-D... hydrolysis",
+    "name": "(alpha-D-Glucosyl)-(alpha-D-mannosyl)8-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) hydrolysis to (alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform A (protein)",
     "bigg_id": "MAR07303",
     "reversibility": false,
     "label_x": 817.4,
-    "label_y": 4275.1,
+    "label_y": 4210.1,
     "gene_reaction_rule": "",
     "genes": [],
     "metabolites": [
@@ -18299,7 +18294,7 @@
     }
    },
    "3455": {
-    "name": "transport of galfucgalacglcgal14acglcgalglus... (cytosol to Golgi apparatus)",
+    "name": "transport of G00083 (cytosol to Golgi apparatus)",
     "bigg_id": "MAR08299",
     "reversibility": true,
     "label_x": 1701.0,
@@ -18430,11 +18425,11 @@
     }
    },
    "3477": {
-    "name": "(alpha-D-Glucosyl)3-(alpha-D... hydrolysis",
+    "name": "(alpha-D-Glucosyl)3-(alpha-D-mannosyl)8-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine (protein) hydrolysis",
     "bigg_id": "MAR07301",
     "reversibility": false,
     "label_x": 1524.9,
-    "label_y": 3875.1,
+    "label_y": 3810.1,
     "gene_reaction_rule": "",
     "genes": [],
     "metabolites": [
@@ -18511,7 +18506,7 @@
     }
    },
    "3488": {
-    "name": "globoside alpha-N-acetylgalactosaminyltransferase (globoside)",
+    "name": "globoside alpha-N-acetylgalactosaminyltransferase to alpha-GalNAc-globoside",
     "bigg_id": "MAR08198",
     "reversibility": false,
     "label_x": 6553.5,
@@ -18642,7 +18637,7 @@
     }
    },
    "3506": {
-    "name": "transport of UDP-xylose and UMP (cytosol to Golgi apparatus)",
+    "name": "transport of UDP-xylose (cytosol to Golgi apparatus) and UMP (Golgi apparatus to cytosol)",
     "bigg_id": "MAR04125",
     "reversibility": true,
     "label_x": 599.9,
@@ -18798,8 +18793,8 @@
     "name": "chondroitin 6-sulfotransferase",
     "bigg_id": "MAR07519",
     "reversibility": false,
-    "label_x": 6301.1,
-    "label_y": 6487.6,
+    "label_x": 6287.0,
+    "label_y": 6419.6,
     "gene_reaction_rule": "ENSG00000122863 or ENSG00000147119 or ENSG00000182022",
     "genes": [
      {
@@ -18883,7 +18878,7 @@
     }
    },
    "3539": {
-    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (sialyl-galactosylgloboside)",
     "bigg_id": "MAR08162",
     "reversibility": false,
     "label_x": 7353.5,
@@ -18963,11 +18958,11 @@
     }
    },
    "3550": {
-    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase (GDP-L-fucose)",
+    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase (lactoneotetraosylceramide)",
     "bigg_id": "MAR08280",
     "reversibility": false,
     "label_x": 4899.9,
-    "label_y": 2088.6,
+    "label_y": 1810.1,
     "gene_reaction_rule": "ENSG00000174951 or ENSG00000176920",
     "genes": [
      {
@@ -19047,11 +19042,11 @@
     }
    },
    "3561": {
-    "name": "type II H glycolipid to galfuc12gal14acglcgalgluside heparan... conversion",
+    "name": "type II H glycolipid to galfuc12gal14acglcgalgluside heparan sulfate conversion",
     "bigg_id": "MAR08281",
     "reversibility": false,
-    "label_x": 4296.1,
-    "label_y": 1745.6,
+    "label_x": 4499.9,
+    "label_y": 1700.1,
     "gene_reaction_rule": "ENSG00000175164",
     "genes": [
      {
@@ -19127,7 +19122,7 @@
     }
    },
    "3572": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (GD1alpha)",
     "bigg_id": "MAR08169",
     "reversibility": false,
     "label_x": 7749.9,
@@ -19211,7 +19206,7 @@
     "bigg_id": "MAR07510",
     "reversibility": false,
     "label_x": 7901.1,
-    "label_y": 7252.6,
+    "label_y": 7287.6,
     "gene_reaction_rule": "ENSG00000111817 or ENSG00000111962",
     "genes": [
      {
@@ -19291,11 +19286,11 @@
     }
    },
    "3594": {
-    "name": "beta-galactoside alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "beta-galactoside alpha-2,3-sialyltransferase (GA1)",
     "bigg_id": "MAR08167",
     "reversibility": false,
-    "label_x": 6949.9,
-    "label_y": 1998.6,
+    "label_x": 6935.8,
+    "label_y": 1870.6,
     "gene_reaction_rule": "ENSG00000008513 or ENSG00000110080 or ENSG00000157350",
     "genes": [
      {
@@ -19459,7 +19454,7 @@
     }
    },
    "3616": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (GM1b to GD1alpha)",
     "bigg_id": "MAR08168",
     "reversibility": false,
     "label_x": 7349.9,
@@ -19637,7 +19632,7 @@
     }
    },
    "3638": {
-    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase",
+    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase (galacgalfuc12gal14acglcgalgluside heparan sulfate)",
     "bigg_id": "MAR08286",
     "reversibility": false,
     "label_x": 3299.9,
@@ -19893,11 +19888,11 @@
     }
    },
    "3671": {
-    "name": "type II H glycolipid to acgalfuc12gal14acglcgalgluside heparan... conversion",
+    "name": "type II H glycolipid to acgalfuc12gal14acglcgalgluside heparan sulfate conversion",
     "bigg_id": "MAR08284",
     "reversibility": false,
     "label_x": 4099.9,
-    "label_y": 1810.1,
+    "label_y": 2023.6,
     "gene_reaction_rule": "ENSG00000175164",
     "genes": [
      {
@@ -19973,18 +19968,13 @@
     }
    },
    "3682": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "galactosyltransferase (acgalfuc12gal14acglcgalgluside heparan sulfate)",
     "bigg_id": "MAR08285",
     "reversibility": false,
     "label_x": 3699.9,
     "label_y": 1810.1,
-    "gene_reaction_rule": "ENSG00000179913",
-    "genes": [
-     {
-      "bigg_id": "ENSG00000179913",
-      "name": "B3GNT3"
-     }
-    ],
+    "gene_reaction_rule": "",
+    "genes": [],
     "metabolites": [
      {
       "bigg_id": "MAM01262g",
@@ -20053,7 +20043,7 @@
     }
    },
    "3692": {
-    "name": "transport of UDP-glucose and UMP (cytosol to Golgi apparatus)",
+    "name": "transport of UDP-glucose (cytosol to Golgi apparatus) and UMP (Golgi apparatus to cytosol)",
     "bigg_id": "MAR08857",
     "reversibility": true,
     "label_x": 2157.7,
@@ -20211,7 +20201,7 @@
     }
    },
    "3714": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (GA2)",
     "bigg_id": "MAR08172",
     "reversibility": false,
     "label_x": 6749.9,
@@ -20297,18 +20287,13 @@
     }
    },
    "3725": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "galactosyltransferase (acgalfucgalacglcgal14acglcgalgluside heparan sulfate)",
     "bigg_id": "MAR08293",
     "reversibility": false,
     "label_x": 1899.9,
-    "label_y": 2500.1,
-    "gene_reaction_rule": "ENSG00000179913",
-    "genes": [
-     {
-      "bigg_id": "ENSG00000179913",
-      "name": "B3GNT3"
-     }
-    ],
+    "label_y": 2410.1,
+    "gene_reaction_rule": "",
+    "genes": [],
     "metabolites": [
      {
       "bigg_id": "MAM01263g",
@@ -20452,11 +20437,11 @@
     }
    },
    "3747": {
-    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase",
+    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase (galacgalfucgalacglcgal14acglcgalgluside heparan sulfate)",
     "bigg_id": "MAR08294",
     "reversibility": false,
     "label_x": 2084.9,
-    "label_y": 2644.1,
+    "label_y": 2797.6,
     "gene_reaction_rule": "ENSG00000174951 or ENSG00000176920",
     "genes": [
      {
@@ -20536,7 +20521,7 @@
     }
    },
    "3758": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (GT1aalpha)",
     "bigg_id": "MAR08170",
     "reversibility": false,
     "label_x": 8195.8,
@@ -20616,7 +20601,7 @@
     }
    },
    "3769": {
-    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase (GDP-L-fucose)",
+    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase (nLc6Cer)",
     "bigg_id": "MAR08291",
     "reversibility": false,
     "label_x": 2099.9,
@@ -20700,7 +20685,7 @@
     }
    },
    "3780": {
-    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (GM1b)",
     "bigg_id": "MAR08171",
     "reversibility": false,
     "label_x": 7349.9,
@@ -20786,7 +20771,7 @@
     }
    },
    "3791": {
-    "name": "UDP-N-acetyl-D-galactosamine to acgalfucgalacglcgal14acglcgalgluside... conversion",
+    "name": "UDP-N-acetyl-D-galactosamine to acgalfucgalacglcgal14acglcgalgluside heparan sulfate conversion",
     "bigg_id": "MAR08292",
     "reversibility": false,
     "label_x": 1899.9,
@@ -20866,7 +20851,7 @@
     }
    },
    "3802": {
-    "name": "chondroitin sulfate C (GalNAc6S-GlcA)... to chondroitin sulfate C conversion",
+    "name": "chondroitin sulfate C (GalNAc6S-GlcA) and D (GlcNAc6S-GlcA2S), precursor 1 to chondroitin sulfate C conversion",
     "bigg_id": "MAR07520",
     "reversibility": false,
     "label_x": 6701.1,
@@ -20958,11 +20943,11 @@
     }
    },
    "3813": {
-    "name": "N-acetylgalactosaminyl-proteoglycan 3-beta-glucuronosyltransferase",
+    "name": "N-acetylgalactosaminyl-proteoglycan 3-beta-glucuronosyltransferase (chondroitin sulfate C (GalNAc6S-GlcA), precursor 2)",
     "bigg_id": "MAR07521",
     "reversibility": false,
-    "label_x": 7227.0,
-    "label_y": 6219.6,
+    "label_x": 7301.1,
+    "label_y": 6009.1,
     "gene_reaction_rule": "ENSG00000123989 or ENSG00000131873 or ENSG00000147408 or ENSG00000169826 or ENSG00000198108",
     "genes": [
      {
@@ -21060,7 +21045,7 @@
     }
    },
    "3824": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (GT1b)",
     "bigg_id": "MAR08178",
     "reversibility": false,
     "label_x": 7549.9,
@@ -21146,11 +21131,11 @@
     }
    },
    "3835": {
-    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (GM3)",
     "bigg_id": "MAR08179",
     "reversibility": false,
     "label_x": 6349.9,
-    "label_y": 1210.1,
+    "label_y": 1275.1,
     "gene_reaction_rule": "ENSG00000111728",
     "genes": [
      {
@@ -21230,7 +21215,7 @@
     "bigg_id": "MAR07761",
     "reversibility": true,
     "label_x": 5779.9,
-    "label_y": 855.5,
+    "label_y": 612.0,
     "gene_reaction_rule": "ENSG00000164638",
     "genes": [
      {
@@ -21276,11 +21261,11 @@
     }
    },
    "3854": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (GT1c)",
     "bigg_id": "MAR08176",
     "reversibility": false,
     "label_x": 7917.4,
-    "label_y": 1053.6,
+    "label_y": 998.6,
     "gene_reaction_rule": "ENSG00000070731",
     "genes": [
      {
@@ -21356,11 +21341,11 @@
     }
    },
    "3865": {
-    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase (GQ1c to GP1c)",
     "bigg_id": "MAR08177",
     "reversibility": false,
     "label_x": 8349.9,
-    "label_y": 1012.6,
+    "label_y": 1042.6,
     "gene_reaction_rule": "ENSG00000101638",
     "genes": [
      {
@@ -21442,7 +21427,7 @@
     }
    },
    "3876": {
-    "name": "UDP-galactose to galfucgalacglcgal14acglcgalglus... conversion",
+    "name": "fucosylgalactoside 3-alpha-galactosyltransferase (VI2Fuc-nLc6)",
     "bigg_id": "MAR08298",
     "reversibility": false,
     "label_x": 1701.0,
@@ -21528,7 +21513,7 @@
     }
    },
    "3887": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (GM1alpha)",
     "bigg_id": "MAR08174",
     "reversibility": false,
     "label_x": 7549.9,
@@ -21608,7 +21593,7 @@
     }
    },
    "3898": {
-    "name": "fucgalacgalfucgalacglcgal14acglcgalglusi... to type IIIAb conversion",
+    "name": "fucgalacgalfucgalacglcgal14acglcgalgluside heparan sulfate to type IIIAb conversion",
     "bigg_id": "MAR08295",
     "reversibility": false,
     "label_x": 2287.8,
@@ -21688,11 +21673,11 @@
     }
    },
    "3909": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (GD1a)",
     "bigg_id": "MAR08175",
     "reversibility": false,
-    "label_x": 7949.9,
-    "label_y": 1410.1,
+    "label_x": 8063.8,
+    "label_y": 1545.6,
     "gene_reaction_rule": "ENSG00000160408",
     "genes": [
      {
@@ -21768,11 +21753,11 @@
     }
    },
    "3919": {
-    "name": "transport of GDP-L-fucose and GMP (cytosol to Golgi apparatus)",
+    "name": "transport of GDP-L-fucose (cytosol to Golgi apparatus) and GMP (Golgi apparatus to cytosol)",
     "bigg_id": "MAR07733",
     "reversibility": true,
     "label_x": 917.4,
-    "label_y": 925.8,
+    "label_y": 835.8,
     "gene_reaction_rule": "ENSG00000181830",
     "genes": [
      {
@@ -22065,11 +22050,11 @@
     }
    },
    "3961": {
-    "name": "beta-galactoside alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "beta-galactoside alpha-2,3-sialyltransferase (T-antigen)",
     "bigg_id": "MAR07171",
     "reversibility": false,
     "label_x": 4199.9,
-    "label_y": 4088.6,
+    "label_y": 3810.1,
     "gene_reaction_rule": "ENSG00000008513 or ENSG00000110080 or ENSG00000157350",
     "genes": [
      {
@@ -22228,7 +22213,7 @@
     }
    },
    "3983": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (sialyl-T antigen)",
     "bigg_id": "MAR07172",
     "reversibility": false,
     "label_x": 4599.9,
@@ -22469,7 +22454,7 @@
     }
    },
    "4016": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (glucosylceramide pool)",
+    "name": "glucosylceramide pool to LacCer pool conversion",
     "bigg_id": "MAR08147",
     "reversibility": false,
     "label_x": 6149.9,
@@ -22549,7 +22534,7 @@
     }
    },
    "4027": {
-    "name": "3-galactosyl-N-acetylglucosaminide 4-alpha-L-fucosyltransferase (GDP-L-fucose)",
+    "name": "3-galactosyl-N-acetylglucosaminide 4-alpha-L-fucosyltransferase (type I B glycolipid)",
     "bigg_id": "MAR08268",
     "reversibility": false,
     "label_x": 4299.9,
@@ -22857,7 +22842,7 @@
     "bigg_id": "MAR07175",
     "reversibility": false,
     "label_x": 2999.9,
-    "label_y": 4210.1,
+    "label_y": 4453.6,
     "gene_reaction_rule": "ENSG00000140297 or ENSG00000198488",
     "genes": [
      {
@@ -22943,7 +22928,7 @@
     }
    },
    "4079": {
-    "name": "3-galactosyl-N-acetylglucosaminide 4-alpha-L-fucosyltransferase (GDP-L-fucose)",
+    "name": "3-galactosyl-N-acetylglucosaminide 4-alpha-L-fucosyltransferase (type I A glycolipid)",
     "bigg_id": "MAR08264",
     "reversibility": false,
     "label_x": 4299.9,
@@ -23031,7 +23016,7 @@
     }
    },
    "4090": {
-    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase (GDP-L-fucose)",
+    "name": "type 1 galactoside alpha-(1,2)-fucosyltransferase (lc4Cer to type I H glycolipid)",
     "bigg_id": "MAR08262",
     "reversibility": false,
     "label_x": 5299.9,
@@ -23125,7 +23110,7 @@
     "bigg_id": "MAR07174",
     "reversibility": false,
     "label_x": 2599.9,
-    "label_y": 4488.6,
+    "label_y": 4210.1,
     "gene_reaction_rule": "ENSG00000198488",
     "genes": [
      {
@@ -23291,7 +23276,7 @@
     "bigg_id": "MAR00474",
     "reversibility": false,
     "label_x": 932.4,
-    "label_y": 4223.6,
+    "label_y": 4253.6,
     "gene_reaction_rule": "",
     "genes": [],
     "metabolites": [
@@ -23439,8 +23424,8 @@
     "name": "carbohydrate sulfotransferase (chondroitin sulfate B)",
     "bigg_id": "MAR07509",
     "reversibility": false,
-    "label_x": 7501.1,
-    "label_y": 7287.6,
+    "label_x": 7457.0,
+    "label_y": 7219.6,
     "gene_reaction_rule": "ENSG00000136213 or ENSG00000169105 or ENSG00000171310 or ENSG00000180767",
     "genes": [
      {
@@ -23620,7 +23605,7 @@
     }
    },
    "4165": {
-    "name": "3-galactosyl-N-acetylglucosaminide 4-alpha-L-fucosyltransferase (GDP-L-fucose)",
+    "name": "3-galactosyl-N-acetylglucosaminide 4-alpha-L-fucosyltransferase (type I H glycolipid)",
     "bigg_id": "MAR08271",
     "reversibility": false,
     "label_x": 4899.9,
@@ -23840,7 +23825,7 @@
     }
    },
    "4187": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (Tn-antigen)",
     "bigg_id": "MAR07183",
     "reversibility": false,
     "label_x": 4799.9,
@@ -24230,7 +24215,7 @@
     }
    },
    "4239": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (sialyl-galactosylgloboside to sialyl(2,3)-sialyl(2,6)-galactosylgloboside)",
     "bigg_id": "MAR08159",
     "reversibility": false,
     "label_x": 7467.4,
@@ -24310,7 +24295,7 @@
     }
    },
    "4250": {
-    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase (sialyl-galactosylgloboside to sialyl(1,3)-sialyl(2,6)-galactosylgloboside)",
     "bigg_id": "MAR08156",
     "reversibility": false,
     "label_x": 7578.5,
@@ -24390,16 +24375,28 @@
     }
    },
    "4261": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (lc3Cer)",
+    "name": "beta-1,4-galactosyltransferase (lc3Cer)",
     "bigg_id": "MAR08277",
     "reversibility": false,
     "label_x": 5699.9,
     "label_y": 2188.6,
-    "gene_reaction_rule": "ENSG00000179913",
+    "gene_reaction_rule": "ENSG00000086062 or ENSG00000117411 or ENSG00000121578 or ENSG00000158850",
     "genes": [
      {
-      "bigg_id": "ENSG00000179913",
-      "name": "B3GNT3"
+      "bigg_id": "ENSG00000086062",
+      "name": "B4GALT1"
+     },
+     {
+      "bigg_id": "ENSG00000117411",
+      "name": "B4GALT2"
+     },
+     {
+      "bigg_id": "ENSG00000121578",
+      "name": "B4GALT4"
+     },
+     {
+      "bigg_id": "ENSG00000158850",
+      "name": "B4GALT3"
      }
     ],
     "metabolites": [
@@ -24722,7 +24719,7 @@
     }
    },
    "4305": {
-    "name": "beta-galactoside alpha-2,3-sialyltransferase (CMP-N-acetylneuraminate)",
+    "name": "beta-galactoside alpha-2,3-sialyltransferase (galactosylgloboside to sialyl-galactosylgloboside)",
     "bigg_id": "MAR08155",
     "reversibility": false,
     "label_x": 7153.5,
@@ -25207,7 +25204,7 @@
     "bigg_id": "MAR08242",
     "reversibility": false,
     "label_x": 7949.9,
-    "label_y": 2198.6,
+    "label_y": 2010.1,
     "gene_reaction_rule": "ENSG00000103056",
     "genes": [
      {
@@ -25522,18 +25519,13 @@
     }
    },
    "4413": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase (galthcrm heparan sulfate)",
+    "name": "galactosyltransferase (galthcrm heparan sulfate)",
     "bigg_id": "MAR08250",
     "reversibility": false,
     "label_x": 6753.5,
     "label_y": 2810.1,
-    "gene_reaction_rule": "ENSG00000179913",
-    "genes": [
-     {
-      "bigg_id": "ENSG00000179913",
-      "name": "B3GNT3"
-     }
-    ],
+    "gene_reaction_rule": "",
+    "genes": [],
     "metabolites": [
      {
       "bigg_id": "MAM01918g",
@@ -26174,7 +26166,7 @@
     "bigg_id": "MAR08496",
     "reversibility": true,
     "label_x": 3357.7,
-    "label_y": 618.0,
+    "label_y": 708.0,
     "gene_reaction_rule": "ENSG00000174327",
     "genes": [
      {
@@ -26220,18 +26212,13 @@
     }
    },
    "4509": {
-    "name": "UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase",
+    "name": "galactosyltransferase (galgalthcrm heparan sulfate)",
     "bigg_id": "MAR08251",
     "reversibility": false,
     "label_x": 7153.5,
     "label_y": 3023.6,
-    "gene_reaction_rule": "ENSG00000179913",
-    "genes": [
-     {
-      "bigg_id": "ENSG00000179913",
-      "name": "B3GNT3"
-     }
-    ],
+    "gene_reaction_rule": "",
+    "genes": [],
     "metabolites": [
      {
       "bigg_id": "MAM01917g",
@@ -26309,7 +26296,7 @@
     "genes": [
      {
       "bigg_id": "ENSG00000180011",
-      "name": "ZADH2"
+      "name": "PTGR3"
      }
     ],
     "metabolites": [
@@ -26380,7 +26367,7 @@
     }
    },
    "4530": {
-    "name": "MAR20078",
+    "name": "ceramidase (N-(11Z-eicosenoyl)-sphing-4-enine)",
     "bigg_id": "MAR20078",
     "reversibility": false,
     "label_x": 9391.4,
@@ -26462,11 +26449,11 @@
     }
    },
    "4540": {
-    "name": "MAR20080",
+    "name": "ceramidase (N-(11Z-eicosenoyl)-sphinganine)",
     "bigg_id": "MAR20080",
     "reversibility": false,
-    "label_x": 9538.6,
-    "label_y": 2211.3,
+    "label_x": 9492.7,
+    "label_y": 2210.8,
     "gene_reaction_rule": "ENSG00000078124",
     "genes": [
      {
@@ -26544,11 +26531,11 @@
     }
    },
    "4550": {
-    "name": "MAR20082",
+    "name": "ceramidase (N-(11Z-eicosenoyl)-(4R)-hydroxysphinganine)",
     "bigg_id": "MAR20082",
     "reversibility": false,
-    "label_x": 9538.6,
-    "label_y": 2800.3,
+    "label_x": 9492.7,
+    "label_y": 3013.3,
     "gene_reaction_rule": "ENSG00000078124",
     "genes": [
      {
@@ -26607,7 +26594,7 @@
      },
      "4549": {
       "from_node_id": "4543",
-      "to_node_id": "1181",
+      "to_node_id": "1180",
       "b1": {
        "x": 9568.6,
        "y": 3102.7
@@ -26620,7 +26607,7 @@
     }
    },
    "4560": {
-    "name": "MAR20088",
+    "name": "ceramidase (N-(9Z-octadecenoyl)-(4R)-hydroxysphinganine)",
     "bigg_id": "MAR20088",
     "reversibility": false,
     "label_x": 9855.3,
@@ -26634,12 +26621,12 @@
     ],
     "metabolites": [
      {
-      "bigg_id": "MAM01778g",
-      "coefficient": 1.0
-     },
-     {
       "bigg_id": "MAM02040g",
       "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02646g",
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM02749g",
@@ -26672,12 +26659,6 @@
      "4557": {
       "from_node_id": "4553",
       "to_node_id": "1180",
-      "b1": null,
-      "b2": null
-     },
-     "4558": {
-      "from_node_id": "4553",
-      "to_node_id": "1181",
       "b1": {
        "x": 9800.3,
        "y": 1663.1
@@ -26687,16 +26668,22 @@
        "y": 1663.1
       }
      },
-     "4559": {
-      "from_node_id": "1182",
+     "4558": {
+      "from_node_id": "1181",
       "to_node_id": "4552",
+      "b1": null,
+      "b2": null
+     },
+     "4559": {
+      "from_node_id": "4553",
+      "to_node_id": "1204",
       "b1": null,
       "b2": null
      }
     }
    },
    "4570": {
-    "name": "MAR20104",
+    "name": "UbiA prenyltransferase domain-containing protein 1 (menadiol)",
     "bigg_id": "MAR20104",
     "reversibility": false,
     "label_x": 5710.4,
@@ -26740,13 +26727,13 @@
       "b2": null
      },
      "4566": {
-      "from_node_id": "1183",
+      "from_node_id": "1182",
       "to_node_id": "4562",
       "b1": null,
       "b2": null
      },
      "4567": {
-      "from_node_id": "1184",
+      "from_node_id": "1183",
       "to_node_id": "4562",
       "b1": {
        "x": 5530.4,
@@ -26759,24 +26746,24 @@
      },
      "4568": {
       "from_node_id": "4563",
-      "to_node_id": "1185",
+      "to_node_id": "1184",
       "b1": null,
       "b2": null
      },
      "4569": {
       "from_node_id": "4563",
-      "to_node_id": "1186",
+      "to_node_id": "1185",
       "b1": null,
       "b2": null
      }
     }
    },
    "4580": {
-    "name": "MAR20108",
+    "name": "4-hydroxybenzoate polyprenyltransferase (4-hydroxybenzoate)",
     "bigg_id": "MAR20108",
     "reversibility": false,
-    "label_x": 6446.6,
-    "label_y": 7364.6,
+    "label_x": 6400.7,
+    "label_y": 7542.6,
     "gene_reaction_rule": "ENSG00000120942",
     "genes": [
      {
@@ -26816,13 +26803,13 @@
       "b2": null
      },
      "4576": {
-      "from_node_id": "1187",
+      "from_node_id": "1186",
       "to_node_id": "4572",
       "b1": null,
       "b2": null
      },
      "4577": {
-      "from_node_id": "1188",
+      "from_node_id": "1187",
       "to_node_id": "4572",
       "b1": {
        "x": 6266.6,
@@ -26835,20 +26822,20 @@
      },
      "4578": {
       "from_node_id": "4573",
-      "to_node_id": "1189",
+      "to_node_id": "1188",
       "b1": null,
       "b2": null
      },
      "4579": {
       "from_node_id": "4573",
-      "to_node_id": "1190",
+      "to_node_id": "1189",
       "b1": null,
       "b2": null
      }
     }
    },
    "4590": {
-    "name": "MAR20084",
+    "name": "ceramidase (N-(9Z-octadecenoyl)-sphing-4-enine)",
     "bigg_id": "MAR20084",
     "reversibility": false,
     "label_x": 9051.0,
@@ -26862,12 +26849,12 @@
     ],
     "metabolites": [
      {
-      "bigg_id": "MAM01778g",
-      "coefficient": 1.0
-     },
-     {
       "bigg_id": "MAM02040g",
       "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02646g",
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM02929g",
@@ -26892,14 +26879,14 @@
       "b2": null
      },
      "4586": {
-      "from_node_id": "1191",
+      "from_node_id": "1190",
       "to_node_id": "4582",
       "b1": null,
       "b2": null
      },
      "4587": {
       "from_node_id": "4583",
-      "to_node_id": "1192",
+      "to_node_id": "1191",
       "b1": {
        "x": 9336.9,
        "y": 1095.9
@@ -26910,31 +26897,31 @@
       }
      },
      "4588": {
-      "from_node_id": "1193",
+      "from_node_id": "1192",
       "to_node_id": "4582",
       "b1": null,
       "b2": null
      },
      "4589": {
       "from_node_id": "4583",
-      "to_node_id": "1180",
+      "to_node_id": "1204",
       "b1": {
-       "x": 9631.9,
-       "y": 1095.9
+       "x": 9126.9,
+       "y": 1274.5
       },
       "b2": {
-       "x": 9631.9,
-       "y": 1663.1
+       "x": 9650.3,
+       "y": 1274.5
       }
      }
     }
    },
    "4600": {
-    "name": "MAR20074",
+    "name": "ceramidase (N-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sphinganine)",
     "bigg_id": "MAR20074",
     "reversibility": false,
-    "label_x": 9244.1,
-    "label_y": 1475.1,
+    "label_x": 9402.1,
+    "label_y": 1545.1,
     "gene_reaction_rule": "ENSG00000078124",
     "genes": [
      {
@@ -26974,14 +26961,14 @@
       "b2": null
      },
      "4596": {
-      "from_node_id": "1194",
+      "from_node_id": "1193",
       "to_node_id": "4592",
       "b1": null,
       "b2": null
      },
      "4597": {
       "from_node_id": "4593",
-      "to_node_id": "1195",
+      "to_node_id": "1194",
       "b1": {
        "x": 9484.1,
        "y": 1537.6
@@ -26992,14 +26979,14 @@
       }
      },
      "4598": {
-      "from_node_id": "1196",
+      "from_node_id": "1195",
       "to_node_id": "4592",
       "b1": null,
       "b2": null
      },
      "4599": {
       "from_node_id": "4593",
-      "to_node_id": "1198",
+      "to_node_id": "1197",
       "b1": {
        "x": 10056.1,
        "y": 1537.6
@@ -27012,7 +26999,7 @@
     }
    },
    "4610": {
-    "name": "MAR20076",
+    "name": "ceramidase (N-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-(4R)-hydroxysphinganine)",
     "bigg_id": "MAR20076",
     "reversibility": false,
     "label_x": 9685.8,
@@ -27056,20 +27043,20 @@
       "b2": null
      },
      "4606": {
-      "from_node_id": "1197",
+      "from_node_id": "1196",
       "to_node_id": "4602",
       "b1": null,
       "b2": null
      },
      "4607": {
       "from_node_id": "4603",
-      "to_node_id": "1198",
+      "to_node_id": "1197",
       "b1": null,
       "b2": null
      },
      "4608": {
       "from_node_id": "4603",
-      "to_node_id": "1199",
+      "to_node_id": "1198",
       "b1": {
        "x": 9925.8,
        "y": 801.4
@@ -27080,7 +27067,7 @@
       }
      },
      "4609": {
-      "from_node_id": "1200",
+      "from_node_id": "1199",
       "to_node_id": "4602",
       "b1": null,
       "b2": null
@@ -27088,7 +27075,7 @@
     }
    },
    "4620": {
-    "name": "MAR20086",
+    "name": "ceramidase (N-(9Z-octadecenoyl)-sphinganine)",
     "bigg_id": "MAR20086",
     "reversibility": false,
     "label_x": 9685.8,
@@ -27102,12 +27089,12 @@
     ],
     "metabolites": [
      {
-      "bigg_id": "MAM01778g",
-      "coefficient": 1.0
-     },
-     {
       "bigg_id": "MAM02040g",
       "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02646g",
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM02927g",
@@ -27132,20 +27119,20 @@
       "b2": null
      },
      "4616": {
-      "from_node_id": "1201",
+      "from_node_id": "1200",
       "to_node_id": "4612",
       "b1": null,
       "b2": null
      },
      "4617": {
       "from_node_id": "4613",
-      "to_node_id": "1202",
+      "to_node_id": "1201",
       "b1": null,
       "b2": null
      },
      "4618": {
       "from_node_id": "4613",
-      "to_node_id": "1203",
+      "to_node_id": "1202",
       "b1": {
        "x": 9925.8,
        "y": 507.0
@@ -27156,7 +27143,7 @@
       }
      },
      "4619": {
-      "from_node_id": "1204",
+      "from_node_id": "1203",
       "to_node_id": "4612",
       "b1": null,
       "b2": null
@@ -38951,21 +38938,11 @@
     "y": 1243.1,
     "bigg_id": "MAM20072g",
     "name": "N-(9Z-octadecenoyl)-(4R)-hydroxysphinganine",
-    "label_x": 9827.3,
+    "label_x": 9333.3,
     "label_y": 1250.1,
     "node_is_primary": true
    },
    "1180": {
-    "node_type": "metabolite",
-    "x": 9800.3,
-    "y": 1663.1,
-    "bigg_id": "MAM01778g",
-    "name": "elaidate",
-    "label_x": 9763.1,
-    "label_y": 1704.1,
-    "node_is_primary": true
-   },
-   "1181": {
     "node_type": "metabolite",
     "x": 9890.3,
     "y": 1663.1,
@@ -38975,7 +38952,7 @@
     "label_y": 1670.1,
     "node_is_primary": true
    },
-   "1182": {
+   "1181": {
     "node_type": "metabolite",
     "x": 9738.3,
     "y": 1413.1,
@@ -38985,7 +38962,7 @@
     "label_y": 1419.8,
     "node_is_primary": false
    },
-   "1183": {
+   "1182": {
     "node_type": "metabolite",
     "x": 5530.4,
     "y": 7427.1,
@@ -38995,7 +38972,7 @@
     "label_y": 7399.1,
     "node_is_primary": true
    },
-   "1184": {
+   "1183": {
     "node_type": "metabolite",
     "x": 5530.4,
     "y": 7517.1,
@@ -39005,7 +38982,7 @@
     "label_y": 7558.1,
     "node_is_primary": true
    },
-   "1185": {
+   "1184": {
     "node_type": "metabolite",
     "x": 5950.4,
     "y": 7427.1,
@@ -39015,7 +38992,7 @@
     "label_y": 7399.1,
     "node_is_primary": true
    },
-   "1186": {
+   "1185": {
     "node_type": "metabolite",
     "x": 5780.4,
     "y": 7489.1,
@@ -39025,7 +39002,7 @@
     "label_y": 7495.8,
     "node_is_primary": false
    },
-   "1187": {
+   "1186": {
     "node_type": "metabolite",
     "x": 6266.6,
     "y": 7427.1,
@@ -39035,7 +39012,7 @@
     "label_y": 7399.1,
     "node_is_primary": true
    },
-   "1188": {
+   "1187": {
     "node_type": "metabolite",
     "x": 6266.6,
     "y": 7517.1,
@@ -39045,7 +39022,7 @@
     "label_y": 7558.1,
     "node_is_primary": true
    },
-   "1189": {
+   "1188": {
     "node_type": "metabolite",
     "x": 6686.6,
     "y": 7427.1,
@@ -39055,7 +39032,7 @@
     "label_y": 7399.1,
     "node_is_primary": true
    },
-   "1190": {
+   "1189": {
     "node_type": "metabolite",
     "x": 6516.6,
     "y": 7489.1,
@@ -39065,7 +39042,7 @@
     "label_y": 7495.8,
     "node_is_primary": false
    },
-   "1191": {
+   "1190": {
     "node_type": "metabolite",
     "x": 8916.9,
     "y": 1095.9,
@@ -39075,17 +39052,17 @@
     "label_y": 1067.9,
     "node_is_primary": true
    },
-   "1192": {
+   "1191": {
     "node_type": "metabolite",
     "x": 9336.9,
     "y": 1185.9,
     "bigg_id": "MAM02929g",
     "name": "sphingosine",
-    "label_x": 9278.0,
-    "label_y": 1226.9,
+    "label_x": 9363.9,
+    "label_y": 1192.9,
     "node_is_primary": true
    },
-   "1193": {
+   "1192": {
     "node_type": "metabolite",
     "x": 9086.9,
     "y": 1157.9,
@@ -39095,7 +39072,7 @@
     "label_y": 1164.6,
     "node_is_primary": false
    },
-   "1194": {
+   "1193": {
     "node_type": "metabolite",
     "x": 9064.1,
     "y": 1537.6,
@@ -39105,7 +39082,7 @@
     "label_y": 1509.6,
     "node_is_primary": true
    },
-   "1195": {
+   "1194": {
     "node_type": "metabolite",
     "x": 9484.1,
     "y": 1627.6,
@@ -39115,7 +39092,7 @@
     "label_y": 1668.6,
     "node_is_primary": true
    },
-   "1196": {
+   "1195": {
     "node_type": "metabolite",
     "x": 9234.1,
     "y": 1599.6,
@@ -39125,7 +39102,7 @@
     "label_y": 1606.3,
     "node_is_primary": false
    },
-   "1197": {
+   "1196": {
     "node_type": "metabolite",
     "x": 9505.8,
     "y": 801.4,
@@ -39135,7 +39112,7 @@
     "label_y": 773.4,
     "node_is_primary": true
    },
-   "1198": {
+   "1197": {
     "node_type": "metabolite",
     "x": 9925.8,
     "y": 801.4,
@@ -39145,7 +39122,7 @@
     "label_y": 773.4,
     "node_is_primary": true
    },
-   "1199": {
+   "1198": {
     "node_type": "metabolite",
     "x": 9925.8,
     "y": 891.4,
@@ -39155,7 +39132,7 @@
     "label_y": 898.4,
     "node_is_primary": true
    },
-   "1200": {
+   "1199": {
     "node_type": "metabolite",
     "x": 9675.8,
     "y": 863.4,
@@ -39165,7 +39142,7 @@
     "label_y": 870.1,
     "node_is_primary": false
    },
-   "1201": {
+   "1200": {
     "node_type": "metabolite",
     "x": 9505.8,
     "y": 507.0,
@@ -39175,17 +39152,17 @@
     "label_y": 479.0,
     "node_is_primary": true
    },
-   "1202": {
+   "1201": {
     "node_type": "metabolite",
     "x": 9925.8,
     "y": 507.0,
-    "bigg_id": "MAM01778g",
-    "name": "elaidate",
-    "label_x": 9888.6,
+    "bigg_id": "MAM02646g",
+    "name": "oleate",
+    "label_x": 9896.9,
     "label_y": 479.0,
     "node_is_primary": true
    },
-   "1203": {
+   "1202": {
     "node_type": "metabolite",
     "x": 9925.8,
     "y": 597.0,
@@ -39195,7 +39172,7 @@
     "label_y": 638.0,
     "node_is_primary": true
    },
-   "1204": {
+   "1203": {
     "node_type": "metabolite",
     "x": 9675.8,
     "y": 569.0,
@@ -39204,6 +39181,16 @@
     "label_x": 9622.7,
     "label_y": 575.7,
     "node_is_primary": false
+   },
+   "1204": {
+    "node_type": "metabolite",
+    "x": 9650.3,
+    "y": 1453.1,
+    "bigg_id": "MAM02646g",
+    "name": "oleate",
+    "label_x": 9565.5,
+    "label_y": 1460.1,
+    "node_is_primary": true
    },
    "1205": {
     "node_type": "midmarker",
@@ -43877,13 +43864,13 @@
    },
    "4552": {
     "node_type": "multimarker",
-    "x": 9798.6,
-    "y": 1433.2
+    "x": 9803.2,
+    "y": 1433.3
    },
    "4553": {
     "node_type": "multimarker",
-    "x": 9802.0,
-    "y": 1473.0
+    "x": 9797.4,
+    "y": 1472.9
    },
    "4561": {
     "node_type": "midmarker",
@@ -43922,13 +43909,13 @@
    },
    "4582": {
     "node_type": "multimarker",
-    "x": 9106.9,
-    "y": 1097.1
+    "x": 9107.7,
+    "y": 1090.2
    },
    "4583": {
     "node_type": "multimarker",
-    "x": 9146.9,
-    "y": 1094.7
+    "x": 9146.1,
+    "y": 1101.6
    },
    "4591": {
     "node_type": "midmarker",

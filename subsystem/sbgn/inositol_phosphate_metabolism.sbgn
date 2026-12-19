@@ -2678,10 +2678,6 @@
       <label text="PIP5K1A"/>
       <bbox x="3433.3" y="3146.5" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene315">
-      <label text="IPMK"/>
-      <bbox x="2077.3" y="1481.9" w="60.0" h="30.0"/>
-    </glyph>
     <glyph class="process" id="process_MAR08826">
       <label text="MAR08826"/>
       <bbox x="4510.8" y="1565.3" w="30.0" h="30.0"/>
@@ -2787,8 +2783,8 @@
     <glyph class="process" id="process_MAR04308">
       <label text="MAR04308"/>
       <bbox x="693.5" y="1472.4" w="30.0" h="30.0"/>
-      <port id="process_MAR04308.1" x="683.5" y="1487.4"/>
-      <port id="process_MAR04308.2" x="733.5" y="1487.4"/>
+      <port id="process_MAR04308.1" x="733.5" y="1487.4"/>
+      <port id="process_MAR04308.2" x="683.5" y="1487.4"/>
     </glyph>
     <glyph class="process" id="process_MAR08829">
       <label text="MAR08829"/>
@@ -3639,13 +3635,13 @@
       <start x="2238.6" y="2179.9"/>
       <end x="2238.5" y="2104.8"/>
     </arc>
-    <arc class="consumption" id="process_MAR04308_c0" source="met56" target="process_MAR04308.1">
-      <start x="599.7" y="1487.4"/>
-      <end x="683.5" y="1487.4"/>
+    <arc class="production" id="process_MAR04308_p0" source="process_MAR04308.2" target="met56">
+      <start x="683.5" y="1487.4"/>
+      <end x="599.7" y="1487.4"/>
     </arc>
-    <arc class="production" id="process_MAR04308_p1" source="process_MAR04308.2" target="met73">
-      <start x="733.5" y="1487.4"/>
-      <end x="822.8" y="1487.4"/>
+    <arc class="consumption" id="process_MAR04308_c1" source="met73" target="process_MAR04308.1">
+      <start x="822.8" y="1487.4"/>
+      <end x="733.5" y="1487.4"/>
     </arc>
     <arc class="catalysis" id="process_MAR04308_e0" source="gene63" target="process_MAR04308">
       <start x="708.6" y="1562.4"/>
@@ -5355,10 +5351,6 @@
     <arc class="production" id="process_MAR10067_p3" source="process_MAR10067.2" target="met292">
       <start x="2017.2" y="1521.9"/>
       <end x="1941.4" y="1572.8"/>
-    </arc>
-    <arc class="catalysis" id="process_MAR10067_e0" source="gene315" target="process_MAR10067">
-      <start x="2107.3" y="1496.9"/>
-      <end x="2017.2" y="1496.9"/>
     </arc>
     <arc class="consumption" id="process_MAR10068_c0" source="met127" target="process_MAR10068.1">
       <start x="1817.3" y="1730.3"/>

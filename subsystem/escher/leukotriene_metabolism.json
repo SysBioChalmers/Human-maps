@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Leukotriene metabolism (Human-GEM 2.1.1)",
+  "map_name": "Leukotriene metabolism (Human-GEM 2.2.0)",
   "map_id": "leukotriene_metabolism",
-  "map_description": "Leukotriene metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Leukotriene metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -177,20 +177,20 @@
     }
    },
    "728": {
-    "name": "acetyl-CoA C-acyltransferase",
+    "name": "acetyl-CoA C-acyltransferase (3-oxo-5(S),12(R)-dihydroxy-eicosa-8-trans-6,14-cis-trienoyl-CoA)",
     "bigg_id": "MAR01277",
     "reversibility": false,
     "label_x": 9531.1,
     "label_y": 1007.5,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000167306",
+    "gene_reaction_rule": "ENSG00000060971 or ENSG00000116171",
     "genes": [
      {
       "bigg_id": "ENSG00000060971",
       "name": "ACAA1"
      },
      {
-      "bigg_id": "ENSG00000167306",
-      "name": "MYO5B"
+      "bigg_id": "ENSG00000116171",
+      "name": "SCP2"
      }
     ],
     "metabolites": [
@@ -251,12 +251,12 @@
     }
    },
    "738": {
-    "name": "acetyl-CoA C-acyltransferase",
+    "name": "acetyl-CoA C-acyltransferase (3-oxo-5(S),12(R)-dihydroxy-eicosa-8-trans-6,14-cis-trienoyl-CoA)",
     "bigg_id": "MAR01276",
     "reversibility": false,
     "label_x": 2931.5,
     "label_y": 4108.3,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -265,10 +265,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -497,21 +493,13 @@
     }
    },
    "760": {
-    "name": "3-hydroxyacyl-CoA dehydrogenase",
+    "name": "3-hydroxyacyl-CoA dehydrogenase (3(S),5(S),12(R)-trihydroxy-eicosa-8-trans-6,14-cis-trienoyl-CoA)",
     "bigg_id": "MAR01275",
     "reversibility": false,
-    "label_x": 9028.4,
-    "label_y": 1218.0,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000113790 and ENSG00000133835",
+    "label_x": 9042.5,
+    "label_y": 1007.5,
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
-     {
-      "bigg_id": "ENSG00000060971",
-      "name": "ACAA1"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
      {
       "bigg_id": "ENSG00000133835",
       "name": "HSD17B4"
@@ -749,24 +737,20 @@
     }
    },
    "782": {
-    "name": "3-hydroxyacyl-CoA dehydrogenase",
+    "name": "3-hydroxyacyl-CoA dehydrogenase (3(S),5(S),12(R)-trihydroxy-eicosa-8-trans-6,14-cis-trienoyl-CoA)",
     "bigg_id": "MAR01274",
     "reversibility": false,
     "label_x": 2817.6,
     "label_y": 3528.7,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
-     {
-      "bigg_id": "ENSG00000072506",
-      "name": "HSD17B10"
-     },
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
      },
      {
-      "bigg_id": "ENSG00000138796",
-      "name": "HADH"
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      }
     ],
     "metabolites": [
@@ -1132,7 +1116,7 @@
     "reversibility": false,
     "label_x": 9766.6,
     "label_y": 1308.8,
-    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227 or ENSG00000205669",
+    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227",
     "genes": [
      {
       "bigg_id": "ENSG00000097021",
@@ -1153,10 +1137,6 @@
      {
       "bigg_id": "ENSG00000184227",
       "name": "ACOT1"
-     },
-     {
-      "bigg_id": "ENSG00000205669",
-      "name": "ACOT6"
      }
     ],
     "metabolites": [
@@ -1350,7 +1330,7 @@
     "reversibility": false,
     "label_x": 2931.5,
     "label_y": 4486.4,
-    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227 or ENSG00000205669",
+    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227",
     "genes": [
      {
       "bigg_id": "ENSG00000097021",
@@ -1371,10 +1351,6 @@
      {
       "bigg_id": "ENSG00000184227",
       "name": "ACOT1"
-     },
-     {
-      "bigg_id": "ENSG00000205669",
-      "name": "ACOT6"
      }
     ],
     "metabolites": [
@@ -1675,7 +1651,7 @@
    "874": {
     "name": "cytochrome P450 (5-oxo-6-trans-LTB4)",
     "bigg_id": "MAR01152",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 8982.3,
     "label_y": 1576.2,
     "gene_reaction_rule": "ENSG00000021461 or ENSG00000100197 or ENSG00000106258 or ENSG00000108242 or ENSG00000130649 or ENSG00000134716 or ENSG00000138061 or ENSG00000138109 or ENSG00000138115 or ENSG00000140465 or ENSG00000140505 or ENSG00000142973 or ENSG00000155016 or ENSG00000160868 or ENSG00000160870 or ENSG00000167600 or ENSG00000171903 or ENSG00000186160 or ENSG00000186204 or ENSG00000186526 or ENSG00000197408 or ENSG00000197446 or ENSG00000197838 or ENSG00000198077 or ENSG00000255974",
@@ -1849,28 +1825,16 @@
     }
    },
    "883": {
-    "name": "enoyl-CoA hydratase",
+    "name": "enoyl-CoA hydratase (5(S),12(R)-dihydroxy-eicosa-2,8-trans-6,14-cis-tetraenoyl-CoA)",
     "bigg_id": "MAR01273",
     "reversibility": false,
-    "label_x": 8512.0,
-    "label_y": 1218.0,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000113790 and ENSG00000167969 and ENSG00000198721",
+    "label_x": 8556.2,
+    "label_y": 1221.0,
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
      {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
-     {
-      "bigg_id": "ENSG00000167969",
-      "name": "ECI1"
-     },
-     {
-      "bigg_id": "ENSG00000198721",
-      "name": "ECI2"
+      "bigg_id": "ENSG00000133835",
+      "name": "HSD17B4"
      }
     ],
     "metabolites": [
@@ -2027,7 +1991,7 @@
     }
    },
    "904": {
-    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex",
+    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex (5(S),12(R)-dihydroxy-eicosa-2,8-trans-6,14-cis-tetraenoyl-CoA)",
     "bigg_id": "MAR01272",
     "reversibility": false,
     "label_x": 2593.0,
@@ -2089,7 +2053,7 @@
    "915": {
     "name": "cytochrome P450 (5-oxo-6-trans-LTB4)",
     "bigg_id": "MAR01151",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 7421.7,
     "label_y": 4234.2,
     "gene_reaction_rule": "ENSG00000021461 or ENSG00000100197 or ENSG00000106258 or ENSG00000130649 or ENSG00000134716 or ENSG00000138061 or ENSG00000138109 or ENSG00000138115 or ENSG00000140465 or ENSG00000140505 or ENSG00000142973 or ENSG00000155016 or ENSG00000160868 or ENSG00000167600 or ENSG00000171903 or ENSG00000186160 or ENSG00000186204 or ENSG00000186526 or ENSG00000197446 or ENSG00000197838 or ENSG00000198077 or ENSG00000255974",
@@ -2251,7 +2215,7 @@
     }
    },
    "925": {
-    "name": "acyl-CoA oxidase (10,11-dihydro-LTB4-CoA)",
+    "name": "acyl-CoA oxidase (10,11-dihydro-LTB4-CoA, FAD)",
     "bigg_id": "MAR01271",
     "reversibility": false,
     "label_x": 8092.3,
@@ -2327,7 +2291,7 @@
    "936": {
     "name": "cytochrome P450 (5-oxo-6-trans-LTB4)",
     "bigg_id": "MAR01150",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 3352.6,
     "label_y": 5321.1,
     "gene_reaction_rule": "ENSG00000021461 or ENSG00000108242 or ENSG00000130649 or ENSG00000134716 or ENSG00000138061 or ENSG00000138109 or ENSG00000138115 or ENSG00000140465 or ENSG00000140505 or ENSG00000142973 or ENSG00000155016 or ENSG00000160868 or ENSG00000160870 or ENSG00000167600 or ENSG00000171903 or ENSG00000186160 or ENSG00000186204 or ENSG00000186526 or ENSG00000197408 or ENSG00000197446 or ENSG00000197838 or ENSG00000198077 or ENSG00000255974",
@@ -2493,10 +2457,10 @@
     }
    },
    "946": {
-    "name": "acyl-CoA oxidase (10,11-dihydro-LTB4-CoA)",
+    "name": "acyl-CoA oxidase (10,11-dihydro-LTB4-CoA, O2)",
     "bigg_id": "MAR01270",
     "reversibility": false,
-    "label_x": 2254.5,
+    "label_x": 2199.5,
     "label_y": 3665.5,
     "gene_reaction_rule": "ENSG00000072778 or ENSG00000115361 or ENSG00000177646",
     "genes": [
@@ -2675,12 +2639,12 @@
     }
    },
    "967": {
-    "name": "acetyl-CoA C-acyltransferase",
+    "name": "acetyl-CoA C-acyltransferase (3,5-dioxo-12(R)-hydroxy-eicosa-(8E,10E,14Z)-trienoyl-CoA)",
     "bigg_id": "MAR01167",
     "reversibility": false,
     "label_x": 3462.5,
     "label_y": 3437.8,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -2689,10 +2653,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -2871,21 +2831,13 @@
     }
    },
    "990": {
-    "name": "3-hydroxyacyl-CoA dehydrogenase",
+    "name": "3-hydroxyacyl-CoA dehydrogenase (3(S),12(R)-dihydroxy-5-oxo-eicosa-(8E,10E,14Z)-trienoyl-CoA)",
     "bigg_id": "MAR01166",
     "reversibility": false,
-    "label_x": 7204.6,
-    "label_y": 1919.7,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000113790 and ENSG00000133835",
+    "label_x": 7218.7,
+    "label_y": 1709.2,
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
-     {
-      "bigg_id": "ENSG00000060971",
-      "name": "ACAA1"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
      {
       "bigg_id": "ENSG00000133835",
       "name": "HSD17B4"
@@ -3054,24 +3006,20 @@
     }
    },
    "1014": {
-    "name": "3-hydroxyacyl-CoA dehydrogenase",
+    "name": "3-hydroxyacyl-CoA dehydrogenase (3(S),12(R)-dihydroxy-5-oxo-eicosa-(8E,10E,14Z)-trienoyl-CoA)",
     "bigg_id": "MAR01165",
     "reversibility": false,
-    "label_x": 3818.1,
-    "label_y": 3778.1,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "label_x": 3704.2,
+    "label_y": 3921.1,
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
-     {
-      "bigg_id": "ENSG00000072506",
-      "name": "HSD17B10"
-     },
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
      },
      {
-      "bigg_id": "ENSG00000138796",
-      "name": "HADH"
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      }
     ],
     "metabolites": [
@@ -3146,24 +3094,12 @@
     "bigg_id": "MAR01164",
     "reversibility": false,
     "label_x": 7711.0,
-    "label_y": 1709.2,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000113790 and ENSG00000167969 and ENSG00000198721",
+    "label_y": 1922.7,
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
      {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
-     {
-      "bigg_id": "ENSG00000167969",
-      "name": "ECI1"
-     },
-     {
-      "bigg_id": "ENSG00000198721",
-      "name": "ECI2"
+      "bigg_id": "ENSG00000133835",
+      "name": "HSD17B4"
      }
     ],
     "metabolites": [
@@ -3569,20 +3505,20 @@
     }
    },
    "1075": {
-    "name": "acetyl-CoA C-acyltransferase",
+    "name": "acetyl-CoA C-acyltransferase (3,5-dioxo-12(R)-hydroxy-eicosa-(8E,10E,14Z)-trienoyl-CoA)",
     "bigg_id": "MAR01168",
     "reversibility": false,
-    "label_x": 6745.8,
-    "label_y": 1919.7,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000167306",
+    "label_x": 6729.9,
+    "label_y": 1952.7,
+    "gene_reaction_rule": "ENSG00000060971 or ENSG00000116171",
     "genes": [
      {
       "bigg_id": "ENSG00000060971",
       "name": "ACAA1"
      },
      {
-      "bigg_id": "ENSG00000167306",
-      "name": "MYO5B"
+      "bigg_id": "ENSG00000116171",
+      "name": "SCP2"
      }
     ],
     "metabolites": [
@@ -3957,24 +3893,20 @@
     }
    },
    "1120": {
-    "name": "3-hydroxyacyl-CoA dehydrogenase",
+    "name": "3-hydroxyacyl-CoA dehydrogenase (3(S),12(S)-dihydroxy-5-oxo-eicosa-(8E,10E,14Z)-trienoyl-CoA)",
     "bigg_id": "MAR01208",
     "reversibility": false,
     "label_x": 4818.6,
     "label_y": 3437.8,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
-     {
-      "bigg_id": "ENSG00000072506",
-      "name": "HSD17B10"
-     },
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
      },
      {
-      "bigg_id": "ENSG00000138796",
-      "name": "HADH"
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      }
     ],
     "metabolites": [
@@ -4048,25 +3980,13 @@
     "name": "enoyl-CoA hydratase (5-oxo-12(S)-hydroxy-eicosa-(2E,8E,10E,14Z)-tetraenoyl-CoA)",
     "bigg_id": "MAR01207",
     "reversibility": false,
-    "label_x": 7174.6,
-    "label_y": 2427.5,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000113790 and ENSG00000167969 and ENSG00000198721",
+    "label_x": 7218.7,
+    "label_y": 2430.5,
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
      {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
-     {
-      "bigg_id": "ENSG00000167969",
-      "name": "ECI1"
-     },
-     {
-      "bigg_id": "ENSG00000198721",
-      "name": "ECI2"
+      "bigg_id": "ENSG00000133835",
+      "name": "HSD17B4"
      }
     ],
     "metabolites": [
@@ -4117,7 +4037,7 @@
     }
    },
    "1138": {
-    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex",
+    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex (5-oxo-12(S)-hydroxy-eicosa-(2E,8E,10E,14Z)-tetraenoyl-CoA)",
     "bigg_id": "MAR01206",
     "reversibility": false,
     "label_x": 4511.7,
@@ -4247,21 +4167,13 @@
     }
    },
    "1159": {
-    "name": "3-hydroxyacyl-CoA dehydrogenase",
+    "name": "3-hydroxyacyl-CoA dehydrogenase (3(S),12(S)-dihydroxy-5-oxo-eicosa-(8E,10E,14Z)-trienoyl-CoA)",
     "bigg_id": "MAR01209",
     "reversibility": false,
     "label_x": 6729.9,
-    "label_y": 2460.5,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000113790 and ENSG00000133835",
+    "label_y": 2495.5,
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
-     {
-      "bigg_id": "ENSG00000060971",
-      "name": "ACAA1"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
      {
       "bigg_id": "ENSG00000133835",
       "name": "HSD17B4"
@@ -4423,11 +4335,11 @@
     }
    },
    "1179": {
-    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex",
+    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex (5-oxo-12(R)-hydroxy-eicosa-(2E,8E,10E,14Z)-tetraenoyl-CoA)",
     "bigg_id": "MAR01163",
     "reversibility": false,
     "label_x": 3704.2,
-    "label_y": 4058.4,
+    "label_y": 4336.9,
     "gene_reaction_rule": "ENSG00000084754",
     "genes": [
      {
@@ -4483,11 +4395,11 @@
     }
    },
    "1189": {
-    "name": "acyl-CoA oxidase (5-oxo-12(R)-hydroxy-eicosa-(8E,10E,14Z)-trienoyl-CoA)",
+    "name": "acyl-CoA oxidase (5-oxo-12(R)-hydroxy-eicosa-(8E,10E,14Z)-trienoyl-CoA, FAD)",
     "bigg_id": "MAR01162",
     "reversibility": false,
     "label_x": 8205.5,
-    "label_y": 1897.7,
+    "label_y": 1952.7,
     "gene_reaction_rule": "ENSG00000087008 or ENSG00000161533",
     "genes": [
      {
@@ -4645,10 +4557,10 @@
     }
    },
    "1210": {
-    "name": "acyl-CoA oxidase (5-oxo-12(R)-hydroxy-eicosa-(8E,10E,14Z)-trienoyl-CoA)",
+    "name": "acyl-CoA oxidase (5-oxo-12(R)-hydroxy-eicosa-(8E,10E,14Z)-trienoyl-CoA, O2)",
     "bigg_id": "MAR01161",
     "reversibility": false,
-    "label_x": 3500.4,
+    "label_x": 3818.1,
     "label_y": 4614.3,
     "gene_reaction_rule": "ENSG00000087008 or ENSG00000161533",
     "genes": [
@@ -4722,8 +4634,8 @@
     "name": "long-chain-fatty-acid-CoA ligase (6,7-dihydro-5-oxo-LTB4)",
     "bigg_id": "MAR01160",
     "reversibility": false,
-    "label_x": 8642.8,
-    "label_y": 1934.7,
+    "label_x": 8656.9,
+    "label_y": 1922.7,
     "gene_reaction_rule": "ENSG00000068366 or ENSG00000103740 or ENSG00000123983 or ENSG00000130377 or ENSG00000140284 or ENSG00000151726 or ENSG00000164398 or ENSG00000197142",
     "genes": [
      {
@@ -4931,11 +4843,11 @@
     }
    },
    "1242": {
-    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex",
+    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex ((18E)-20-oxo-20-CoA-LTB4)",
     "bigg_id": "MAR01255",
     "reversibility": false,
-    "label_x": 1195.5,
-    "label_y": 4629.4,
+    "label_x": 1309.4,
+    "label_y": 4486.4,
     "gene_reaction_rule": "ENSG00000084754",
     "genes": [
      {
@@ -5097,7 +5009,7 @@
     }
    },
    "1264": {
-    "name": "acyl-CoA oxidase (20-CoA-20-oxo-LTB4)",
+    "name": "acyl-CoA oxidase (20-CoA-20-oxo-LTB4, FAD)",
     "bigg_id": "MAR01254",
     "reversibility": false,
     "label_x": 9239.9,
@@ -5173,7 +5085,7 @@
    "1276": {
     "name": "aldehyde dehydrogenase (NAD(+)) (20-COOH-LTB4)",
     "bigg_id": "MAR01133",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 1684.9,
     "label_y": 4060.3,
     "gene_reaction_rule": "ENSG00000072210 or ENSG00000111275 or ENSG00000137124 or ENSG00000143149 or ENSG00000164904",
@@ -5202,27 +5114,27 @@
     "metabolites": [
      {
       "bigg_id": "MAM00585m",
-      "coefficient": -1.0
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM00600m",
-      "coefficient": 1.0
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02039m",
-      "coefficient": -2.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040m",
-      "coefficient": 1.0
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02552m",
-      "coefficient": 1.0
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02553m",
-      "coefficient": -1.0
+      "coefficient": 1.0
      }
     ],
     "segments": {
@@ -5239,49 +5151,49 @@
       "b2": null
      },
      "1270": {
-      "from_node_id": "210",
-      "to_node_id": "1266",
+      "from_node_id": "1267",
+      "to_node_id": "210",
       "b1": null,
       "b2": null
      },
      "1271": {
-      "from_node_id": "211",
-      "to_node_id": "1266",
+      "from_node_id": "1267",
+      "to_node_id": "211",
       "b1": null,
       "b2": null
      },
      "1272": {
-      "from_node_id": "212",
-      "to_node_id": "1266",
+      "from_node_id": "1267",
+      "to_node_id": "212",
       "b1": null,
       "b2": null
      },
      "1273": {
-      "from_node_id": "1267",
-      "to_node_id": "213",
+      "from_node_id": "213",
+      "to_node_id": "1266",
       "b1": null,
       "b2": null
      },
      "1274": {
-      "from_node_id": "1267",
-      "to_node_id": "214",
+      "from_node_id": "214",
+      "to_node_id": "1266",
       "b1": null,
       "b2": null
      },
      "1275": {
-      "from_node_id": "1267",
-      "to_node_id": "215",
+      "from_node_id": "215",
+      "to_node_id": "1266",
       "b1": null,
       "b2": null
      }
     }
    },
    "1286": {
-    "name": "acyl-CoA oxidase (20-CoA-20-oxo-LTB4)",
+    "name": "acyl-CoA oxidase (20-CoA-20-oxo-LTB4, O2)",
     "bigg_id": "MAR01253",
     "reversibility": false,
     "label_x": 1195.5,
-    "label_y": 3989.7,
+    "label_y": 4268.2,
     "gene_reaction_rule": "ENSG00000072778 or ENSG00000115361 or ENSG00000177646",
     "genes": [
      {
@@ -5643,7 +5555,7 @@
    "1331": {
     "name": "13,14-dihydro-15-oxo-lipoxin A4 oxidation",
     "bigg_id": "MAR01098",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 1880.4,
     "label_y": 728.9,
     "gene_reaction_rule": "ENSG00000099377 or ENSG00000100867 or ENSG00000109854 or ENSG00000138400 or ENSG00000139988 or ENSG00000145439 or ENSG00000159692 or ENSG00000164039 or ENSG00000167733 or ENSG00000170426 or ENSG00000170786 or ENSG00000183921 or ENSG00000184860 or ENSG00000186153 or ENSG00000187134 or ENSG00000197894 or ENSG00000198074 or ENSG00000198189 or ENSG00000198610 or ENSG00000204228 or ENSG00000227471 or ENSG00000240857",
@@ -5740,23 +5652,23 @@
     "metabolites": [
      {
       "bigg_id": "MAM00339c",
-      "coefficient": -1.0
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM00394c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02039c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02554c",
       "coefficient": -1.0
      },
      {
-      "bigg_id": "MAM02555c",
+      "bigg_id": "MAM02039c",
+      "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02554c",
       "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02555c",
+      "coefficient": -1.0
      }
     ],
     "segments": {
@@ -5773,32 +5685,32 @@
       "b2": null
      },
      "1326": {
-      "from_node_id": "234",
-      "to_node_id": "1322",
+      "from_node_id": "1323",
+      "to_node_id": "234",
       "b1": null,
       "b2": null
      },
      "1327": {
-      "from_node_id": "226",
-      "to_node_id": "1322",
+      "from_node_id": "1323",
+      "to_node_id": "226",
       "b1": null,
       "b2": null
      },
      "1328": {
-      "from_node_id": "1323",
-      "to_node_id": "235",
+      "from_node_id": "235",
+      "to_node_id": "1322",
       "b1": null,
       "b2": null
      },
      "1329": {
-      "from_node_id": "1323",
-      "to_node_id": "236",
+      "from_node_id": "236",
+      "to_node_id": "1322",
       "b1": null,
       "b2": null
      },
      "1330": {
-      "from_node_id": "1323",
-      "to_node_id": "237",
+      "from_node_id": "237",
+      "to_node_id": "1322",
       "b1": null,
       "b2": null
      }
@@ -5810,7 +5722,7 @@
     "reversibility": false,
     "label_x": 1309.4,
     "label_y": 5319.9,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -5819,10 +5731,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -6016,16 +5924,8 @@
     "reversibility": false,
     "label_x": 8366.6,
     "label_y": 795.2,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000113790 and ENSG00000133835",
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
-     {
-      "bigg_id": "ENSG00000060971",
-      "name": "ACAA1"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
      {
       "bigg_id": "ENSG00000133835",
       "name": "HSD17B4"
@@ -6226,19 +6126,15 @@
     "reversibility": false,
     "label_x": 1081.7,
     "label_y": 4905.2,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
-     {
-      "bigg_id": "ENSG00000072506",
-      "name": "HSD17B10"
-     },
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
      },
      {
-      "bigg_id": "ENSG00000138796",
-      "name": "HADH"
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      }
     ],
     "metabolites": [
@@ -6369,23 +6265,11 @@
     "reversibility": false,
     "label_x": 8796.0,
     "label_y": 828.3,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000113790 and ENSG00000167969 and ENSG00000198721",
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
      {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
-     {
-      "bigg_id": "ENSG00000167969",
-      "name": "ECI1"
-     },
-     {
-      "bigg_id": "ENSG00000198721",
-      "name": "ECI2"
+      "bigg_id": "ENSG00000133835",
+      "name": "HSD17B4"
      }
     ],
     "metabolites": [
@@ -6554,7 +6438,7 @@
    "1433": {
     "name": "arachidonate 12-lipoxygenase (5,6-epoxytetraene)",
     "bigg_id": "MAR01093",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 3141.4,
     "label_y": 789.4,
     "gene_reaction_rule": "ENSG00000012779 or ENSG00000108839",
@@ -6571,31 +6455,31 @@
     "metabolites": [
      {
       "bigg_id": "MAM01058c",
-      "coefficient": -1.0
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM02039c",
-      "coefficient": 1.0
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02040c",
-      "coefficient": -1.0
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM02362c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02554c",
       "coefficient": -1.0
      },
      {
-      "bigg_id": "MAM02555c",
+      "bigg_id": "MAM02554c",
       "coefficient": 1.0
      },
      {
+      "bigg_id": "MAM02555c",
+      "coefficient": -1.0
+     },
+     {
       "bigg_id": "MAM02630c",
-      "coefficient": 1.0
+      "coefficient": -1.0
      }
     ],
     "segments": {
@@ -6612,44 +6496,44 @@
       "b2": null
      },
      "1426": {
-      "from_node_id": "271",
-      "to_node_id": "1422",
+      "from_node_id": "1423",
+      "to_node_id": "271",
       "b1": null,
       "b2": null
      },
      "1427": {
-      "from_node_id": "272",
-      "to_node_id": "1422",
+      "from_node_id": "1423",
+      "to_node_id": "272",
       "b1": null,
       "b2": null
      },
      "1428": {
-      "from_node_id": "273",
-      "to_node_id": "1422",
+      "from_node_id": "1423",
+      "to_node_id": "273",
       "b1": null,
       "b2": null
      },
      "1429": {
-      "from_node_id": "1423",
-      "to_node_id": "274",
+      "from_node_id": "274",
+      "to_node_id": "1422",
       "b1": null,
       "b2": null
      },
      "1430": {
-      "from_node_id": "1423",
-      "to_node_id": "275",
+      "from_node_id": "275",
+      "to_node_id": "1422",
       "b1": null,
       "b2": null
      },
      "1431": {
-      "from_node_id": "1423",
-      "to_node_id": "276",
+      "from_node_id": "276",
+      "to_node_id": "1422",
       "b1": null,
       "b2": null
      },
      "1432": {
-      "from_node_id": "1423",
-      "to_node_id": "277",
+      "from_node_id": "277",
+      "to_node_id": "1422",
       "b1": null,
       "b2": null
      }
@@ -7046,8 +6930,8 @@
     "name": "alcohol dehydrogenase (20-OH-LTB4)",
     "bigg_id": "MAR01130",
     "reversibility": true,
-    "label_x": 1843.0,
-    "label_y": 4486.4,
+    "label_x": 1729.1,
+    "label_y": 4629.4,
     "gene_reaction_rule": "ENSG00000147576 or ENSG00000172955 or ENSG00000187758 or ENSG00000196344 or ENSG00000197894 or ENSG00000198099 or ENSG00000248144",
     "genes": [
      {
@@ -8084,7 +7968,7 @@
    "1592": {
     "name": "cytochrome P450 (5-oxo-6-trans-LTB4)",
     "bigg_id": "MAR01149",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 5135.7,
     "label_y": 1867.0,
     "gene_reaction_rule": "ENSG00000021461 or ENSG00000100197 or ENSG00000106258 or ENSG00000130649 or ENSG00000134716 or ENSG00000138061 or ENSG00000138109 or ENSG00000138115 or ENSG00000140465 or ENSG00000140505 or ENSG00000142973 or ENSG00000155016 or ENSG00000160868 or ENSG00000160870 or ENSG00000167600 or ENSG00000171903 or ENSG00000186160 or ENSG00000186204 or ENSG00000197408 or ENSG00000197446 or ENSG00000197838 or ENSG00000198077 or ENSG00000255974",
@@ -8427,15 +8311,15 @@
     "reversibility": false,
     "label_x": 10206.1,
     "label_y": 1865.6,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000167306",
+    "gene_reaction_rule": "ENSG00000060971 or ENSG00000116171",
     "genes": [
      {
       "bigg_id": "ENSG00000060971",
       "name": "ACAA1"
      },
      {
-      "bigg_id": "ENSG00000167306",
-      "name": "MYO5B"
+      "bigg_id": "ENSG00000116171",
+      "name": "SCP2"
      }
     ],
     "metabolites": [
@@ -8609,16 +8493,8 @@
     "reversibility": false,
     "label_x": 9790.5,
     "label_y": 1865.6,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000113790 and ENSG00000133835",
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
-     {
-      "bigg_id": "ENSG00000060971",
-      "name": "ACAA1"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
      {
       "bigg_id": "ENSG00000133835",
       "name": "HSD17B4"
@@ -8780,7 +8656,7 @@
     }
    },
    "1668": {
-    "name": "microsomal epoxide hydrolase (5,6-epoxytetraene)",
+    "name": "microsomal epoxide hydrolase (5,6-epoxytetraene to lipoxin A4)",
     "bigg_id": "MAR01025",
     "reversibility": true,
     "label_x": 2680.4,
@@ -8849,7 +8725,7 @@
     "reversibility": false,
     "label_x": 10333.3,
     "label_y": 1278.8,
-    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227 or ENSG00000205669",
+    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227",
     "genes": [
      {
       "bigg_id": "ENSG00000097021",
@@ -8870,10 +8746,6 @@
      {
       "bigg_id": "ENSG00000184227",
       "name": "ACOT1"
-     },
-     {
-      "bigg_id": "ENSG00000205669",
-      "name": "ACOT6"
      }
     ],
     "metabolites": [
@@ -8994,7 +8866,7 @@
     "reversibility": false,
     "label_x": 7468.9,
     "label_y": 810.2,
-    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227 or ENSG00000205669",
+    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227",
     "genes": [
      {
       "bigg_id": "ENSG00000097021",
@@ -9015,10 +8887,6 @@
      {
       "bigg_id": "ENSG00000184227",
       "name": "ACOT1"
-     },
-     {
-      "bigg_id": "ENSG00000205669",
-      "name": "ACOT6"
      }
     ],
     "metabolites": [
@@ -9094,7 +8962,7 @@
     "reversibility": false,
     "label_x": 1452.9,
     "label_y": 5333.1,
-    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227 or ENSG00000205669",
+    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227",
     "genes": [
      {
       "bigg_id": "ENSG00000097021",
@@ -9115,10 +8983,6 @@
      {
       "bigg_id": "ENSG00000184227",
       "name": "ACOT1"
-     },
-     {
-      "bigg_id": "ENSG00000205669",
-      "name": "ACOT6"
      }
     ],
     "metabolites": [
@@ -9316,15 +9180,15 @@
     "reversibility": false,
     "label_x": 7941.9,
     "label_y": 863.3,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000167306",
+    "gene_reaction_rule": "ENSG00000060971 or ENSG00000116171",
     "genes": [
      {
       "bigg_id": "ENSG00000060971",
       "name": "ACAA1"
      },
      {
-      "bigg_id": "ENSG00000167306",
-      "name": "MYO5B"
+      "bigg_id": "ENSG00000116171",
+      "name": "SCP2"
      }
     ],
     "metabolites": [
@@ -11787,7 +11651,7 @@
    "2030": {
     "name": "unspecific monooxygenase (5-oxo-(6E)-12-epi-LTB4)",
     "bigg_id": "MAR01196",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 8700.3,
     "label_y": 2217.0,
     "gene_reaction_rule": "ENSG00000021461 or ENSG00000100197 or ENSG00000106258 or ENSG00000108242 or ENSG00000130649 or ENSG00000134716 or ENSG00000138061 or ENSG00000138115 or ENSG00000140465 or ENSG00000140505 or ENSG00000142973 or ENSG00000155016 or ENSG00000160868 or ENSG00000160870 or ENSG00000165841 or ENSG00000167600 or ENSG00000171903 or ENSG00000186160 or ENSG00000186204 or ENSG00000197408 or ENSG00000197446 or ENSG00000197838 or ENSG00000198077 or ENSG00000255974",
@@ -11959,7 +11823,7 @@
    "2041": {
     "name": "unspecific monooxygenase (5-oxo-(6E)-12-epi-LTB4)",
     "bigg_id": "MAR01195",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 8547.4,
     "label_y": 4120.1,
     "gene_reaction_rule": "ENSG00000021461 or ENSG00000100197 or ENSG00000106258 or ENSG00000130649 or ENSG00000134716 or ENSG00000138061 or ENSG00000138109 or ENSG00000138115 or ENSG00000140465 or ENSG00000140505 or ENSG00000142973 or ENSG00000155016 or ENSG00000160868 or ENSG00000160870 or ENSG00000165841 or ENSG00000167600 or ENSG00000171903 or ENSG00000186160 or ENSG00000186204 or ENSG00000186526 or ENSG00000197408 or ENSG00000197446 or ENSG00000197838 or ENSG00000198077 or ENSG00000255974",
@@ -12141,7 +12005,7 @@
    "2052": {
     "name": "unspecific monooxygenase (5-oxo-(6E)-12-epi-LTB4)",
     "bigg_id": "MAR01194",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 4714.5,
     "label_y": 4913.5,
     "gene_reaction_rule": "ENSG00000021461 or ENSG00000100197 or ENSG00000106258 or ENSG00000130649 or ENSG00000134716 or ENSG00000138061 or ENSG00000138109 or ENSG00000138115 or ENSG00000140465 or ENSG00000140505 or ENSG00000142973 or ENSG00000155016 or ENSG00000160868 or ENSG00000160870 or ENSG00000165841 or ENSG00000167600 or ENSG00000171903 or ENSG00000186160 or ENSG00000186204 or ENSG00000186526 or ENSG00000197408 or ENSG00000197446 or ENSG00000197838 or ENSG00000198077 or ENSG00000255974",
@@ -12317,7 +12181,7 @@
    "2063": {
     "name": "unspecific monooxygenase (5-oxo-(6E)-12-epi-LTB4)",
     "bigg_id": "MAR01193",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 4137.5,
     "label_y": 2100.5,
     "gene_reaction_rule": "ENSG00000021461 or ENSG00000100197 or ENSG00000106258 or ENSG00000130649 or ENSG00000134716 or ENSG00000138061 or ENSG00000138109 or ENSG00000138115 or ENSG00000140465 or ENSG00000140505 or ENSG00000142973 or ENSG00000155016 or ENSG00000160868 or ENSG00000160870 or ENSG00000165841 or ENSG00000167600 or ENSG00000171903 or ENSG00000186160 or ENSG00000186204 or ENSG00000186526 or ENSG00000197408 or ENSG00000197446 or ENSG00000197838 or ENSG00000198077 or ENSG00000255974",
@@ -14582,11 +14446,11 @@
     }
    },
    "2285": {
-    "name": "leukotriene C4 synthase (GSH)",
+    "name": "leukotriene C4 synthase (leukotriene A4)",
     "bigg_id": "MAR01081",
     "reversibility": false,
     "label_x": 3653.6,
-    "label_y": 942.4,
+    "label_y": 1007.4,
     "gene_reaction_rule": "ENSG00000213316",
     "genes": [
      {
@@ -14935,20 +14799,20 @@
     }
    },
    "2334": {
-    "name": "acetyl-CoA C-acyltransferase",
+    "name": "acetyl-CoA C-acyltransferase (3,5-dioxo-12(S)-hydroxy-eicosa-(8E,10E,14Z)-trienoyl-CoA)",
     "bigg_id": "MAR01211",
     "reversibility": false,
-    "label_x": 6254.0,
-    "label_y": 2427.5,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000167306",
+    "label_x": 6238.1,
+    "label_y": 2460.5,
+    "gene_reaction_rule": "ENSG00000060971 or ENSG00000116171",
     "genes": [
      {
       "bigg_id": "ENSG00000060971",
       "name": "ACAA1"
      },
      {
-      "bigg_id": "ENSG00000167306",
-      "name": "MYO5B"
+      "bigg_id": "ENSG00000116171",
+      "name": "SCP2"
      }
     ],
     "metabolites": [
@@ -15012,25 +14876,13 @@
     "name": "enoyl-CoA hydratase (16e-18-oxo-18-CoA-dinor-LTE4)",
     "bigg_id": "MAR01299",
     "reversibility": false,
-    "label_x": 9847.0,
-    "label_y": 2109.6,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000113790 and ENSG00000167969 and ENSG00000198721",
+    "label_x": 9891.1,
+    "label_y": 2112.7,
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
      {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
-     {
-      "bigg_id": "ENSG00000167969",
-      "name": "ECI1"
-     },
-     {
-      "bigg_id": "ENSG00000198721",
-      "name": "ECI2"
+      "bigg_id": "ENSG00000133835",
+      "name": "HSD17B4"
      }
     ],
     "metabolites": [
@@ -15086,19 +14938,11 @@
     "reversibility": true,
     "label_x": 10206.1,
     "label_y": 2217.6,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000113790 and ENSG00000167969 and ENSG00000198721",
+    "gene_reaction_rule": "ENSG00000198721 or ENSG00000113790",
     "genes": [
-     {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
-     },
      {
       "bigg_id": "ENSG00000113790",
       "name": "EHHADH"
-     },
-     {
-      "bigg_id": "ENSG00000167969",
-      "name": "ECI1"
      },
      {
       "bigg_id": "ENSG00000198721",
@@ -15143,12 +14987,12 @@
     }
    },
    "2361": {
-    "name": "acetyl-CoA C-acyltransferase",
+    "name": "acetyl-CoA C-acyltransferase (3,5-dioxo-12(S)-hydroxy-eicosa-(8E,10E,14Z)-trienoyl-CoA)",
     "bigg_id": "MAR01210",
     "reversibility": false,
     "label_x": 5239.5,
     "label_y": 3778.1,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -15157,10 +15001,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -15388,7 +15228,7 @@
     "reversibility": false,
     "label_x": 6150.6,
     "label_y": 2164.7,
-    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227 or ENSG00000205669",
+    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227",
     "genes": [
      {
       "bigg_id": "ENSG00000097021",
@@ -15409,10 +15249,6 @@
      {
       "bigg_id": "ENSG00000184227",
       "name": "ACOT1"
-     },
-     {
-      "bigg_id": "ENSG00000205669",
-      "name": "ACOT6"
      }
     ],
     "metabolites": [
@@ -15488,7 +15324,7 @@
     "reversibility": false,
     "label_x": 5125.6,
     "label_y": 4126.1,
-    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227 or ENSG00000205669",
+    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227",
     "genes": [
      {
       "bigg_id": "ENSG00000097021",
@@ -15509,10 +15345,6 @@
      {
       "bigg_id": "ENSG00000184227",
       "name": "ACOT1"
-     },
-     {
-      "bigg_id": "ENSG00000205669",
-      "name": "ACOT6"
      }
     ],
     "metabolites": [
@@ -15662,7 +15494,7 @@
     "reversibility": false,
     "label_x": 3334.8,
     "label_y": 3778.1,
-    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227 or ENSG00000205669",
+    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227",
     "genes": [
      {
       "bigg_id": "ENSG00000097021",
@@ -15683,10 +15515,6 @@
      {
       "bigg_id": "ENSG00000184227",
       "name": "ACOT1"
-     },
-     {
-      "bigg_id": "ENSG00000205669",
-      "name": "ACOT6"
      }
     ],
     "metabolites": [
@@ -15880,7 +15708,7 @@
     "reversibility": true,
     "label_x": 9553.1,
     "label_y": 2618.2,
-    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227 or ENSG00000205669",
+    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227",
     "genes": [
      {
       "bigg_id": "ENSG00000097021",
@@ -15901,10 +15729,6 @@
      {
       "bigg_id": "ENSG00000184227",
       "name": "ACOT1"
-     },
-     {
-      "bigg_id": "ENSG00000205669",
-      "name": "ACOT6"
      }
     ],
     "metabolites": [
@@ -15980,15 +15804,15 @@
     "reversibility": false,
     "label_x": 9434.7,
     "label_y": 2968.4,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000167306",
+    "gene_reaction_rule": "ENSG00000060971 or ENSG00000116171",
     "genes": [
      {
       "bigg_id": "ENSG00000060971",
       "name": "ACAA1"
      },
      {
-      "bigg_id": "ENSG00000167306",
-      "name": "MYO5B"
+      "bigg_id": "ENSG00000116171",
+      "name": "SCP2"
      }
     ],
     "metabolites": [
@@ -16054,16 +15878,8 @@
     "reversibility": false,
     "label_x": 8978.2,
     "label_y": 3003.4,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000113790 and ENSG00000133835",
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
-     {
-      "bigg_id": "ENSG00000060971",
-      "name": "ACAA1"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
      {
       "bigg_id": "ENSG00000133835",
       "name": "HSD17B4"
@@ -16142,7 +15958,7 @@
     "reversibility": false,
     "label_x": 6238.1,
     "label_y": 1987.7,
-    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227 or ENSG00000205669",
+    "gene_reaction_rule": "ENSG00000097021 or ENSG00000119673 or ENSG00000136881 or ENSG00000177465 or ENSG00000184227",
     "genes": [
      {
       "bigg_id": "ENSG00000097021",
@@ -16163,10 +15979,6 @@
      {
       "bigg_id": "ENSG00000184227",
       "name": "ACOT1"
-     },
-     {
-      "bigg_id": "ENSG00000205669",
-      "name": "ACOT6"
      }
     ],
     "metabolites": [
@@ -16242,23 +16054,11 @@
     "reversibility": false,
     "label_x": 8539.2,
     "label_y": 2968.4,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000113790 and ENSG00000167969 and ENSG00000198721",
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
      {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
-     {
-      "bigg_id": "ENSG00000167969",
-      "name": "ECI1"
-     },
-     {
-      "bigg_id": "ENSG00000198721",
-      "name": "ECI2"
+      "bigg_id": "ENSG00000133835",
+      "name": "HSD17B4"
      }
     ],
     "metabolites": [
@@ -16309,7 +16109,7 @@
     }
    },
    "2500": {
-    "name": "carbonyl reductase (NADPH) (leukotriene B4)",
+    "name": "carbonyl reductase (NADPH) (leukotriene B4, NAD+)",
     "bigg_id": "MAR01101",
     "reversibility": false,
     "label_x": 2032.3,
@@ -16393,11 +16193,11 @@
     }
    },
    "2511": {
-    "name": "carbonyl reductase (NADPH) (leukotriene B4)",
+    "name": "carbonyl reductase (NADPH) (leukotriene B4, NAD+)",
     "bigg_id": "MAR01100",
     "reversibility": false,
-    "label_x": 3370.7,
-    "label_y": 1518.0,
+    "label_x": 3201.9,
+    "label_y": 1465.0,
     "gene_reaction_rule": "ENSG00000157326 or ENSG00000159228 or ENSG00000159231",
     "genes": [
      {
@@ -16526,7 +16326,7 @@
     }
    },
    "2530": {
-    "name": "carbonyl reductase (NADPH) (leukotriene B4)",
+    "name": "carbonyl reductase (NADPH) (leukotriene B4, NADP+)",
     "bigg_id": "MAR01105",
     "reversibility": false,
     "label_x": 6242.1,
@@ -16614,7 +16414,7 @@
     }
    },
    "2541": {
-    "name": "carbonyl reductase (NADPH) (leukotriene B4)",
+    "name": "carbonyl reductase (NADPH) (leukotriene B4, NAD+)",
     "bigg_id": "MAR01103",
     "reversibility": false,
     "label_x": 6444.7,
@@ -16808,7 +16608,7 @@
     }
    },
    "2564": {
-    "name": "carbonyl reductase (NADPH) (leukotriene B4)",
+    "name": "carbonyl reductase (NADPH) (leukotriene B4, NADP+)",
     "bigg_id": "MAR01102",
     "reversibility": false,
     "label_x": 2032.3,
@@ -17438,7 +17238,7 @@
     }
    },
    "2636": {
-    "name": "carbonyl reductase (NADPH) (leukotriene B4)",
+    "name": "carbonyl reductase (NADPH) (leukotriene B4, NAD+)",
     "bigg_id": "MAR01106",
     "reversibility": false,
     "label_x": 6242.1,
@@ -25489,12 +25289,12 @@
    "1266": {
     "node_type": "multimarker",
     "x": 1805.0,
-    "y": 4092.9
+    "y": 4132.9
    },
    "1267": {
     "node_type": "multimarker",
     "x": 1805.0,
-    "y": 4132.9
+    "y": 4092.9
    },
    "1277": {
     "node_type": "midmarker",
@@ -25563,13 +25363,13 @@
    },
    "1322": {
     "node_type": "multimarker",
-    "x": 1936.3,
-    "y": 858.0
+    "x": 1976.3,
+    "y": 855.8
    },
    "1323": {
     "node_type": "multimarker",
-    "x": 1976.3,
-    "y": 855.8
+    "x": 1936.3,
+    "y": 858.0
    },
    "1332": {
     "node_type": "midmarker",
@@ -25698,13 +25498,13 @@
    },
    "1422": {
     "node_type": "multimarker",
-    "x": 3181.4,
-    "y": 855.7
+    "x": 3221.4,
+    "y": 858.1
    },
    "1423": {
     "node_type": "multimarker",
-    "x": 3221.4,
-    "y": 858.1
+    "x": 3181.4,
+    "y": 855.7
    },
    "1434": {
     "node_type": "midmarker",

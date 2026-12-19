@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Propanoate metabolism (Human-GEM 2.1.1)",
+  "map_name": "Propanoate metabolism (Human-GEM 2.2.0)",
   "map_id": "propanoate_metabolism",
-  "map_description": "Propanoate metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Propanoate metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -717,7 +717,7 @@
    "208": {
     "name": "3-oxopropionyl-CoA:NAD+ oxidoreductase",
     "bigg_id": "MAR09803",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 5188.9,
     "label_y": 653.4,
     "gene_reaction_rule": "",
@@ -725,27 +725,27 @@
     "metabolites": [
      {
       "bigg_id": "MAM02039m",
-      "coefficient": -2.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040m",
-      "coefficient": 1.0
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02444m",
-      "coefficient": -1.0
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM02554m",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02555m",
       "coefficient": -1.0
      },
      {
-      "bigg_id": "MAM03168m",
+      "bigg_id": "MAM02555m",
       "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM03168m",
+      "coefficient": -1.0
      }
     ],
     "segments": {
@@ -762,45 +762,45 @@
       "b2": null
      },
      "202": {
-      "from_node_id": "36",
-      "to_node_id": "198",
+      "from_node_id": "199",
+      "to_node_id": "36",
       "b1": null,
       "b2": null
      },
      "203": {
-      "from_node_id": "12",
-      "to_node_id": "198",
+      "from_node_id": "199",
+      "to_node_id": "12",
       "b1": null,
       "b2": null
      },
      "204": {
-      "from_node_id": "37",
-      "to_node_id": "198",
+      "from_node_id": "199",
+      "to_node_id": "37",
       "b1": null,
       "b2": null
      },
      "205": {
-      "from_node_id": "199",
-      "to_node_id": "22",
+      "from_node_id": "22",
+      "to_node_id": "198",
       "b1": null,
       "b2": null
      },
      "206": {
-      "from_node_id": "199",
-      "to_node_id": "38",
+      "from_node_id": "38",
+      "to_node_id": "198",
       "b1": null,
       "b2": null
      },
      "207": {
-      "from_node_id": "199",
-      "to_node_id": "39",
+      "from_node_id": "39",
+      "to_node_id": "198",
       "b1": null,
       "b2": null
      }
     }
    },
    "220": {
-    "name": "acetate-CoA ligase (adp-forming)",
+    "name": "acetate-CoA ligase (ADP-forming)",
     "bigg_id": "MAR11394",
     "reversibility": false,
     "label_x": 310.2,
@@ -3557,12 +3557,12 @@
    },
    "198": {
     "node_type": "multimarker",
-    "x": 5284.8,
+    "x": 5244.8,
     "y": 781.4
    },
    "199": {
     "node_type": "multimarker",
-    "x": 5244.8,
+    "x": 5284.8,
     "y": 781.4
    },
    "209": {
