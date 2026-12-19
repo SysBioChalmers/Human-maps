@@ -1,10 +1,13 @@
-# Lists the maps of a pull request that need a person, as one comment on the pull request, with the reusable workflow
-# of MetabolicAtlas/data-generation (maps/check_maps.py). The check only reports and never fails.
+# Lists the maps of a pull request that need a person, as one comment on the pull request with a card per cause, with
+# the reusable workflow of MetabolicAtlas/data-generation (maps/review.py). The cards, crops and evidence are kept on the
+# branch maps-review/<branch of the pull request> until the pull request is closed. The check only reports and never
+# fails.
 
 name: Check maps
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, closed]
     paths:
       - "subsystem/**"
       - "compartment/**"
@@ -13,7 +16,7 @@ on:
       - "README.md"
 
 permissions:
-  contents: read
+  contents: write
   pull-requests: write
 
 jobs:
