@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Cysteine and methionine metabolism (Human-GEM 2.1.1)",
+  "map_name": "Cysteine and methionine metabolism (Human-GEM 2.2.0)",
   "map_id": "cysteine_and_methionine_metabolism",
-  "map_description": "Cysteine and methionine metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Cysteine and methionine metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -92,8 +92,8 @@
     "name": "L-cysteine hydrogen-sulfide-lyase (deaminating",
     "bigg_id": "MAR04302",
     "reversibility": false,
-    "label_x": 4064.0,
-    "label_y": 1413.6,
+    "label_x": 4200.0,
+    "label_y": 1270.6,
     "gene_reaction_rule": "ENSG00000116761",
     "genes": [
      {
@@ -269,7 +269,7 @@
     }
    },
    "219": {
-    "name": "sulfotransferase (dehydroalanine)",
+    "name": "dehydroalanine sulfonation (L-cysteate)",
     "bigg_id": "MAR08062",
     "reversibility": false,
     "label_x": 2865.3,
@@ -451,7 +451,7 @@
       }
      },
      "229": {
-      "from_node_id": "160",
+      "from_node_id": "159",
       "to_node_id": "221",
       "b1": null,
       "b2": null
@@ -470,13 +470,13 @@
      },
      "231": {
       "from_node_id": "222",
-      "to_node_id": "161",
+      "to_node_id": "160",
       "b1": null,
       "b2": null
      },
      "232": {
       "from_node_id": "222",
-      "to_node_id": "139",
+      "to_node_id": "138",
       "b1": {
        "x": 2031.1,
        "y": 620.0
@@ -597,13 +597,13 @@
       }
      },
      "244": {
-      "from_node_id": "138",
+      "from_node_id": "137",
       "to_node_id": "235",
       "b1": null,
       "b2": null
      },
      "245": {
-      "from_node_id": "139",
+      "from_node_id": "138",
       "to_node_id": "235",
       "b1": null,
       "b2": null
@@ -622,7 +622,7 @@
      },
      "248": {
       "from_node_id": "236",
-      "to_node_id": "140",
+      "to_node_id": "139",
       "b1": null,
       "b2": null
      }
@@ -746,12 +746,8 @@
     "reversibility": true,
     "label_x": 1414.4,
     "label_y": 1689.7,
-    "gene_reaction_rule": "ENSG00000128309 or ENSG00000128311",
+    "gene_reaction_rule": "ENSG00000128311",
     "genes": [
-     {
-      "bigg_id": "ENSG00000128309",
-      "name": "MPST"
-     },
      {
       "bigg_id": "ENSG00000128311",
       "name": "TST"
@@ -1214,7 +1210,7 @@
      }
     }
    },
-   "335": {
+   "336": {
     "name": "Formation of Sulfocysteine",
     "bigg_id": "MAR08993",
     "reversibility": true,
@@ -1286,10 +1282,16 @@
       "to_node_id": "60",
       "b1": null,
       "b2": null
+     },
+     "335": {
+      "from_node_id": "173",
+      "to_node_id": "327",
+      "b1": null,
+      "b2": null
      }
     }
    },
-   "345": {
+   "346": {
     "name": "Methionine Decarboxylase",
     "bigg_id": "MAR09954",
     "reversibility": false,
@@ -1316,21 +1318,21 @@
      }
     ],
     "segments": {
-     "339": {
-      "from_node_id": "337",
-      "to_node_id": "336",
-      "b1": null,
-      "b2": null
-     },
      "340": {
-      "from_node_id": "336",
-      "to_node_id": "338",
+      "from_node_id": "338",
+      "to_node_id": "337",
       "b1": null,
       "b2": null
      },
      "341": {
+      "from_node_id": "337",
+      "to_node_id": "339",
+      "b1": null,
+      "b2": null
+     },
+     "342": {
       "from_node_id": "61",
-      "to_node_id": "337",
+      "to_node_id": "338",
       "b1": {
        "x": 2620.7,
        "y": 2132.7
@@ -1340,41 +1342,37 @@
        "y": 2132.7
       }
      },
-     "342": {
-      "from_node_id": "62",
-      "to_node_id": "337",
-      "b1": null,
-      "b2": null
-     },
      "343": {
-      "from_node_id": "338",
-      "to_node_id": "63",
+      "from_node_id": "62",
+      "to_node_id": "338",
       "b1": null,
       "b2": null
      },
      "344": {
-      "from_node_id": "338",
+      "from_node_id": "339",
+      "to_node_id": "63",
+      "b1": null,
+      "b2": null
+     },
+     "345": {
+      "from_node_id": "339",
       "to_node_id": "64",
       "b1": null,
       "b2": null
      }
     }
    },
-   "356": {
+   "357": {
     "name": "S-Adenosyl-L-methionine:DNA (cytosine-5-)-methyltransferase",
     "bigg_id": "MAR04072",
     "reversibility": false,
-    "label_x": 3392.0,
-    "label_y": 680.5,
-    "gene_reaction_rule": "(ENSG00000088305 and ENSG00000130816) or ENSG00000107614 or ENSG00000119772 or ENSG00000142182",
+    "label_x": 3437.9,
+    "label_y": 702.5,
+    "gene_reaction_rule": "ENSG00000130816 or ENSG00000119772 or ENSG00000088305",
     "genes": [
      {
       "bigg_id": "ENSG00000088305",
       "name": "DNMT3B"
-     },
-     {
-      "bigg_id": "ENSG00000107614",
-      "name": "TRDMT1"
      },
      {
       "bigg_id": "ENSG00000119772",
@@ -1383,10 +1381,6 @@
      {
       "bigg_id": "ENSG00000130816",
       "name": "DNMT1"
-     },
-     {
-      "bigg_id": "ENSG00000142182",
-      "name": "DNMT3L"
      }
     ],
     "metabolites": [
@@ -1412,51 +1406,51 @@
      }
     ],
     "segments": {
-     "349": {
-      "from_node_id": "347",
-      "to_node_id": "346",
-      "b1": null,
-      "b2": null
-     },
      "350": {
-      "from_node_id": "346",
-      "to_node_id": "348",
+      "from_node_id": "348",
+      "to_node_id": "347",
       "b1": null,
       "b2": null
      },
      "351": {
-      "from_node_id": "65",
-      "to_node_id": "347",
+      "from_node_id": "347",
+      "to_node_id": "349",
       "b1": null,
       "b2": null
      },
      "352": {
-      "from_node_id": "66",
-      "to_node_id": "347",
+      "from_node_id": "65",
+      "to_node_id": "348",
       "b1": null,
       "b2": null
      },
      "353": {
-      "from_node_id": "348",
-      "to_node_id": "67",
+      "from_node_id": "66",
+      "to_node_id": "348",
       "b1": null,
       "b2": null
      },
      "354": {
-      "from_node_id": "348",
-      "to_node_id": "68",
+      "from_node_id": "349",
+      "to_node_id": "67",
       "b1": null,
       "b2": null
      },
      "355": {
-      "from_node_id": "348",
+      "from_node_id": "349",
+      "to_node_id": "68",
+      "b1": null,
+      "b2": null
+     },
+     "356": {
+      "from_node_id": "349",
       "to_node_id": "69",
       "b1": null,
       "b2": null
      }
     }
    },
-   "367": {
+   "368": {
     "name": "thioredoxin-disulfide reductase (NADPH) (cystine)",
     "bigg_id": "MAR03995",
     "reversibility": true,
@@ -1500,21 +1494,21 @@
      }
     ],
     "segments": {
-     "360": {
-      "from_node_id": "358",
-      "to_node_id": "357",
-      "b1": null,
-      "b2": null
-     },
      "361": {
-      "from_node_id": "357",
-      "to_node_id": "359",
+      "from_node_id": "359",
+      "to_node_id": "358",
       "b1": null,
       "b2": null
      },
      "362": {
+      "from_node_id": "358",
+      "to_node_id": "360",
+      "b1": null,
+      "b2": null
+     },
+     "363": {
       "from_node_id": "70",
-      "to_node_id": "358",
+      "to_node_id": "359",
       "b1": {
        "x": 4337.0,
        "y": 2087.0
@@ -1524,26 +1518,26 @@
        "y": 2087.0
       }
      },
-     "363": {
-      "from_node_id": "71",
-      "to_node_id": "358",
-      "b1": null,
-      "b2": null
-     },
      "364": {
-      "from_node_id": "72",
-      "to_node_id": "358",
+      "from_node_id": "71",
+      "to_node_id": "359",
       "b1": null,
       "b2": null
      },
      "365": {
-      "from_node_id": "359",
-      "to_node_id": "73",
+      "from_node_id": "72",
+      "to_node_id": "359",
       "b1": null,
       "b2": null
      },
      "366": {
-      "from_node_id": "359",
+      "from_node_id": "360",
+      "to_node_id": "73",
+      "b1": null,
+      "b2": null
+     },
+     "367": {
+      "from_node_id": "360",
       "to_node_id": "7",
       "b1": {
        "x": 4337.0,
@@ -1556,7 +1550,7 @@
      }
     }
    },
-   "379": {
+   "380": {
     "name": "ATP:L-methionine S-adenosyltransferase",
     "bigg_id": "MAR03875",
     "reversibility": false,
@@ -1600,21 +1594,21 @@
      }
     ],
     "segments": {
-     "371": {
-      "from_node_id": "369",
-      "to_node_id": "368",
-      "b1": null,
-      "b2": null
-     },
      "372": {
-      "from_node_id": "368",
-      "to_node_id": "370",
+      "from_node_id": "370",
+      "to_node_id": "369",
       "b1": null,
       "b2": null
      },
      "373": {
+      "from_node_id": "369",
+      "to_node_id": "371",
+      "b1": null,
+      "b2": null
+     },
+     "374": {
       "from_node_id": "31",
-      "to_node_id": "369",
+      "to_node_id": "370",
       "b1": {
        "x": 2824.7,
        "y": 1523.0
@@ -1624,39 +1618,39 @@
        "y": 1523.0
       }
      },
-     "374": {
-      "from_node_id": "74",
-      "to_node_id": "369",
-      "b1": null,
-      "b2": null
-     },
      "375": {
-      "from_node_id": "75",
-      "to_node_id": "369",
+      "from_node_id": "74",
+      "to_node_id": "370",
       "b1": null,
       "b2": null
      },
      "376": {
-      "from_node_id": "370",
-      "to_node_id": "76",
+      "from_node_id": "75",
+      "to_node_id": "370",
       "b1": null,
       "b2": null
      },
      "377": {
-      "from_node_id": "370",
-      "to_node_id": "77",
+      "from_node_id": "371",
+      "to_node_id": "76",
       "b1": null,
       "b2": null
      },
      "378": {
-      "from_node_id": "370",
+      "from_node_id": "371",
+      "to_node_id": "77",
+      "b1": null,
+      "b2": null
+     },
+     "379": {
+      "from_node_id": "371",
       "to_node_id": "78",
       "b1": null,
       "b2": null
      }
     }
    },
-   "390": {
+   "391": {
     "name": "L-cysteine:NAD+ oxidoreductase",
     "bigg_id": "MAR03996",
     "reversibility": true,
@@ -1687,51 +1681,51 @@
      }
     ],
     "segments": {
-     "383": {
-      "from_node_id": "381",
-      "to_node_id": "380",
-      "b1": null,
-      "b2": null
-     },
      "384": {
-      "from_node_id": "380",
-      "to_node_id": "382",
+      "from_node_id": "382",
+      "to_node_id": "381",
       "b1": null,
       "b2": null
      },
      "385": {
-      "from_node_id": "79",
-      "to_node_id": "381",
+      "from_node_id": "381",
+      "to_node_id": "383",
       "b1": null,
       "b2": null
      },
      "386": {
-      "from_node_id": "70",
-      "to_node_id": "381",
+      "from_node_id": "79",
+      "to_node_id": "382",
       "b1": null,
       "b2": null
      },
      "387": {
-      "from_node_id": "80",
-      "to_node_id": "381",
+      "from_node_id": "70",
+      "to_node_id": "382",
       "b1": null,
       "b2": null
      },
      "388": {
-      "from_node_id": "382",
-      "to_node_id": "81",
+      "from_node_id": "80",
+      "to_node_id": "382",
       "b1": null,
       "b2": null
      },
      "389": {
-      "from_node_id": "382",
+      "from_node_id": "383",
+      "to_node_id": "81",
+      "b1": null,
+      "b2": null
+     },
+     "390": {
+      "from_node_id": "383",
       "to_node_id": "7",
       "b1": null,
       "b2": null
      }
     }
    },
-   "400": {
+   "401": {
     "name": "S-Adenosyl-L-homocysteine hydrolase",
     "bigg_id": "MAR03877",
     "reversibility": false,
@@ -1767,45 +1761,45 @@
      }
     ],
     "segments": {
-     "394": {
-      "from_node_id": "392",
-      "to_node_id": "391",
-      "b1": null,
-      "b2": null
-     },
      "395": {
-      "from_node_id": "391",
-      "to_node_id": "393",
+      "from_node_id": "393",
+      "to_node_id": "392",
       "b1": null,
       "b2": null
      },
      "396": {
-      "from_node_id": "82",
-      "to_node_id": "392",
+      "from_node_id": "392",
+      "to_node_id": "394",
       "b1": null,
       "b2": null
      },
      "397": {
-      "from_node_id": "83",
-      "to_node_id": "392",
+      "from_node_id": "82",
+      "to_node_id": "393",
       "b1": null,
       "b2": null
      },
      "398": {
-      "from_node_id": "393",
-      "to_node_id": "84",
+      "from_node_id": "83",
+      "to_node_id": "393",
       "b1": null,
       "b2": null
      },
      "399": {
-      "from_node_id": "393",
+      "from_node_id": "394",
+      "to_node_id": "84",
+      "b1": null,
+      "b2": null
+     },
+     "400": {
+      "from_node_id": "394",
       "to_node_id": "85",
       "b1": null,
       "b2": null
      }
     }
    },
-   "410": {
+   "411": {
     "name": "Formation of Homocystine",
     "bigg_id": "MAR11299",
     "reversibility": true,
@@ -1832,27 +1826,27 @@
      }
     ],
     "segments": {
-     "404": {
-      "from_node_id": "402",
-      "to_node_id": "401",
-      "b1": null,
-      "b2": null
-     },
      "405": {
-      "from_node_id": "401",
-      "to_node_id": "403",
+      "from_node_id": "403",
+      "to_node_id": "402",
       "b1": null,
       "b2": null
      },
      "406": {
-      "from_node_id": "86",
-      "to_node_id": "402",
+      "from_node_id": "402",
+      "to_node_id": "404",
       "b1": null,
       "b2": null
      },
      "407": {
+      "from_node_id": "86",
+      "to_node_id": "403",
+      "b1": null,
+      "b2": null
+     },
+     "408": {
       "from_node_id": "87",
-      "to_node_id": "402",
+      "to_node_id": "403",
       "b1": {
        "x": 3235.3,
        "y": 1747.1
@@ -1862,14 +1856,14 @@
        "y": 1747.1
       }
      },
-     "408": {
-      "from_node_id": "403",
+     "409": {
+      "from_node_id": "404",
       "to_node_id": "84",
       "b1": null,
       "b2": null
      },
-     "409": {
-      "from_node_id": "403",
+     "410": {
+      "from_node_id": "404",
       "to_node_id": "88",
       "b1": {
        "x": 3233.6,
@@ -1882,12 +1876,12 @@
      }
     }
    },
-   "421": {
+   "422": {
     "name": "L-serine hydro-lyase (adding hydrogen sulfide, L-cysteine-forming)",
     "bigg_id": "MAR04323",
     "reversibility": false,
-    "label_x": 3613.1,
-    "label_y": 1413.6,
+    "label_x": 3749.0,
+    "label_y": 1270.6,
     "gene_reaction_rule": "ENSG00000160200",
     "genes": [
      {
@@ -1918,27 +1912,27 @@
      }
     ],
     "segments": {
-     "414": {
-      "from_node_id": "412",
-      "to_node_id": "411",
-      "b1": null,
-      "b2": null
-     },
      "415": {
-      "from_node_id": "411",
-      "to_node_id": "413",
+      "from_node_id": "413",
+      "to_node_id": "412",
       "b1": null,
       "b2": null
      },
      "416": {
-      "from_node_id": "89",
-      "to_node_id": "412",
+      "from_node_id": "412",
+      "to_node_id": "414",
       "b1": null,
       "b2": null
      },
      "417": {
+      "from_node_id": "89",
+      "to_node_id": "413",
+      "b1": null,
+      "b2": null
+     },
+     "418": {
       "from_node_id": "10",
-      "to_node_id": "412",
+      "to_node_id": "413",
       "b1": {
        "x": 3689.0,
        "y": 951.7
@@ -1948,20 +1942,20 @@
        "y": 951.7
       }
      },
-     "418": {
-      "from_node_id": "90",
-      "to_node_id": "412",
-      "b1": null,
-      "b2": null
-     },
      "419": {
-      "from_node_id": "413",
-      "to_node_id": "91",
+      "from_node_id": "90",
+      "to_node_id": "413",
       "b1": null,
       "b2": null
      },
      "420": {
-      "from_node_id": "413",
+      "from_node_id": "414",
+      "to_node_id": "91",
+      "b1": null,
+      "b2": null
+     },
+     "421": {
+      "from_node_id": "414",
       "to_node_id": "7",
       "b1": {
        "x": 3689.0,
@@ -1993,10 +1987,6 @@
       "coefficient": -1.0
      },
      {
-      "bigg_id": "MAM02039c",
-      "coefficient": 1.0
-     },
-     {
       "bigg_id": "MAM02133c",
       "coefficient": -1.0
      },
@@ -2010,45 +2000,39 @@
      }
     ],
     "segments": {
-     "425": {
-      "from_node_id": "423",
-      "to_node_id": "422",
-      "b1": null,
-      "b2": null
-     },
      "426": {
-      "from_node_id": "422",
-      "to_node_id": "424",
+      "from_node_id": "424",
+      "to_node_id": "423",
       "b1": null,
       "b2": null
      },
      "427": {
-      "from_node_id": "84",
-      "to_node_id": "423",
+      "from_node_id": "423",
+      "to_node_id": "425",
       "b1": null,
       "b2": null
      },
      "428": {
-      "from_node_id": "92",
-      "to_node_id": "423",
+      "from_node_id": "84",
+      "to_node_id": "424",
       "b1": null,
       "b2": null
      },
      "429": {
-      "from_node_id": "424",
-      "to_node_id": "31",
+      "from_node_id": "92",
+      "to_node_id": "424",
       "b1": null,
       "b2": null
      },
      "430": {
-      "from_node_id": "424",
-      "to_node_id": "93",
+      "from_node_id": "425",
+      "to_node_id": "31",
       "b1": null,
       "b2": null
      },
      "431": {
-      "from_node_id": "424",
-      "to_node_id": "94",
+      "from_node_id": "425",
+      "to_node_id": "93",
       "b1": null,
       "b2": null
      }
@@ -2103,32 +2087,32 @@
       "b2": null
      },
      "438": {
-      "from_node_id": "95",
+      "from_node_id": "94",
       "to_node_id": "434",
       "b1": null,
       "b2": null
      },
      "439": {
-      "from_node_id": "96",
+      "from_node_id": "95",
       "to_node_id": "434",
       "b1": null,
       "b2": null
      },
      "440": {
-      "from_node_id": "97",
+      "from_node_id": "96",
       "to_node_id": "434",
       "b1": null,
       "b2": null
      },
      "441": {
       "from_node_id": "435",
-      "to_node_id": "98",
+      "to_node_id": "97",
       "b1": null,
       "b2": null
      },
      "442": {
       "from_node_id": "435",
-      "to_node_id": "99",
+      "to_node_id": "98",
       "b1": null,
       "b2": null
      }
@@ -2183,32 +2167,32 @@
       "b2": null
      },
      "449": {
-      "from_node_id": "100",
+      "from_node_id": "99",
       "to_node_id": "445",
       "b1": null,
       "b2": null
      },
      "450": {
-      "from_node_id": "101",
+      "from_node_id": "100",
       "to_node_id": "445",
       "b1": null,
       "b2": null
      },
      "451": {
-      "from_node_id": "102",
+      "from_node_id": "101",
       "to_node_id": "445",
       "b1": null,
       "b2": null
      },
      "452": {
       "from_node_id": "446",
-      "to_node_id": "103",
+      "to_node_id": "102",
       "b1": null,
       "b2": null
      },
      "453": {
       "from_node_id": "446",
-      "to_node_id": "98",
+      "to_node_id": "97",
       "b1": null,
       "b2": null
      }
@@ -2272,13 +2256,13 @@
      },
      "462": {
       "from_node_id": "457",
-      "to_node_id": "104",
+      "to_node_id": "103",
       "b1": null,
       "b2": null
      },
      "463": {
       "from_node_id": "457",
-      "to_node_id": "105",
+      "to_node_id": "104",
       "b1": null,
       "b2": null
      }
@@ -2333,7 +2317,7 @@
       "b2": null
      },
      "470": {
-      "from_node_id": "106",
+      "from_node_id": "105",
       "to_node_id": "466",
       "b1": null,
       "b2": null
@@ -2352,7 +2336,7 @@
      },
      "472": {
       "from_node_id": "467",
-      "to_node_id": "107",
+      "to_node_id": "106",
       "b1": {
        "x": 5138.0,
        "y": 1471.2
@@ -2364,7 +2348,7 @@
      },
      "473": {
       "from_node_id": "467",
-      "to_node_id": "108",
+      "to_node_id": "107",
       "b1": null,
       "b2": null
      }
@@ -2415,26 +2399,26 @@
       "b2": null
      },
      "480": {
-      "from_node_id": "99",
+      "from_node_id": "98",
       "to_node_id": "476",
       "b1": null,
       "b2": null
      },
      "481": {
-      "from_node_id": "109",
+      "from_node_id": "108",
       "to_node_id": "476",
       "b1": null,
       "b2": null
      },
      "482": {
       "from_node_id": "477",
-      "to_node_id": "110",
+      "to_node_id": "109",
       "b1": null,
       "b2": null
      },
      "483": {
       "from_node_id": "477",
-      "to_node_id": "111",
+      "to_node_id": "110",
       "b1": null,
       "b2": null
      }
@@ -2444,17 +2428,13 @@
     "name": "S-adenosyl-L-methionine:DNA (cytosine-5-)-methyltransferase",
     "bigg_id": "MAR08641",
     "reversibility": false,
-    "label_x": 4890.1,
+    "label_x": 5010.1,
     "label_y": 2329.1,
-    "gene_reaction_rule": "(ENSG00000088305 and ENSG00000130816) or ENSG00000107614 or ENSG00000119772 or ENSG00000142182",
+    "gene_reaction_rule": "ENSG00000130816 or ENSG00000119772 or ENSG00000088305",
     "genes": [
      {
       "bigg_id": "ENSG00000088305",
       "name": "DNMT3B"
-     },
-     {
-      "bigg_id": "ENSG00000107614",
-      "name": "TRDMT1"
      },
      {
       "bigg_id": "ENSG00000119772",
@@ -2463,10 +2443,6 @@
      {
       "bigg_id": "ENSG00000130816",
       "name": "DNMT1"
-     },
-     {
-      "bigg_id": "ENSG00000142182",
-      "name": "DNMT3L"
      }
     ],
     "metabolites": [
@@ -2505,32 +2481,32 @@
       "b2": null
      },
      "490": {
-      "from_node_id": "112",
+      "from_node_id": "111",
       "to_node_id": "486",
       "b1": null,
       "b2": null
      },
      "491": {
-      "from_node_id": "113",
+      "from_node_id": "112",
       "to_node_id": "486",
       "b1": null,
       "b2": null
      },
      "492": {
       "from_node_id": "487",
-      "to_node_id": "114",
+      "to_node_id": "113",
       "b1": null,
       "b2": null
      },
      "493": {
       "from_node_id": "487",
-      "to_node_id": "115",
+      "to_node_id": "114",
       "b1": null,
       "b2": null
      },
      "494": {
       "from_node_id": "487",
-      "to_node_id": "116",
+      "to_node_id": "115",
       "b1": null,
       "b2": null
      }
@@ -2584,13 +2560,13 @@
       "b2": null
      },
      "501": {
-      "from_node_id": "117",
+      "from_node_id": "116",
       "to_node_id": "497",
       "b1": null,
       "b2": null
      },
      "502": {
-      "from_node_id": "118",
+      "from_node_id": "117",
       "to_node_id": "497",
       "b1": null,
       "b2": null
@@ -2603,19 +2579,19 @@
      },
      "504": {
       "from_node_id": "498",
-      "to_node_id": "119",
+      "to_node_id": "118",
       "b1": null,
       "b2": null
      },
      "505": {
       "from_node_id": "498",
-      "to_node_id": "120",
+      "to_node_id": "119",
       "b1": null,
       "b2": null
      },
      "506": {
       "from_node_id": "498",
-      "to_node_id": "121",
+      "to_node_id": "120",
       "b1": null,
       "b2": null
      }
@@ -2667,7 +2643,7 @@
       "b2": null
      },
      "514": {
-      "from_node_id": "122",
+      "from_node_id": "121",
       "to_node_id": "509",
       "b1": null,
       "b2": null
@@ -2680,7 +2656,7 @@
      },
      "516": {
       "from_node_id": "510",
-      "to_node_id": "123",
+      "to_node_id": "122",
       "b1": null,
       "b2": null
      }
@@ -2828,7 +2804,7 @@
       "b2": null
      },
      "533": {
-      "from_node_id": "124",
+      "from_node_id": "123",
       "to_node_id": "529",
       "b1": null,
       "b2": null
@@ -2847,25 +2823,25 @@
      },
      "535": {
       "from_node_id": "530",
-      "to_node_id": "125",
+      "to_node_id": "124",
       "b1": null,
       "b2": null
      },
      "536": {
       "from_node_id": "530",
-      "to_node_id": "126",
+      "to_node_id": "125",
       "b1": null,
       "b2": null
      },
      "537": {
       "from_node_id": "530",
-      "to_node_id": "127",
+      "to_node_id": "126",
       "b1": null,
       "b2": null
      },
      "538": {
       "from_node_id": "530",
-      "to_node_id": "128",
+      "to_node_id": "127",
       "b1": null,
       "b2": null
      }
@@ -2877,15 +2853,11 @@
     "reversibility": false,
     "label_x": 4848.5,
     "label_y": 1012.3,
-    "gene_reaction_rule": "ENSG00000128309 or ENSG00000128311",
+    "gene_reaction_rule": "ENSG00000128309",
     "genes": [
      {
       "bigg_id": "ENSG00000128309",
       "name": "MPST"
-     },
-     {
-      "bigg_id": "ENSG00000128311",
-      "name": "TST"
      }
     ],
     "metabolites": [
@@ -2926,7 +2898,7 @@
       "b2": null
      },
      "546": {
-      "from_node_id": "107",
+      "from_node_id": "106",
       "to_node_id": "541",
       "b1": {
        "x": 4924.4,
@@ -2939,13 +2911,13 @@
      },
      "547": {
       "from_node_id": "542",
-      "to_node_id": "129",
+      "to_node_id": "128",
       "b1": null,
       "b2": null
      },
      "548": {
       "from_node_id": "542",
-      "to_node_id": "130",
+      "to_node_id": "129",
       "b1": null,
       "b2": null
      }
@@ -3004,13 +2976,13 @@
       "b2": null
      },
      "555": {
-      "from_node_id": "131",
+      "from_node_id": "130",
       "to_node_id": "551",
       "b1": null,
       "b2": null
      },
      "556": {
-      "from_node_id": "132",
+      "from_node_id": "131",
       "to_node_id": "551",
       "b1": null,
       "b2": null
@@ -3029,7 +3001,7 @@
      },
      "558": {
       "from_node_id": "552",
-      "to_node_id": "133",
+      "to_node_id": "132",
       "b1": null,
       "b2": null
      }
@@ -3088,13 +3060,13 @@
       "b2": null
      },
      "565": {
-      "from_node_id": "134",
+      "from_node_id": "133",
       "to_node_id": "561",
       "b1": null,
       "b2": null
      },
      "566": {
-      "from_node_id": "105",
+      "from_node_id": "104",
       "to_node_id": "561",
       "b1": {
        "x": 3327.2,
@@ -3107,13 +3079,13 @@
      },
      "567": {
       "from_node_id": "562",
-      "to_node_id": "135",
+      "to_node_id": "134",
       "b1": null,
       "b2": null
      },
      "568": {
       "from_node_id": "562",
-      "to_node_id": "136",
+      "to_node_id": "135",
       "b1": null,
       "b2": null
      },
@@ -3125,7 +3097,7 @@
      },
      "570": {
       "from_node_id": "562",
-      "to_node_id": "137",
+      "to_node_id": "136",
       "b1": null,
       "b2": null
      }
@@ -3184,26 +3156,26 @@
       "b2": null
      },
      "577": {
-      "from_node_id": "141",
+      "from_node_id": "140",
       "to_node_id": "573",
       "b1": null,
       "b2": null
      },
      "578": {
-      "from_node_id": "139",
+      "from_node_id": "138",
       "to_node_id": "573",
       "b1": null,
       "b2": null
      },
      "579": {
       "from_node_id": "574",
-      "to_node_id": "142",
+      "to_node_id": "141",
       "b1": null,
       "b2": null
      },
      "580": {
       "from_node_id": "574",
-      "to_node_id": "143",
+      "to_node_id": "142",
       "b1": null,
       "b2": null
      },
@@ -3215,7 +3187,7 @@
      },
      "582": {
       "from_node_id": "574",
-      "to_node_id": "144",
+      "to_node_id": "143",
       "b1": null,
       "b2": null
      }
@@ -3270,32 +3242,32 @@
       "b2": null
      },
      "589": {
-      "from_node_id": "145",
+      "from_node_id": "144",
       "to_node_id": "585",
       "b1": null,
       "b2": null
      },
      "590": {
-      "from_node_id": "146",
+      "from_node_id": "145",
       "to_node_id": "585",
       "b1": null,
       "b2": null
      },
      "591": {
-      "from_node_id": "147",
+      "from_node_id": "146",
       "to_node_id": "585",
       "b1": null,
       "b2": null
      },
      "592": {
       "from_node_id": "586",
-      "to_node_id": "98",
+      "to_node_id": "97",
       "b1": null,
       "b2": null
      },
      "593": {
       "from_node_id": "586",
-      "to_node_id": "148",
+      "to_node_id": "147",
       "b1": null,
       "b2": null
      }
@@ -3307,23 +3279,15 @@
     "reversibility": true,
     "label_x": 5356.5,
     "label_y": 1202.3,
-    "gene_reaction_rule": "ENSG00000111716 or ENSG00000166796 or ENSG00000166800 or ENSG00000171989",
+    "gene_reaction_rule": "ENSG00000134333 or ENSG00000111716",
     "genes": [
      {
       "bigg_id": "ENSG00000111716",
       "name": "LDHB"
      },
      {
-      "bigg_id": "ENSG00000166796",
-      "name": "LDHC"
-     },
-     {
-      "bigg_id": "ENSG00000166800",
-      "name": "LDHAL6A"
-     },
-     {
-      "bigg_id": "ENSG00000171989",
-      "name": "LDHAL6B"
+      "bigg_id": "ENSG00000134333",
+      "name": "LDHA"
      }
     ],
     "metabolites": [
@@ -3362,26 +3326,26 @@
       "b2": null
      },
      "600": {
-      "from_node_id": "149",
+      "from_node_id": "148",
       "to_node_id": "596",
       "b1": null,
       "b2": null
      },
      "601": {
-      "from_node_id": "118",
+      "from_node_id": "117",
       "to_node_id": "596",
       "b1": null,
       "b2": null
      },
      "602": {
       "from_node_id": "597",
-      "to_node_id": "150",
+      "to_node_id": "149",
       "b1": null,
       "b2": null
      },
      "603": {
       "from_node_id": "597",
-      "to_node_id": "107",
+      "to_node_id": "106",
       "b1": {
        "x": 5318.5,
        "y": 948.4
@@ -3393,7 +3357,7 @@
      },
      "604": {
       "from_node_id": "597",
-      "to_node_id": "151",
+      "to_node_id": "150",
       "b1": null,
       "b2": null
      }
@@ -3405,15 +3369,11 @@
     "reversibility": false,
     "label_x": 5062.1,
     "label_y": 874.6,
-    "gene_reaction_rule": "ENSG00000128309 or ENSG00000128311",
+    "gene_reaction_rule": "ENSG00000128309",
     "genes": [
      {
       "bigg_id": "ENSG00000128309",
       "name": "MPST"
-     },
-     {
-      "bigg_id": "ENSG00000128311",
-      "name": "TST"
      }
     ],
     "metabolites": [
@@ -3452,13 +3412,13 @@
       "b2": null
      },
      "611": {
-      "from_node_id": "152",
+      "from_node_id": "151",
       "to_node_id": "607",
       "b1": null,
       "b2": null
      },
      "612": {
-      "from_node_id": "107",
+      "from_node_id": "106",
       "to_node_id": "607",
       "b1": null,
       "b2": null
@@ -3471,13 +3431,13 @@
      },
      "614": {
       "from_node_id": "608",
-      "to_node_id": "153",
+      "to_node_id": "152",
       "b1": null,
       "b2": null
      },
      "615": {
       "from_node_id": "608",
-      "to_node_id": "154",
+      "to_node_id": "153",
       "b1": null,
       "b2": null
      }
@@ -3528,13 +3488,13 @@
       "b2": null
      },
      "622": {
-      "from_node_id": "155",
+      "from_node_id": "154",
       "to_node_id": "618",
       "b1": null,
       "b2": null
      },
      "623": {
-      "from_node_id": "156",
+      "from_node_id": "155",
       "to_node_id": "618",
       "b1": null,
       "b2": null
@@ -3547,7 +3507,7 @@
      },
      "625": {
       "from_node_id": "619",
-      "to_node_id": "157",
+      "to_node_id": "156",
       "b1": null,
       "b2": null
      }
@@ -3590,14 +3550,14 @@
       "b2": null
      },
      "632": {
-      "from_node_id": "158",
+      "from_node_id": "157",
       "to_node_id": "628",
       "b1": null,
       "b2": null
      },
      "633": {
       "from_node_id": "629",
-      "to_node_id": "159",
+      "to_node_id": "158",
       "b1": {
        "x": 1566.6,
        "y": 929.8
@@ -3650,14 +3610,14 @@
       "b2": null
      },
      "640": {
-      "from_node_id": "159",
+      "from_node_id": "158",
       "to_node_id": "636",
       "b1": null,
       "b2": null
      },
      "641": {
       "from_node_id": "637",
-      "to_node_id": "162",
+      "to_node_id": "161",
       "b1": null,
       "b2": null
      },
@@ -3669,97 +3629,7 @@
      }
     }
    },
-   "655": {
-    "name": "sulfotransferase (thioredoxin)",
-    "bigg_id": "MAR05381",
-    "reversibility": false,
-    "label_x": 4536.3,
-    "label_y": 1450.4,
-    "gene_reaction_rule": "ENSG00000261052",
-    "genes": [
-     {
-      "bigg_id": "ENSG00000261052",
-      "name": "SULT1A3"
-     }
-    ],
-    "metabolites": [
-     {
-      "bigg_id": "MAM02039c",
-      "coefficient": 2.0
-     },
-     {
-      "bigg_id": "MAM02666c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02681c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02682c",
-      "coefficient": -1.0
-     },
-     {
-      "bigg_id": "MAM02949c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02990c",
-      "coefficient": -1.0
-     }
-    ],
-    "segments": {
-     "647": {
-      "from_node_id": "645",
-      "to_node_id": "644",
-      "b1": null,
-      "b2": null
-     },
-     "648": {
-      "from_node_id": "644",
-      "to_node_id": "646",
-      "b1": null,
-      "b2": null
-     },
-     "649": {
-      "from_node_id": "163",
-      "to_node_id": "645",
-      "b1": null,
-      "b2": null
-     },
-     "650": {
-      "from_node_id": "164",
-      "to_node_id": "645",
-      "b1": null,
-      "b2": null
-     },
-     "651": {
-      "from_node_id": "646",
-      "to_node_id": "165",
-      "b1": null,
-      "b2": null
-     },
-     "652": {
-      "from_node_id": "646",
-      "to_node_id": "166",
-      "b1": null,
-      "b2": null
-     },
-     "653": {
-      "from_node_id": "646",
-      "to_node_id": "58",
-      "b1": null,
-      "b2": null
-     },
-     "654": {
-      "from_node_id": "646",
-      "to_node_id": "167",
-      "b1": null,
-      "b2": null
-     }
-    }
-   },
-   "664": {
+   "652": {
     "name": "Hypotaurine Oxidase, Extracellular",
     "bigg_id": "MAR08974",
     "reversibility": false,
@@ -3782,39 +3652,39 @@
      }
     ],
     "segments": {
-     "659": {
-      "from_node_id": "657",
-      "to_node_id": "656",
+     "647": {
+      "from_node_id": "645",
+      "to_node_id": "644",
       "b1": null,
       "b2": null
      },
-     "660": {
-      "from_node_id": "656",
-      "to_node_id": "658",
+     "648": {
+      "from_node_id": "644",
+      "to_node_id": "646",
       "b1": null,
       "b2": null
      },
-     "661": {
-      "from_node_id": "168",
-      "to_node_id": "657",
+     "649": {
+      "from_node_id": "164",
+      "to_node_id": "645",
       "b1": null,
       "b2": null
      },
-     "662": {
-      "from_node_id": "169",
-      "to_node_id": "657",
+     "650": {
+      "from_node_id": "165",
+      "to_node_id": "645",
       "b1": null,
       "b2": null
      },
-     "663": {
-      "from_node_id": "658",
-      "to_node_id": "170",
+     "651": {
+      "from_node_id": "646",
+      "to_node_id": "166",
       "b1": null,
       "b2": null
      }
     }
    },
-   "674": {
+   "662": {
     "name": "glutamine transaminase K (4-methylthio-2-oxobutanoate)",
     "bigg_id": "MAR08607",
     "reversibility": false,
@@ -3846,27 +3716,27 @@
      }
     ],
     "segments": {
-     "668": {
-      "from_node_id": "666",
-      "to_node_id": "665",
+     "656": {
+      "from_node_id": "654",
+      "to_node_id": "653",
       "b1": null,
       "b2": null
      },
-     "669": {
-      "from_node_id": "665",
-      "to_node_id": "667",
+     "657": {
+      "from_node_id": "653",
+      "to_node_id": "655",
       "b1": null,
       "b2": null
      },
-     "670": {
-      "from_node_id": "171",
-      "to_node_id": "666",
+     "658": {
+      "from_node_id": "167",
+      "to_node_id": "654",
       "b1": null,
       "b2": null
      },
-     "671": {
-      "from_node_id": "667",
-      "to_node_id": "172",
+     "659": {
+      "from_node_id": "655",
+      "to_node_id": "168",
       "b1": {
        "x": 2481.0,
        "y": 2424.0
@@ -3876,9 +3746,9 @@
        "y": 2424.0
       }
      },
-     "672": {
-      "from_node_id": "667",
-      "to_node_id": "173",
+     "660": {
+      "from_node_id": "655",
+      "to_node_id": "169",
       "b1": {
        "x": 2541.0,
        "y": 2424.0
@@ -3888,9 +3758,9 @@
        "y": 2424.0
       }
      },
-     "673": {
+     "661": {
       "from_node_id": "61",
-      "to_node_id": "666",
+      "to_node_id": "654",
       "b1": {
        "x": 2665.8,
        "y": 1979.8
@@ -3899,6 +3769,108 @@
        "x": 2665.8,
        "y": 2424.0
       }
+     }
+    }
+   },
+   "673": {
+    "name": "2'-deoxyadenosine 5'-triphosphate:oxydized-thioredoxin 2'-oxidoreductase",
+    "bigg_id": "MAR04611",
+    "reversibility": false,
+    "label_x": 4736.8,
+    "label_y": 1342.4,
+    "gene_reaction_rule": "(ENSG00000048392 and ENSG00000100348 and ENSG00000167325 and ENSG00000171848) or (ENSG00000048392 and ENSG00000136810 and ENSG00000167325 and ENSG00000171848)",
+    "genes": [
+     {
+      "bigg_id": "ENSG00000048392",
+      "name": "RRM2B"
+     },
+     {
+      "bigg_id": "ENSG00000100348",
+      "name": "TXN2"
+     },
+     {
+      "bigg_id": "ENSG00000136810",
+      "name": "TXN"
+     },
+     {
+      "bigg_id": "ENSG00000167325",
+      "name": "RRM1"
+     },
+     {
+      "bigg_id": "ENSG00000171848",
+      "name": "RRM2"
+     }
+    ],
+    "metabolites": [
+     {
+      "bigg_id": "MAM01371c",
+      "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM01642c",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02040c",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02666c",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02990c",
+      "coefficient": -1.0
+     }
+    ],
+    "segments": {
+     "666": {
+      "from_node_id": "664",
+      "to_node_id": "663",
+      "b1": null,
+      "b2": null
+     },
+     "667": {
+      "from_node_id": "663",
+      "to_node_id": "665",
+      "b1": null,
+      "b2": null
+     },
+     "668": {
+      "from_node_id": "162",
+      "to_node_id": "664",
+      "b1": null,
+      "b2": null
+     },
+     "669": {
+      "from_node_id": "665",
+      "to_node_id": "163",
+      "b1": {
+       "x": 4612.2,
+       "y": 1334.9
+      },
+      "b2": {
+       "x": 4612.2,
+       "y": 1334.9
+      }
+     },
+     "670": {
+      "from_node_id": "170",
+      "to_node_id": "664",
+      "b1": null,
+      "b2": null
+     },
+     "671": {
+      "from_node_id": "665",
+      "to_node_id": "171",
+      "b1": null,
+      "b2": null
+     },
+     "672": {
+      "from_node_id": "665",
+      "to_node_id": "172",
+      "b1": null,
+      "b2": null
      }
     }
    }
@@ -4836,16 +4808,6 @@
    },
    "94": {
     "node_type": "metabolite",
-    "x": 2738.6,
-    "y": 1184.7,
-    "bigg_id": "MAM02039c",
-    "name": "H+",
-    "label_x": 2699.8,
-    "label_y": 1191.4,
-    "node_is_primary": false
-   },
-   "95": {
-    "node_type": "metabolite",
     "x": 2128.4,
     "y": 2453.8,
     "bigg_id": "MAM02534m",
@@ -4854,7 +4816,7 @@
     "label_y": 2425.8,
     "node_is_primary": true
    },
-   "96": {
+   "95": {
     "node_type": "metabolite",
     "x": 2098.4,
     "y": 2363.8,
@@ -4864,7 +4826,7 @@
     "label_y": 2370.5,
     "node_is_primary": false
    },
-   "97": {
+   "96": {
     "node_type": "metabolite",
     "x": 2018.4,
     "y": 2363.8,
@@ -4874,7 +4836,7 @@
     "label_y": 2370.5,
     "node_is_primary": false
    },
-   "98": {
+   "97": {
     "node_type": "metabolite",
     "x": 1928.4,
     "y": 2155.9,
@@ -4884,7 +4846,7 @@
     "label_y": 2127.9,
     "node_is_primary": true
    },
-   "99": {
+   "98": {
     "node_type": "metabolite",
     "x": 1745.9,
     "y": 2453.8,
@@ -4894,7 +4856,7 @@
     "label_y": 2425.8,
     "node_is_primary": true
    },
-   "100": {
+   "99": {
     "node_type": "metabolite",
     "x": 2112.7,
     "y": 1978.4,
@@ -4904,7 +4866,7 @@
     "label_y": 1950.4,
     "node_is_primary": true
    },
-   "101": {
+   "100": {
     "node_type": "metabolite",
     "x": 2022.7,
     "y": 2065.9,
@@ -4914,7 +4876,7 @@
     "label_y": 2072.6,
     "node_is_primary": false
    },
-   "102": {
+   "101": {
     "node_type": "metabolite",
     "x": 2022.7,
     "y": 2015.9,
@@ -4924,7 +4886,7 @@
     "label_y": 2022.6,
     "node_is_primary": false
    },
-   "103": {
+   "102": {
     "node_type": "metabolite",
     "x": 2112.7,
     "y": 2275.9,
@@ -4934,7 +4896,7 @@
     "label_y": 2316.9,
     "node_is_primary": true
    },
-   "104": {
+   "103": {
     "node_type": "metabolite",
     "x": 3417.2,
     "y": 1353.1,
@@ -4944,7 +4906,7 @@
     "label_y": 1359.8,
     "node_is_primary": false
    },
-   "105": {
+   "104": {
     "node_type": "metabolite",
     "x": 3327.2,
     "y": 1465.3,
@@ -4954,7 +4916,7 @@
     "label_y": 1472.3,
     "node_is_primary": true
    },
-   "106": {
+   "105": {
     "node_type": "metabolite",
     "x": 4896.5,
     "y": 1561.2,
@@ -4964,7 +4926,7 @@
     "label_y": 1567.9,
     "node_is_primary": false
    },
-   "107": {
+   "106": {
     "node_type": "metabolite",
     "x": 5138.0,
     "y": 948.4,
@@ -4974,7 +4936,7 @@
     "label_y": 920.4,
     "node_is_primary": true
    },
-   "108": {
+   "107": {
     "node_type": "metabolite",
     "x": 5076.5,
     "y": 1561.2,
@@ -4984,7 +4946,7 @@
     "label_y": 1567.9,
     "node_is_primary": false
    },
-   "109": {
+   "108": {
     "node_type": "metabolite",
     "x": 1587.9,
     "y": 2543.8,
@@ -4994,7 +4956,7 @@
     "label_y": 2550.5,
     "node_is_primary": false
    },
-   "110": {
+   "109": {
     "node_type": "metabolite",
     "x": 1407.9,
     "y": 2543.8,
@@ -5004,7 +4966,7 @@
     "label_y": 2550.5,
     "node_is_primary": false
    },
-   "111": {
+   "110": {
     "node_type": "metabolite",
     "x": 1249.8,
     "y": 2453.8,
@@ -5014,7 +4976,7 @@
     "label_y": 2425.8,
     "node_is_primary": true
    },
-   "112": {
+   "111": {
     "node_type": "metabolite",
     "x": 4840.1,
     "y": 2246.6,
@@ -5024,7 +4986,7 @@
     "label_y": 2218.6,
     "node_is_primary": true
    },
-   "113": {
+   "112": {
     "node_type": "metabolite",
     "x": 4950.1,
     "y": 2156.6,
@@ -5034,7 +4996,7 @@
     "label_y": 2163.3,
     "node_is_primary": false
    },
-   "114": {
+   "113": {
     "node_type": "metabolite",
     "x": 5240.1,
     "y": 2246.6,
@@ -5044,7 +5006,7 @@
     "label_y": 2218.6,
     "node_is_primary": true
    },
-   "115": {
+   "114": {
     "node_type": "metabolite",
     "x": 5130.1,
     "y": 2156.6,
@@ -5054,7 +5016,7 @@
     "label_y": 2163.3,
     "node_is_primary": false
    },
-   "116": {
+   "115": {
     "node_type": "metabolite",
     "x": 5210.1,
     "y": 2156.6,
@@ -5064,7 +5026,7 @@
     "label_y": 2163.3,
     "node_is_primary": false
    },
-   "117": {
+   "116": {
     "node_type": "metabolite",
     "x": 4822.3,
     "y": 1710.8,
@@ -5074,7 +5036,7 @@
     "label_y": 1717.5,
     "node_is_primary": false
    },
-   "118": {
+   "117": {
     "node_type": "metabolite",
     "x": 5318.5,
     "y": 1611.2,
@@ -5084,7 +5046,7 @@
     "label_y": 1652.2,
     "node_is_primary": true
    },
-   "119": {
+   "118": {
     "node_type": "metabolite",
     "x": 4562.3,
     "y": 1710.8,
@@ -5094,7 +5056,7 @@
     "label_y": 1717.5,
     "node_is_primary": false
    },
-   "120": {
+   "119": {
     "node_type": "metabolite",
     "x": 4642.3,
     "y": 1710.8,
@@ -5104,7 +5066,7 @@
     "label_y": 1717.5,
     "node_is_primary": false
    },
-   "121": {
+   "120": {
     "node_type": "metabolite",
     "x": 4732.3,
     "y": 1787.3,
@@ -5114,7 +5076,7 @@
     "label_y": 1828.3,
     "node_is_primary": true
    },
-   "122": {
+   "121": {
     "node_type": "metabolite",
     "x": 2474.5,
     "y": 1668.9,
@@ -5124,7 +5086,7 @@
     "label_y": 1640.9,
     "node_is_primary": true
    },
-   "123": {
+   "122": {
     "node_type": "metabolite",
     "x": 2530.7,
     "y": 1758.9,
@@ -5134,7 +5096,7 @@
     "label_y": 1765.6,
     "node_is_primary": false
    },
-   "124": {
+   "123": {
     "node_type": "metabolite",
     "x": 4045.6,
     "y": 2204.4,
@@ -5144,7 +5106,7 @@
     "label_y": 2211.1,
     "node_is_primary": false
    },
-   "125": {
+   "124": {
     "node_type": "metabolite",
     "x": 3785.6,
     "y": 2204.4,
@@ -5154,7 +5116,7 @@
     "label_y": 2211.1,
     "node_is_primary": false
    },
-   "126": {
+   "125": {
     "node_type": "metabolite",
     "x": 3705.6,
     "y": 2204.4,
@@ -5164,7 +5126,7 @@
     "label_y": 2211.1,
     "node_is_primary": false
    },
-   "127": {
+   "126": {
     "node_type": "metabolite",
     "x": 3743.5,
     "y": 2294.4,
@@ -5174,7 +5136,7 @@
     "label_y": 2266.4,
     "node_is_primary": true
    },
-   "128": {
+   "127": {
     "node_type": "metabolite",
     "x": 3865.6,
     "y": 2204.4,
@@ -5184,7 +5146,7 @@
     "label_y": 2211.1,
     "node_is_primary": false
    },
-   "129": {
+   "128": {
     "node_type": "metabolite",
     "x": 4834.4,
     "y": 1195.3,
@@ -5194,7 +5156,7 @@
     "label_y": 1202.0,
     "node_is_primary": false
    },
-   "130": {
+   "129": {
     "node_type": "metabolite",
     "x": 4924.4,
     "y": 1258.4,
@@ -5204,7 +5166,7 @@
     "label_y": 1299.4,
     "node_is_primary": true
    },
-   "131": {
+   "130": {
     "node_type": "metabolite",
     "x": 3467.1,
     "y": 966.2,
@@ -5214,7 +5176,7 @@
     "label_y": 972.9,
     "node_is_primary": false
    },
-   "132": {
+   "131": {
     "node_type": "metabolite",
     "x": 3541.0,
     "y": 1056.2,
@@ -5224,7 +5186,7 @@
     "label_y": 1097.2,
     "node_is_primary": true
    },
-   "133": {
+   "132": {
     "node_type": "metabolite",
     "x": 3287.1,
     "y": 966.2,
@@ -5234,7 +5196,7 @@
     "label_y": 972.9,
     "node_is_primary": false
    },
-   "134": {
+   "133": {
     "node_type": "metabolite",
     "x": 3444.8,
     "y": 1521.2,
@@ -5244,7 +5206,7 @@
     "label_y": 1527.9,
     "node_is_primary": false
    },
-   "135": {
+   "134": {
     "node_type": "metabolite",
     "x": 3534.8,
     "y": 1467.8,
@@ -5254,7 +5216,7 @@
     "label_y": 1439.8,
     "node_is_primary": true
    },
-   "136": {
+   "135": {
     "node_type": "metabolite",
     "x": 3704.8,
     "y": 1521.2,
@@ -5264,7 +5226,7 @@
     "label_y": 1527.9,
     "node_is_primary": false
    },
-   "137": {
+   "136": {
     "node_type": "metabolite",
     "x": 3624.8,
     "y": 1521.2,
@@ -5274,7 +5236,7 @@
     "label_y": 1527.9,
     "node_is_primary": false
    },
-   "138": {
+   "137": {
     "node_type": "metabolite",
     "x": 1941.1,
     "y": 921.0,
@@ -5284,7 +5246,7 @@
     "label_y": 927.7,
     "node_is_primary": false
    },
-   "139": {
+   "138": {
     "node_type": "metabolite",
     "x": 2031.1,
     "y": 780.1,
@@ -5294,7 +5256,7 @@
     "label_y": 752.1,
     "node_is_primary": true
    },
-   "140": {
+   "139": {
     "node_type": "metabolite",
     "x": 1941.1,
     "y": 1101.0,
@@ -5304,7 +5266,7 @@
     "label_y": 1107.7,
     "node_is_primary": false
    },
-   "141": {
+   "140": {
     "node_type": "metabolite",
     "x": 1868.7,
     "y": 870.1,
@@ -5314,7 +5276,7 @@
     "label_y": 876.8,
     "node_is_primary": false
    },
-   "142": {
+   "141": {
     "node_type": "metabolite",
     "x": 1608.7,
     "y": 870.1,
@@ -5324,7 +5286,7 @@
     "label_y": 876.8,
     "node_is_primary": false
    },
-   "143": {
+   "142": {
     "node_type": "metabolite",
     "x": 1599.1,
     "y": 780.1,
@@ -5334,7 +5296,7 @@
     "label_y": 752.1,
     "node_is_primary": true
    },
-   "144": {
+   "143": {
     "node_type": "metabolite",
     "x": 1688.7,
     "y": 870.1,
@@ -5344,7 +5306,7 @@
     "label_y": 876.8,
     "node_is_primary": false
    },
-   "145": {
+   "144": {
     "node_type": "metabolite",
     "x": 1829.1,
     "y": 2015.9,
@@ -5354,7 +5316,7 @@
     "label_y": 2022.6,
     "node_is_primary": false
    },
-   "146": {
+   "145": {
     "node_type": "metabolite",
     "x": 1829.1,
     "y": 2065.9,
@@ -5364,7 +5326,7 @@
     "label_y": 2072.6,
     "node_is_primary": false
    },
-   "147": {
+   "146": {
     "node_type": "metabolite",
     "x": 1739.1,
     "y": 1976.6,
@@ -5374,7 +5336,7 @@
     "label_y": 1948.6,
     "node_is_primary": true
    },
-   "148": {
+   "147": {
     "node_type": "metabolite",
     "x": 1739.1,
     "y": 2274.1,
@@ -5384,7 +5346,7 @@
     "label_y": 2315.1,
     "node_is_primary": true
    },
-   "149": {
+   "148": {
     "node_type": "metabolite",
     "x": 5408.5,
     "y": 1284.8,
@@ -5394,7 +5356,7 @@
     "label_y": 1291.5,
     "node_is_primary": false
    },
-   "150": {
+   "149": {
     "node_type": "metabolite",
     "x": 5408.5,
     "y": 1054.8,
@@ -5404,7 +5366,7 @@
     "label_y": 1061.5,
     "node_is_primary": false
    },
-   "151": {
+   "150": {
     "node_type": "metabolite",
     "x": 5408.5,
     "y": 1104.8,
@@ -5414,7 +5376,7 @@
     "label_y": 1111.5,
     "node_is_primary": false
    },
-   "152": {
+   "151": {
     "node_type": "metabolite",
     "x": 5319.8,
     "y": 814.1,
@@ -5424,7 +5386,7 @@
     "label_y": 786.1,
     "node_is_primary": true
    },
-   "153": {
+   "152": {
     "node_type": "metabolite",
     "x": 5228.0,
     "y": 674.1,
@@ -5434,7 +5396,7 @@
     "label_y": 680.8,
     "node_is_primary": false
    },
-   "154": {
+   "153": {
     "node_type": "metabolite",
     "x": 5228.0,
     "y": 724.1,
@@ -5444,7 +5406,7 @@
     "label_y": 730.8,
     "node_is_primary": false
    },
-   "155": {
+   "154": {
     "node_type": "metabolite",
     "x": 2620.7,
     "y": 820.4,
@@ -5454,7 +5416,7 @@
     "label_y": 792.4,
     "node_is_primary": true
    },
-   "156": {
+   "155": {
     "node_type": "metabolite",
     "x": 2710.7,
     "y": 894.7,
@@ -5464,7 +5426,7 @@
     "label_y": 901.4,
     "node_is_primary": false
    },
-   "157": {
+   "156": {
     "node_type": "metabolite",
     "x": 2758.8,
     "y": 984.7,
@@ -5474,7 +5436,7 @@
     "label_y": 956.7,
     "node_is_primary": true
    },
-   "158": {
+   "157": {
     "node_type": "metabolite",
     "x": 1566.6,
     "y": 1144.4,
@@ -5484,7 +5446,7 @@
     "label_y": 1151.4,
     "node_is_primary": true
    },
-   "159": {
+   "158": {
     "node_type": "metabolite",
     "x": 1456.9,
     "y": 929.8,
@@ -5494,7 +5456,7 @@
     "label_y": 970.8,
     "node_is_primary": true
    },
-   "160": {
+   "159": {
     "node_type": "metabolite",
     "x": 1441.4,
     "y": 530.0,
@@ -5504,7 +5466,7 @@
     "label_y": 536.7,
     "node_is_primary": false
    },
-   "161": {
+   "160": {
     "node_type": "metabolite",
     "x": 1621.4,
     "y": 530.0,
@@ -5514,7 +5476,7 @@
     "label_y": 536.7,
     "node_is_primary": false
    },
-   "162": {
+   "161": {
     "node_type": "metabolite",
     "x": 1188.6,
     "y": 839.8,
@@ -5524,17 +5486,7 @@
     "label_y": 846.5,
     "node_is_primary": false
    },
-   "163": {
-    "node_type": "metabolite",
-    "x": 4522.2,
-    "y": 1244.9,
-    "bigg_id": "MAM02682c",
-    "name": "PAPS",
-    "label_x": 4457.0,
-    "label_y": 1251.6,
-    "node_is_primary": false
-   },
-   "164": {
+   "162": {
     "node_type": "metabolite",
     "x": 4416.4,
     "y": 1334.9,
@@ -5544,17 +5496,7 @@
     "label_y": 1306.9,
     "node_is_primary": true
    },
-   "165": {
-    "node_type": "metabolite",
-    "x": 4782.2,
-    "y": 1244.9,
-    "bigg_id": "MAM02681c",
-    "name": "PAP",
-    "label_x": 4793.6,
-    "label_y": 1251.6,
-    "node_is_primary": false
-   },
-   "166": {
+   "163": {
     "node_type": "metabolite",
     "x": 4801.1,
     "y": 1334.9,
@@ -5564,17 +5506,7 @@
     "label_y": 1375.9,
     "node_is_primary": true
    },
-   "167": {
-    "node_type": "metabolite",
-    "x": 4702.2,
-    "y": 1244.9,
-    "bigg_id": "MAM02039c",
-    "name": "H+",
-    "label_x": 4714.8,
-    "label_y": 1251.6,
-    "node_is_primary": false
-   },
-   "168": {
+   "164": {
     "node_type": "metabolite",
     "x": 492.3,
     "y": 682.1,
@@ -5584,7 +5516,7 @@
     "label_y": 654.1,
     "node_is_primary": true
    },
-   "169": {
+   "165": {
     "node_type": "metabolite",
     "x": 402.3,
     "y": 792.1,
@@ -5594,7 +5526,7 @@
     "label_y": 798.8,
     "node_is_primary": false
    },
-   "170": {
+   "166": {
     "node_type": "metabolite",
     "x": 492.3,
     "y": 1082.1,
@@ -5604,7 +5536,7 @@
     "label_y": 1123.1,
     "node_is_primary": true
    },
-   "171": {
+   "167": {
     "node_type": "metabolite",
     "x": 3001.0,
     "y": 2424.0,
@@ -5614,7 +5546,7 @@
     "label_y": 2396.0,
     "node_is_primary": true
    },
-   "172": {
+   "168": {
     "node_type": "metabolite",
     "x": 2481.0,
     "y": 2514.0,
@@ -5624,7 +5556,7 @@
     "label_y": 2555.0,
     "node_is_primary": true
    },
-   "173": {
+   "169": {
     "node_type": "metabolite",
     "x": 2541.0,
     "y": 2334.0,
@@ -5632,6 +5564,46 @@
     "name": "methionine",
     "label_x": 2487.7,
     "label_y": 2306.0,
+    "node_is_primary": true
+   },
+   "170": {
+    "node_type": "metabolite",
+    "x": 4568.8,
+    "y": 1396.9,
+    "bigg_id": "MAM01371c",
+    "name": "ATP",
+    "label_x": 4516.8,
+    "label_y": 1403.6,
+    "node_is_primary": false
+   },
+   "171": {
+    "node_type": "metabolite",
+    "x": 4662.5,
+    "y": 1303.9,
+    "bigg_id": "MAM01642c",
+    "name": "dATP",
+    "label_x": 4674.5,
+    "label_y": 1310.6,
+    "node_is_primary": false
+   },
+   "172": {
+    "node_type": "metabolite",
+    "x": 4694.8,
+    "y": 1396.9,
+    "bigg_id": "MAM02040c",
+    "name": "H2O",
+    "label_x": 4706.8,
+    "label_y": 1403.6,
+    "node_is_primary": false
+   },
+   "173": {
+    "node_type": "metabolite",
+    "x": 4536.9,
+    "y": 1170.0,
+    "bigg_id": "MAM01629c",
+    "name": "cystine",
+    "label_x": 4502.4,
+    "label_y": 1142.0,
     "node_is_primary": true
    },
    "174": {
@@ -5836,148 +5808,148 @@
    },
    "327": {
     "node_type": "multimarker",
-    "x": 4314.6,
-    "y": 1099.9
+    "x": 4314.9,
+    "y": 1100.7
    },
    "328": {
     "node_type": "multimarker",
-    "x": 4276.2,
-    "y": 1110.7
+    "x": 4275.9,
+    "y": 1109.9
    },
-   "336": {
+   "337": {
     "node_type": "midmarker",
     "x": 2816.1,
     "y": 2132.7
    },
-   "337": {
+   "338": {
     "node_type": "multimarker",
     "x": 2796.1,
     "y": 2132.7
    },
-   "338": {
+   "339": {
     "node_type": "multimarker",
     "x": 2836.1,
     "y": 2132.7
    },
-   "346": {
+   "347": {
     "node_type": "midmarker",
     "x": 3467.9,
     "y": 620.0
    },
-   "347": {
+   "348": {
     "node_type": "multimarker",
     "x": 3447.9,
     "y": 621.1
    },
-   "348": {
+   "349": {
     "node_type": "multimarker",
     "x": 3487.9,
     "y": 618.9
    },
-   "357": {
+   "358": {
     "node_type": "midmarker",
     "x": 4337.0,
     "y": 1869.1
    },
-   "358": {
+   "359": {
     "node_type": "multimarker",
     "x": 4338.0,
     "y": 1889.1
    },
-   "359": {
+   "360": {
     "node_type": "multimarker",
     "x": 4336.0,
     "y": 1849.1
    },
-   "368": {
+   "369": {
     "node_type": "midmarker",
     "x": 2824.7,
     "y": 1680.1
    },
-   "369": {
+   "370": {
     "node_type": "multimarker",
     "x": 2824.7,
     "y": 1660.1
    },
-   "370": {
+   "371": {
     "node_type": "multimarker",
     "x": 2824.7,
     "y": 1700.1
    },
-   "380": {
+   "381": {
     "node_type": "midmarker",
     "x": 4139.9,
     "y": 1863.9
    },
-   "381": {
+   "382": {
     "node_type": "multimarker",
     "x": 4138.9,
     "y": 1883.9
    },
-   "382": {
+   "383": {
     "node_type": "multimarker",
     "x": 4140.9,
     "y": 1843.9
    },
-   "391": {
+   "392": {
     "node_type": "midmarker",
     "x": 3066.8,
     "y": 1043.5
    },
-   "392": {
+   "393": {
     "node_type": "multimarker",
     "x": 3048.6,
     "y": 1035.3
    },
-   "393": {
+   "394": {
     "node_type": "multimarker",
     "x": 3085.0,
     "y": 1051.7
    },
-   "401": {
+   "402": {
     "node_type": "midmarker",
     "x": 3066.8,
     "y": 1835.5
    },
-   "402": {
+   "403": {
     "node_type": "multimarker",
     "x": 3066.9,
     "y": 1855.5
    },
-   "403": {
+   "404": {
     "node_type": "multimarker",
     "x": 3066.7,
     "y": 1815.5
    },
-   "411": {
+   "412": {
     "node_type": "midmarker",
     "x": 3689.0,
     "y": 1263.1
    },
-   "412": {
+   "413": {
     "node_type": "multimarker",
     "x": 3686.6,
     "y": 1243.2
    },
-   "413": {
+   "414": {
     "node_type": "multimarker",
     "x": 3691.4,
     "y": 1283.0
    },
-   "422": {
+   "423": {
     "node_type": "midmarker",
     "x": 2818.3,
     "y": 1263.1
    },
-   "423": {
-    "node_type": "multimarker",
-    "x": 2836.4,
-    "y": 1271.7
-   },
    "424": {
     "node_type": "multimarker",
-    "x": 2800.2,
-    "y": 1254.5
+    "x": 2836.8,
+    "y": 1270.7
+   },
+   "425": {
+    "node_type": "multimarker",
+    "x": 2799.8,
+    "y": 1255.5
    },
    "433": {
     "node_type": "midmarker",
@@ -6281,72 +6253,72 @@
    },
    "644": {
     "node_type": "midmarker",
-    "x": 4612.2,
-    "y": 1334.9
-   },
-   "645": {
-    "node_type": "multimarker",
-    "x": 4592.8,
-    "y": 1339.7
-   },
-   "646": {
-    "node_type": "multimarker",
-    "x": 4631.6,
-    "y": 1330.1
-   },
-   "656": {
-    "node_type": "midmarker",
     "x": 492.3,
     "y": 882.1
    },
-   "657": {
+   "645": {
     "node_type": "multimarker",
     "x": 489.8,
     "y": 862.3
    },
-   "658": {
+   "646": {
     "node_type": "multimarker",
     "x": 494.8,
     "y": 901.9
    },
-   "665": {
+   "653": {
     "node_type": "midmarker",
     "x": 2711.0,
     "y": 2424.0
    },
-   "666": {
+   "654": {
     "node_type": "multimarker",
     "x": 2731.0,
     "y": 2424.0
    },
-   "667": {
+   "655": {
     "node_type": "multimarker",
     "x": 2691.0,
     "y": 2424.0
+   },
+   "663": {
+    "node_type": "midmarker",
+    "x": 4608.8,
+    "y": 1334.9
+   },
+   "664": {
+    "node_type": "multimarker",
+    "x": 4588.9,
+    "y": 1337.3
+   },
+   "665": {
+    "node_type": "multimarker",
+    "x": 4628.7,
+    "y": 1332.5
    }
   },
   "text_labels": {
-   "675": {
+   "674": {
     "text": "Nucleus",
     "x": 4839.6,
     "y": 2063.9
    },
-   "676": {
+   "675": {
     "text": "Mitochondria",
     "x": 1038.8,
     "y": 1674.0
    },
-   "677": {
+   "676": {
     "text": "Cytosol",
     "x": 979.2,
     "y": 498.3
    },
-   "678": {
+   "677": {
     "text": "Extracellular",
     "x": 350.1,
     "y": 498.9
    },
-   "679": {
+   "678": {
     "text": "Cysteine and methionine metabolism",
     "x": 2448.4,
     "y": 364.5

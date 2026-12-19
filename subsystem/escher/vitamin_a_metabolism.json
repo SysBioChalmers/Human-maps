@@ -1,14 +1,14 @@
 [
  {
-  "map_name": "Vitamin A metabolism (Human-GEM 2.1.1)",
+  "map_name": "Vitamin A metabolism (Human-GEM 2.2.0)",
   "map_id": "vitamin_a_metabolism",
-  "map_description": "Vitamin A metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Vitamin A metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
  {
   "reactions": {
-   "62": {
+   "61": {
     "name": "catechol O-methyltransferase (13,14-Epoxy-Retinol)",
     "bigg_id": "MAR03041",
     "reversibility": true,
@@ -27,33 +27,33 @@
      }
     ],
     "segments": {
-     "58": {
-      "from_node_id": "56",
-      "to_node_id": "55",
-      "b1": null,
-      "b2": null
-     },
-     "59": {
+     "57": {
       "from_node_id": "55",
-      "to_node_id": "57",
+      "to_node_id": "54",
       "b1": null,
       "b2": null
      },
-     "60": {
-      "from_node_id": "1",
+     "58": {
+      "from_node_id": "54",
       "to_node_id": "56",
       "b1": null,
       "b2": null
      },
-     "61": {
-      "from_node_id": "57",
+     "59": {
+      "from_node_id": "1",
+      "to_node_id": "55",
+      "b1": null,
+      "b2": null
+     },
+     "60": {
+      "from_node_id": "56",
       "to_node_id": "2",
       "b1": null,
       "b2": null
      }
     }
    },
-   "74": {
+   "73": {
     "name": "prostaglandin-endoperoxide synthase (Vitamin A2)",
     "bigg_id": "MAR03036",
     "reversibility": true,
@@ -88,57 +88,57 @@
      }
     ],
     "segments": {
+     "65": {
+      "from_node_id": "63",
+      "to_node_id": "62",
+      "b1": null,
+      "b2": null
+     },
      "66": {
-      "from_node_id": "64",
-      "to_node_id": "63",
+      "from_node_id": "62",
+      "to_node_id": "64",
       "b1": null,
       "b2": null
      },
      "67": {
-      "from_node_id": "63",
-      "to_node_id": "65",
+      "from_node_id": "3",
+      "to_node_id": "63",
       "b1": null,
       "b2": null
      },
      "68": {
-      "from_node_id": "3",
-      "to_node_id": "64",
+      "from_node_id": "4",
+      "to_node_id": "63",
       "b1": null,
       "b2": null
      },
      "69": {
-      "from_node_id": "4",
-      "to_node_id": "64",
+      "from_node_id": "5",
+      "to_node_id": "63",
       "b1": null,
       "b2": null
      },
      "70": {
-      "from_node_id": "5",
-      "to_node_id": "64",
-      "b1": null,
-      "b2": null
-     },
-     "71": {
-      "from_node_id": "65",
+      "from_node_id": "64",
       "to_node_id": "6",
       "b1": null,
       "b2": null
      },
-     "72": {
-      "from_node_id": "65",
+     "71": {
+      "from_node_id": "64",
       "to_node_id": "7",
       "b1": null,
       "b2": null
      },
-     "73": {
-      "from_node_id": "65",
+     "72": {
+      "from_node_id": "64",
       "to_node_id": "8",
       "b1": null,
       "b2": null
      }
     }
    },
-   "85": {
+   "84": {
     "name": "11-cis-retinol:NAD+ oxidoreductase",
     "bigg_id": "MAR06638",
     "reversibility": true,
@@ -198,51 +198,51 @@
      }
     ],
     "segments": {
+     "77": {
+      "from_node_id": "75",
+      "to_node_id": "74",
+      "b1": null,
+      "b2": null
+     },
      "78": {
-      "from_node_id": "76",
-      "to_node_id": "75",
+      "from_node_id": "74",
+      "to_node_id": "76",
       "b1": null,
       "b2": null
      },
      "79": {
-      "from_node_id": "75",
-      "to_node_id": "77",
+      "from_node_id": "11",
+      "to_node_id": "75",
       "b1": null,
       "b2": null
      },
      "80": {
-      "from_node_id": "11",
-      "to_node_id": "76",
+      "from_node_id": "12",
+      "to_node_id": "75",
       "b1": null,
       "b2": null
      },
      "81": {
-      "from_node_id": "12",
-      "to_node_id": "76",
+      "from_node_id": "13",
+      "to_node_id": "75",
       "b1": null,
       "b2": null
      },
      "82": {
-      "from_node_id": "13",
-      "to_node_id": "76",
-      "b1": null,
-      "b2": null
-     },
-     "83": {
-      "from_node_id": "77",
+      "from_node_id": "76",
       "to_node_id": "14",
       "b1": null,
       "b2": null
      },
-     "84": {
-      "from_node_id": "77",
+     "83": {
+      "from_node_id": "76",
       "to_node_id": "15",
       "b1": null,
       "b2": null
      }
     }
    },
-   "98": {
+   "97": {
     "name": "cytochrome P450 (9-cis-retinal)",
     "bigg_id": "MAR06653",
     "reversibility": false,
@@ -286,63 +286,63 @@
      }
     ],
     "segments": {
+     "88": {
+      "from_node_id": "86",
+      "to_node_id": "85",
+      "b1": null,
+      "b2": null
+     },
      "89": {
-      "from_node_id": "87",
-      "to_node_id": "86",
+      "from_node_id": "85",
+      "to_node_id": "87",
       "b1": null,
       "b2": null
      },
      "90": {
-      "from_node_id": "86",
-      "to_node_id": "88",
+      "from_node_id": "16",
+      "to_node_id": "86",
       "b1": null,
       "b2": null
      },
      "91": {
-      "from_node_id": "16",
-      "to_node_id": "87",
+      "from_node_id": "17",
+      "to_node_id": "86",
       "b1": null,
       "b2": null
      },
      "92": {
-      "from_node_id": "17",
-      "to_node_id": "87",
+      "from_node_id": "18",
+      "to_node_id": "86",
       "b1": null,
       "b2": null
      },
      "93": {
-      "from_node_id": "18",
-      "to_node_id": "87",
+      "from_node_id": "19",
+      "to_node_id": "86",
       "b1": null,
       "b2": null
      },
      "94": {
-      "from_node_id": "19",
-      "to_node_id": "87",
-      "b1": null,
-      "b2": null
-     },
-     "95": {
-      "from_node_id": "88",
+      "from_node_id": "87",
       "to_node_id": "20",
       "b1": null,
       "b2": null
      },
-     "96": {
-      "from_node_id": "88",
+     "95": {
+      "from_node_id": "87",
       "to_node_id": "21",
       "b1": null,
       "b2": null
      },
-     "97": {
-      "from_node_id": "88",
+     "96": {
+      "from_node_id": "87",
       "to_node_id": "22",
       "b1": null,
       "b2": null
      }
     }
    },
-   "109": {
+   "108": {
     "name": "Retinol Dehydrogenase (9-Cis, NADPH)",
     "bigg_id": "MAR01690",
     "reversibility": false,
@@ -394,51 +394,51 @@
      }
     ],
     "segments": {
+     "101": {
+      "from_node_id": "99",
+      "to_node_id": "98",
+      "b1": null,
+      "b2": null
+     },
      "102": {
-      "from_node_id": "100",
-      "to_node_id": "99",
+      "from_node_id": "98",
+      "to_node_id": "100",
       "b1": null,
       "b2": null
      },
      "103": {
-      "from_node_id": "99",
-      "to_node_id": "101",
+      "from_node_id": "23",
+      "to_node_id": "99",
       "b1": null,
       "b2": null
      },
      "104": {
-      "from_node_id": "23",
-      "to_node_id": "100",
+      "from_node_id": "24",
+      "to_node_id": "99",
       "b1": null,
       "b2": null
      },
      "105": {
-      "from_node_id": "24",
-      "to_node_id": "100",
-      "b1": null,
-      "b2": null
-     },
-     "106": {
-      "from_node_id": "101",
+      "from_node_id": "100",
       "to_node_id": "25",
       "b1": null,
       "b2": null
      },
-     "107": {
-      "from_node_id": "101",
+     "106": {
+      "from_node_id": "100",
       "to_node_id": "18",
       "b1": null,
       "b2": null
      },
-     "108": {
-      "from_node_id": "101",
+     "107": {
+      "from_node_id": "100",
       "to_node_id": "26",
       "b1": null,
       "b2": null
      }
     }
    },
-   "118": {
+   "117": {
     "name": "13,14-Epoxy-Retinol hydrolysis",
     "bigg_id": "MAR03131",
     "reversibility": true,
@@ -461,39 +461,39 @@
      }
     ],
     "segments": {
+     "112": {
+      "from_node_id": "110",
+      "to_node_id": "109",
+      "b1": null,
+      "b2": null
+     },
      "113": {
-      "from_node_id": "111",
-      "to_node_id": "110",
+      "from_node_id": "109",
+      "to_node_id": "111",
       "b1": null,
       "b2": null
      },
      "114": {
-      "from_node_id": "110",
-      "to_node_id": "112",
+      "from_node_id": "1",
+      "to_node_id": "110",
       "b1": null,
       "b2": null
      },
      "115": {
-      "from_node_id": "1",
-      "to_node_id": "111",
+      "from_node_id": "27",
+      "to_node_id": "110",
       "b1": null,
       "b2": null
      },
      "116": {
-      "from_node_id": "27",
-      "to_node_id": "111",
-      "b1": null,
-      "b2": null
-     },
-     "117": {
-      "from_node_id": "112",
+      "from_node_id": "111",
       "to_node_id": "28",
       "b1": null,
       "b2": null
      }
     }
    },
-   "131": {
+   "130": {
     "name": "glutathione transferase (9-cis-retinal)",
     "bigg_id": "MAR02993",
     "reversibility": false,
@@ -532,63 +532,63 @@
      }
     ],
     "segments": {
+     "121": {
+      "from_node_id": "119",
+      "to_node_id": "118",
+      "b1": null,
+      "b2": null
+     },
      "122": {
-      "from_node_id": "120",
-      "to_node_id": "119",
+      "from_node_id": "118",
+      "to_node_id": "120",
       "b1": null,
       "b2": null
      },
      "123": {
-      "from_node_id": "119",
-      "to_node_id": "121",
+      "from_node_id": "29",
+      "to_node_id": "119",
       "b1": null,
       "b2": null
      },
      "124": {
-      "from_node_id": "29",
-      "to_node_id": "120",
+      "from_node_id": "30",
+      "to_node_id": "119",
       "b1": null,
       "b2": null
      },
      "125": {
-      "from_node_id": "30",
-      "to_node_id": "120",
+      "from_node_id": "18",
+      "to_node_id": "119",
       "b1": null,
       "b2": null
      },
      "126": {
-      "from_node_id": "18",
-      "to_node_id": "120",
+      "from_node_id": "31",
+      "to_node_id": "119",
       "b1": null,
       "b2": null
      },
      "127": {
-      "from_node_id": "31",
-      "to_node_id": "120",
-      "b1": null,
-      "b2": null
-     },
-     "128": {
-      "from_node_id": "121",
+      "from_node_id": "120",
       "to_node_id": "32",
       "b1": null,
       "b2": null
      },
-     "129": {
-      "from_node_id": "121",
+     "128": {
+      "from_node_id": "120",
       "to_node_id": "33",
       "b1": null,
       "b2": null
      },
-     "130": {
-      "from_node_id": "121",
+     "129": {
+      "from_node_id": "120",
       "to_node_id": "34",
       "b1": null,
       "b2": null
      }
     }
    },
-   "144": {
+   "143": {
     "name": "glutathione transferase (11-cis-retinal)",
     "bigg_id": "MAR02960",
     "reversibility": false,
@@ -627,63 +627,63 @@
      }
     ],
     "segments": {
+     "134": {
+      "from_node_id": "132",
+      "to_node_id": "131",
+      "b1": null,
+      "b2": null
+     },
      "135": {
-      "from_node_id": "133",
-      "to_node_id": "132",
+      "from_node_id": "131",
+      "to_node_id": "133",
       "b1": null,
       "b2": null
      },
      "136": {
-      "from_node_id": "132",
-      "to_node_id": "134",
+      "from_node_id": "11",
+      "to_node_id": "132",
       "b1": null,
       "b2": null
      },
      "137": {
-      "from_node_id": "11",
-      "to_node_id": "133",
+      "from_node_id": "35",
+      "to_node_id": "132",
       "b1": null,
       "b2": null
      },
      "138": {
-      "from_node_id": "35",
-      "to_node_id": "133",
+      "from_node_id": "36",
+      "to_node_id": "132",
       "b1": null,
       "b2": null
      },
      "139": {
-      "from_node_id": "36",
-      "to_node_id": "133",
+      "from_node_id": "37",
+      "to_node_id": "132",
       "b1": null,
       "b2": null
      },
      "140": {
-      "from_node_id": "37",
-      "to_node_id": "133",
-      "b1": null,
-      "b2": null
-     },
-     "141": {
-      "from_node_id": "134",
+      "from_node_id": "133",
       "to_node_id": "38",
       "b1": null,
       "b2": null
      },
-     "142": {
-      "from_node_id": "134",
+     "141": {
+      "from_node_id": "133",
       "to_node_id": "39",
       "b1": null,
       "b2": null
      },
-     "143": {
-      "from_node_id": "134",
+     "142": {
+      "from_node_id": "133",
       "to_node_id": "22",
       "b1": null,
       "b2": null
      }
     }
    },
-   "154": {
+   "153": {
     "name": "Lecithin Retinol Acyltransferase (9-Cis)",
     "bigg_id": "MAR01507",
     "reversibility": false,
@@ -710,45 +710,45 @@
      }
     ],
     "segments": {
+     "147": {
+      "from_node_id": "145",
+      "to_node_id": "144",
+      "b1": null,
+      "b2": null
+     },
      "148": {
-      "from_node_id": "146",
-      "to_node_id": "145",
+      "from_node_id": "144",
+      "to_node_id": "146",
       "b1": null,
       "b2": null
      },
      "149": {
-      "from_node_id": "145",
-      "to_node_id": "147",
+      "from_node_id": "23",
+      "to_node_id": "145",
       "b1": null,
       "b2": null
      },
      "150": {
-      "from_node_id": "23",
-      "to_node_id": "146",
+      "from_node_id": "40",
+      "to_node_id": "145",
       "b1": null,
       "b2": null
      },
      "151": {
-      "from_node_id": "40",
-      "to_node_id": "146",
-      "b1": null,
-      "b2": null
-     },
-     "152": {
-      "from_node_id": "147",
+      "from_node_id": "146",
       "to_node_id": "41",
       "b1": null,
       "b2": null
      },
-     "153": {
-      "from_node_id": "147",
+     "152": {
+      "from_node_id": "146",
       "to_node_id": "42",
       "b1": null,
       "b2": null
      }
     }
    },
-   "165": {
+   "164": {
     "name": "11-cis-retinol: NADP+ oxidoreductase",
     "bigg_id": "MAR08709",
     "reversibility": true,
@@ -808,21 +808,21 @@
      }
     ],
     "segments": {
+     "157": {
+      "from_node_id": "155",
+      "to_node_id": "154",
+      "b1": null,
+      "b2": null
+     },
      "158": {
-      "from_node_id": "156",
-      "to_node_id": "155",
+      "from_node_id": "154",
+      "to_node_id": "156",
       "b1": null,
       "b2": null
      },
      "159": {
-      "from_node_id": "155",
-      "to_node_id": "157",
-      "b1": null,
-      "b2": null
-     },
-     "160": {
       "from_node_id": "11",
-      "to_node_id": "156",
+      "to_node_id": "155",
       "b1": {
        "x": 1303.2,
        "y": 2079.7
@@ -832,20 +832,20 @@
        "y": 2079.7
       }
      },
-     "161": {
+     "160": {
       "from_node_id": "43",
-      "to_node_id": "156",
+      "to_node_id": "155",
+      "b1": null,
+      "b2": null
+     },
+     "161": {
+      "from_node_id": "44",
+      "to_node_id": "155",
       "b1": null,
       "b2": null
      },
      "162": {
-      "from_node_id": "44",
-      "to_node_id": "156",
-      "b1": null,
-      "b2": null
-     },
-     "163": {
-      "from_node_id": "157",
+      "from_node_id": "156",
       "to_node_id": "15",
       "b1": {
        "x": 773.3,
@@ -856,92 +856,15 @@
        "y": 2079.7
       }
      },
-     "164": {
-      "from_node_id": "157",
+     "163": {
+      "from_node_id": "156",
       "to_node_id": "45",
       "b1": null,
       "b2": null
      }
     }
    },
-   "175": {
-    "name": "Lecithin Retinol Acyltransferase (11-Cis)",
-    "bigg_id": "MAR01506",
-    "reversibility": false,
-    "label_x": 901.3,
-    "label_y": 1718.5,
-    "gene_reaction_rule": "",
-    "genes": [],
-    "metabolites": [
-     {
-      "bigg_id": "MAM00291c",
-      "coefficient": -1.0
-     },
-     {
-      "bigg_id": "MAM00656c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02684c",
-      "coefficient": -1.0
-     },
-     {
-      "bigg_id": "MAM02838c",
-      "coefficient": 1.0
-     }
-    ],
-    "segments": {
-     "169": {
-      "from_node_id": "167",
-      "to_node_id": "166",
-      "b1": null,
-      "b2": null
-     },
-     "170": {
-      "from_node_id": "166",
-      "to_node_id": "168",
-      "b1": null,
-      "b2": null
-     },
-     "171": {
-      "from_node_id": "46",
-      "to_node_id": "167",
-      "b1": null,
-      "b2": null
-     },
-     "172": {
-      "from_node_id": "15",
-      "to_node_id": "167",
-      "b1": null,
-      "b2": null
-     },
-     "173": {
-      "from_node_id": "168",
-      "to_node_id": "42",
-      "b1": {
-       "x": 925.8,
-       "y": 1711.0
-      },
-      "b2": {
-       "x": 925.8,
-       "y": 1711.0
-      }
-     },
-     "174": {
-      "from_node_id": "168",
-      "to_node_id": "9",
-      "b1": {
-       "x": 773.3,
-       "y": 1600.2
-      },
-      "b2": {
-       "x": 773.3,
-       "y": 1600.2
-      }
-     }
-    }
-   },
-   "183": {
+   "172": {
     "name": "N-retinylidene-N-retinylethanolamine to iso-A2E(11-cis) conversion",
     "bigg_id": "MAR06695",
     "reversibility": true,
@@ -960,33 +883,33 @@
      }
     ],
     "segments": {
-     "179": {
-      "from_node_id": "177",
-      "to_node_id": "176",
+     "168": {
+      "from_node_id": "166",
+      "to_node_id": "165",
       "b1": null,
       "b2": null
      },
-     "180": {
-      "from_node_id": "176",
-      "to_node_id": "178",
+     "169": {
+      "from_node_id": "165",
+      "to_node_id": "167",
       "b1": null,
       "b2": null
      },
-     "181": {
-      "from_node_id": "47",
-      "to_node_id": "177",
+     "170": {
+      "from_node_id": "46",
+      "to_node_id": "166",
       "b1": null,
       "b2": null
      },
-     "182": {
-      "from_node_id": "178",
-      "to_node_id": "48",
+     "171": {
+      "from_node_id": "167",
+      "to_node_id": "47",
       "b1": null,
       "b2": null
      }
     }
    },
-   "193": {
+   "182": {
     "name": "Lecithin Retinol Acyltransferase",
     "bigg_id": "MAR01501",
     "reversibility": false,
@@ -1018,21 +941,21 @@
      }
     ],
     "segments": {
-     "187": {
-      "from_node_id": "185",
-      "to_node_id": "184",
+     "176": {
+      "from_node_id": "174",
+      "to_node_id": "173",
       "b1": null,
       "b2": null
      },
-     "188": {
-      "from_node_id": "184",
-      "to_node_id": "186",
+     "177": {
+      "from_node_id": "173",
+      "to_node_id": "175",
       "b1": null,
       "b2": null
      },
-     "189": {
+     "178": {
       "from_node_id": "10",
-      "to_node_id": "185",
+      "to_node_id": "174",
       "b1": {
        "x": 738.5,
        "y": 1023.8
@@ -1042,14 +965,14 @@
        "y": 1023.8
       }
      },
-     "190": {
-      "from_node_id": "49",
-      "to_node_id": "185",
+     "179": {
+      "from_node_id": "48",
+      "to_node_id": "174",
       "b1": null,
       "b2": null
      },
-     "191": {
-      "from_node_id": "186",
+     "180": {
+      "from_node_id": "175",
       "to_node_id": "9",
       "b1": {
        "x": 738.5,
@@ -1060,8 +983,8 @@
        "y": 1433.4
       }
      },
-     "192": {
-      "from_node_id": "186",
+     "181": {
+      "from_node_id": "175",
       "to_node_id": "42",
       "b1": {
        "x": 925.8,
@@ -1074,7 +997,7 @@
      }
     }
    },
-   "203": {
+   "192": {
     "name": "Glucuronosyltransferase",
     "bigg_id": "MAR03031",
     "reversibility": false,
@@ -1106,45 +1029,45 @@
      }
     ],
     "segments": {
-     "197": {
-      "from_node_id": "195",
-      "to_node_id": "194",
+     "186": {
+      "from_node_id": "184",
+      "to_node_id": "183",
       "b1": null,
       "b2": null
      },
-     "198": {
-      "from_node_id": "194",
-      "to_node_id": "196",
+     "187": {
+      "from_node_id": "183",
+      "to_node_id": "185",
       "b1": null,
       "b2": null
      },
-     "199": {
+     "188": {
+      "from_node_id": "49",
+      "to_node_id": "184",
+      "b1": null,
+      "b2": null
+     },
+     "189": {
       "from_node_id": "50",
-      "to_node_id": "195",
+      "to_node_id": "184",
       "b1": null,
       "b2": null
      },
-     "200": {
-      "from_node_id": "51",
-      "to_node_id": "195",
+     "190": {
+      "from_node_id": "185",
+      "to_node_id": "51",
       "b1": null,
       "b2": null
      },
-     "201": {
-      "from_node_id": "196",
+     "191": {
+      "from_node_id": "185",
       "to_node_id": "52",
-      "b1": null,
-      "b2": null
-     },
-     "202": {
-      "from_node_id": "196",
-      "to_node_id": "53",
       "b1": null,
       "b2": null
      }
     }
    },
-   "211": {
+   "200": {
     "name": "N-retinylidene-N-retinylethanolamine to iso-A2E(9-cis) conversion",
     "bigg_id": "MAR06697",
     "reversibility": true,
@@ -1163,27 +1086,27 @@
      }
     ],
     "segments": {
-     "207": {
-      "from_node_id": "205",
-      "to_node_id": "204",
+     "196": {
+      "from_node_id": "194",
+      "to_node_id": "193",
       "b1": null,
       "b2": null
      },
-     "208": {
-      "from_node_id": "204",
-      "to_node_id": "206",
+     "197": {
+      "from_node_id": "193",
+      "to_node_id": "195",
       "b1": null,
       "b2": null
      },
-     "209": {
-      "from_node_id": "47",
-      "to_node_id": "205",
+     "198": {
+      "from_node_id": "46",
+      "to_node_id": "194",
       "b1": null,
       "b2": null
      },
-     "210": {
-      "from_node_id": "206",
-      "to_node_id": "54",
+     "199": {
+      "from_node_id": "195",
+      "to_node_id": "53",
       "b1": null,
       "b2": null
      }
@@ -1337,8 +1260,8 @@
     "y": 1843.6,
     "bigg_id": "MAM00291c",
     "name": "11-cis-retinol",
-    "label_x": 621.8,
-    "label_y": 1850.6,
+    "label_x": 711.1,
+    "label_y": 1815.6,
     "node_is_primary": true
    },
    "16": {
@@ -1608,7 +1531,7 @@
     "bigg_id": "MAM00656c",
     "name": "2-lysolecithin pool",
     "label_x": 838.0,
-    "label_y": 1370.9,
+    "label_y": 1439.9,
     "node_is_primary": true
    },
    "43": {
@@ -1643,16 +1566,6 @@
    },
    "46": {
     "node_type": "metabolite",
-    "x": 683.3,
-    "y": 1711.0,
-    "bigg_id": "MAM02684c",
-    "name": "PC-LD pool",
-    "label_x": 566.0,
-    "label_y": 1717.7,
-    "node_is_primary": false
-   },
-   "47": {
-    "node_type": "metabolite",
     "x": 1578.5,
     "y": 626.5,
     "bigg_id": "MAM02624c",
@@ -1661,7 +1574,7 @@
     "label_y": 598.5,
     "node_is_primary": true
    },
-   "48": {
+   "47": {
     "node_type": "metabolite",
     "x": 1184.0,
     "y": 626.5,
@@ -1671,7 +1584,7 @@
     "label_y": 598.5,
     "node_is_primary": true
    },
-   "49": {
+   "48": {
     "node_type": "metabolite",
     "x": 828.5,
     "y": 1175.3,
@@ -1681,7 +1594,7 @@
     "label_y": 1182.0,
     "node_is_primary": false
    },
-   "50": {
+   "49": {
     "node_type": "metabolite",
     "x": 1489.9,
     "y": 769.2,
@@ -1691,7 +1604,7 @@
     "label_y": 775.9,
     "node_is_primary": false
    },
-   "51": {
+   "50": {
     "node_type": "metabolite",
     "x": 1384.6,
     "y": 859.2,
@@ -1701,7 +1614,7 @@
     "label_y": 831.2,
     "node_is_primary": true
    },
-   "52": {
+   "51": {
     "node_type": "metabolite",
     "x": 1764.9,
     "y": 859.2,
@@ -1711,7 +1624,7 @@
     "label_y": 900.2,
     "node_is_primary": true
    },
-   "53": {
+   "52": {
     "node_type": "metabolite",
     "x": 1669.9,
     "y": 769.2,
@@ -1721,7 +1634,7 @@
     "label_y": 775.9,
     "node_is_primary": false
    },
-   "54": {
+   "53": {
     "node_type": "metabolite",
     "x": 1916.8,
     "y": 626.5,
@@ -1731,239 +1644,224 @@
     "label_y": 598.5,
     "node_is_primary": true
    },
-   "55": {
+   "54": {
     "node_type": "midmarker",
     "x": 2153.5,
     "y": 704.2
    },
-   "56": {
+   "55": {
     "node_type": "multimarker",
     "x": 2153.5,
     "y": 724.2
    },
-   "57": {
+   "56": {
     "node_type": "multimarker",
     "x": 2153.5,
     "y": 684.2
    },
-   "63": {
+   "62": {
     "node_type": "midmarker",
     "x": 1581.9,
     "y": 1124.3
    },
-   "64": {
+   "63": {
     "node_type": "multimarker",
     "x": 1561.9,
     "y": 1124.3
    },
-   "65": {
+   "64": {
     "node_type": "multimarker",
     "x": 1601.9,
     "y": 1124.3
    },
-   "75": {
+   "74": {
     "node_type": "midmarker",
     "x": 1121.2,
     "y": 1843.6
    },
-   "76": {
+   "75": {
     "node_type": "multimarker",
     "x": 1141.2,
     "y": 1842.7
    },
-   "77": {
+   "76": {
     "node_type": "multimarker",
     "x": 1101.2,
     "y": 1844.5
    },
-   "86": {
+   "85": {
     "node_type": "midmarker",
     "x": 1780.0,
     "y": 1651.4
    },
-   "87": {
+   "86": {
     "node_type": "multimarker",
     "x": 1780.5,
     "y": 1631.4
    },
-   "88": {
+   "87": {
     "node_type": "multimarker",
     "x": 1779.5,
     "y": 1671.4
    },
-   "99": {
+   "98": {
     "node_type": "midmarker",
     "x": 1594.1,
     "y": 1398.9
    },
-   "100": {
+   "99": {
     "node_type": "multimarker",
     "x": 1574.2,
     "y": 1401.1
    },
-   "101": {
+   "100": {
     "node_type": "multimarker",
     "x": 1614.0,
     "y": 1396.7
    },
-   "110": {
+   "109": {
     "node_type": "midmarker",
     "x": 2153.5,
     "y": 1010.5
    },
-   "111": {
+   "110": {
     "node_type": "multimarker",
     "x": 2157.0,
     "y": 990.8
    },
-   "112": {
+   "111": {
     "node_type": "multimarker",
     "x": 2150.0,
     "y": 1030.2
    },
-   "119": {
+   "118": {
     "node_type": "midmarker",
     "x": 2015.1,
     "y": 1398.9
    },
-   "120": {
+   "119": {
     "node_type": "multimarker",
     "x": 1995.1,
     "y": 1397.7
    },
-   "121": {
+   "120": {
     "node_type": "multimarker",
     "x": 2035.1,
     "y": 1400.1
    },
-   "132": {
+   "131": {
     "node_type": "midmarker",
     "x": 1594.2,
     "y": 1843.6
    },
-   "133": {
+   "132": {
     "node_type": "multimarker",
     "x": 1574.2,
     "y": 1844.7
    },
-   "134": {
+   "133": {
     "node_type": "multimarker",
     "x": 1614.2,
     "y": 1842.5
    },
-   "145": {
+   "144": {
     "node_type": "midmarker",
     "x": 1087.9,
     "y": 1398.9
    },
-   "146": {
+   "145": {
     "node_type": "multimarker",
     "x": 1107.6,
     "y": 1395.4
    },
-   "147": {
+   "146": {
     "node_type": "multimarker",
     "x": 1068.2,
     "y": 1402.4
    },
-   "155": {
+   "154": {
     "node_type": "midmarker",
     "x": 916.0,
     "y": 2079.7
    },
-   "156": {
+   "155": {
     "node_type": "multimarker",
     "x": 936.0,
     "y": 2080.6
    },
-   "157": {
+   "156": {
     "node_type": "multimarker",
     "x": 896.0,
     "y": 2078.8
    },
-   "166": {
-    "node_type": "midmarker",
-    "x": 773.3,
-    "y": 1711.0
-   },
-   "167": {
-    "node_type": "multimarker",
-    "x": 759.1,
-    "y": 1725.1
-   },
-   "168": {
-    "node_type": "multimarker",
-    "x": 787.5,
-    "y": 1696.9
-   },
-   "176": {
+   "165": {
     "node_type": "midmarker",
     "x": 1385.7,
     "y": 626.5
    },
-   "177": {
+   "166": {
     "node_type": "multimarker",
     "x": 1405.7,
     "y": 626.5
    },
-   "178": {
+   "167": {
     "node_type": "multimarker",
     "x": 1365.7,
     "y": 626.5
    },
-   "184": {
+   "173": {
     "node_type": "midmarker",
     "x": 738.5,
     "y": 1265.3
    },
-   "185": {
+   "174": {
     "node_type": "multimarker",
     "x": 734.0,
     "y": 1245.8
    },
-   "186": {
+   "175": {
     "node_type": "multimarker",
     "x": 743.0,
     "y": 1284.8
    },
-   "194": {
+   "183": {
     "node_type": "midmarker",
     "x": 1579.9,
     "y": 859.2
    },
-   "195": {
+   "184": {
     "node_type": "multimarker",
     "x": 1559.9,
     "y": 859.2
    },
-   "196": {
+   "185": {
     "node_type": "multimarker",
     "x": 1599.9,
     "y": 859.2
    },
-   "204": {
+   "193": {
     "node_type": "midmarker",
     "x": 1751.0,
     "y": 626.5
    },
-   "205": {
+   "194": {
     "node_type": "multimarker",
     "x": 1731.0,
     "y": 626.5
    },
-   "206": {
+   "195": {
     "node_type": "multimarker",
     "x": 1771.0,
     "y": 626.5
    }
   },
   "text_labels": {
-   "212": {
+   "201": {
     "text": "Cytosol",
     "x": 274.5,
     "y": 595.6
    },
-   "213": {
+   "202": {
     "text": "Vitamin A metabolism",
     "x": 1046.6,
     "y": 364.5

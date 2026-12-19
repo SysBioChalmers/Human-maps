@@ -1,25 +1,21 @@
 [
  {
-  "map_name": "Bile acid recycling (Human-GEM 2.1.1)",
+  "map_name": "Bile acid recycling (Human-GEM 2.2.0)",
   "map_id": "bile_acid_recycling",
-  "map_description": "Bile acid recycling: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Bile acid recycling: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
  {
   "reactions": {
    "155": {
-    "name": "solute carrier organic anion transporter (S-glutathionyl-2-4-dinitrobenzene)",
+    "name": "transport of S-glutathionyl-2-4-dinitrobenzene (cytosol to extracellular) and taurochenodeoxycholate (extracellular to cytosol)",
     "bigg_id": "MAR01893",
     "reversibility": true,
     "label_x": 897.1,
     "label_y": 3251.3,
-    "gene_reaction_rule": "ENSG00000021488 or ENSG00000084453 or ENSG00000111700",
+    "gene_reaction_rule": "ENSG00000084453 or ENSG00000111700",
     "genes": [
-     {
-      "bigg_id": "ENSG00000021488",
-      "name": "SLC7A9"
-     },
      {
       "bigg_id": "ENSG00000084453",
       "name": "SLCO1A2"
@@ -119,7 +115,7 @@
     }
    },
    "168": {
-    "name": "taurocholate phosphorylation",
+    "name": "ATP-driven transport of taurocholate (cytosol to extracellular)",
     "bigg_id": "MAR01870",
     "reversibility": false,
     "label_x": 793.2,
@@ -251,17 +247,13 @@
     }
    },
    "180": {
-    "name": "solute carrier organic anion transporter (glutathionyl-leukotriene C4)",
+    "name": "transport of glutathionyl-leukotriene C4 (cytosol to extracellular) and taurochenodeoxycholate (extracellular to cytosol)",
     "bigg_id": "MAR01892",
     "reversibility": true,
     "label_x": 897.1,
     "label_y": 2778.9,
-    "gene_reaction_rule": "ENSG00000021488 or ENSG00000084453 or ENSG00000111700",
+    "gene_reaction_rule": "ENSG00000084453 or ENSG00000111700",
     "genes": [
-     {
-      "bigg_id": "ENSG00000021488",
-      "name": "SLC7A9"
-     },
      {
       "bigg_id": "ENSG00000084453",
       "name": "SLCO1A2"
@@ -361,11 +353,11 @@
     }
    },
    "192": {
-    "name": "solute carrier organic anion transporter (S-glutathionyl-ethacrynic acid)",
+    "name": "transport of S-glutathionyl-ethacrynic acid (cytosol to extracellular) and taurocholate (extracellular to cytosol)",
     "bigg_id": "MAR01891",
     "reversibility": true,
-    "label_x": 883.0,
-    "label_y": 1811.6,
+    "label_x": 897.1,
+    "label_y": 2029.6,
     "gene_reaction_rule": "ENSG00000084453 or ENSG00000111700",
     "genes": [
      {
@@ -467,11 +459,11 @@
     }
    },
    "204": {
-    "name": "solute carrier organic anion transporter (S-glutathionyl-2-4-dinitrobenzene)",
+    "name": "transport of S-glutathionyl-2-4-dinitrobenzene (cytosol to extracellular) and taurocholate (extracellular to cytosol)",
     "bigg_id": "MAR01890",
     "reversibility": true,
-    "label_x": 895.8,
-    "label_y": 1093.7,
+    "label_x": 1099.7,
+    "label_y": 985.7,
     "gene_reaction_rule": "ENSG00000084453 or ENSG00000111700",
     "genes": [
      {
@@ -689,7 +681,7 @@
     }
    },
    "229": {
-    "name": "solute carrier organic anion transporter (cholate)",
+    "name": "transport of cholate (extracellular to cytosol) and GSH (cytosol to extracellular)",
     "bigg_id": "MAR01875",
     "reversibility": true,
     "label_x": 3775.7,
@@ -795,7 +787,7 @@
     }
    },
    "242": {
-    "name": "glycochenodeoxycholate phosphorylation",
+    "name": "ATP-driven transport of glycochenodeoxycholate (cytosol to extracellular)",
     "bigg_id": "MAR01874",
     "reversibility": false,
     "label_x": 897.1,
@@ -1031,11 +1023,11 @@
     }
    },
    "268": {
-    "name": "taurochenodeoxycholate phosphorylation",
+    "name": "ATP-driven transport of taurochenodeoxycholate (cytosol to extracellular)",
     "bigg_id": "MAR01872",
     "reversibility": false,
     "label_x": 897.1,
-    "label_y": 2982.9,
+    "label_y": 3007.9,
     "gene_reaction_rule": "ENSG00000073734 or ENSG00000103222 or ENSG00000108846 or ENSG00000125257 or ENSG00000163959 or ENSG00000186198",
     "genes": [
      {
@@ -1163,7 +1155,7 @@
     }
    },
    "280": {
-    "name": "solute carrier organic anion transporter (S-glutathionyl-ethacrynic acid)",
+    "name": "transport of S-glutathionyl-ethacrynic acid (cytosol to extracellular) and taurochenodeoxycholate (extracellular to cytosol)",
     "bigg_id": "MAR01894",
     "reversibility": true,
     "label_x": 883.0,
@@ -1269,17 +1261,13 @@
     }
    },
    "292": {
-    "name": "solute carrier organic anion transporter (GSH)",
+    "name": "transport of GSH (cytosol to extracellular) and taurochenodeoxycholate (extracellular to cytosol)",
     "bigg_id": "MAR01879",
     "reversibility": true,
     "label_x": 897.1,
     "label_y": 2548.6,
-    "gene_reaction_rule": "ENSG00000021488 or ENSG00000084453 or ENSG00000111700",
+    "gene_reaction_rule": "ENSG00000084453 or ENSG00000111700",
     "genes": [
-     {
-      "bigg_id": "ENSG00000021488",
-      "name": "SLC7A9"
-     },
      {
       "bigg_id": "ENSG00000084453",
       "name": "SLCO1A2"
@@ -1379,7 +1367,7 @@
     }
    },
    "304": {
-    "name": "solute carrier organic anion transporter (GSH)",
+    "name": "transport of GSH (cytosol to extracellular) and taurocholate (extracellular to cytosol)",
     "bigg_id": "MAR01877",
     "reversibility": true,
     "label_x": 897.1,
@@ -1485,7 +1473,7 @@
     }
    },
    "316": {
-    "name": "solute carrier organic anion transporter (glycocholate)",
+    "name": "transport of glycocholate (extracellular to cytosol) and GSH (cytosol to extracellular)",
     "bigg_id": "MAR01876",
     "reversibility": true,
     "label_x": 3777.4,
@@ -1591,7 +1579,7 @@
     }
    },
    "328": {
-    "name": "solute carrier organic anion transporter (cholate)",
+    "name": "transport of cholate (extracellular to cytosol) and S-glutathionyl-ethacrynic acid (cytosol to extracellular)",
     "bigg_id": "MAR01882",
     "reversibility": true,
     "label_x": 3761.6,
@@ -1697,7 +1685,7 @@
     }
    },
    "340": {
-    "name": "solute carrier organic anion transporter (cholate)",
+    "name": "transport of cholate (extracellular to cytosol) and S-glutathionyl-2-4-dinitrobenzene (cytosol to extracellular)",
     "bigg_id": "MAR01881",
     "reversibility": true,
     "label_x": 3775.7,
@@ -1803,7 +1791,7 @@
     }
    },
    "352": {
-    "name": "solute carrier organic anion transporter (cholate)",
+    "name": "transport of cholate (extracellular to cytosol) and glutathionyl-leukotriene C4 (cytosol to extracellular)",
     "bigg_id": "MAR01880",
     "reversibility": true,
     "label_x": 3761.6,
@@ -1983,7 +1971,7 @@
     }
    },
    "374": {
-    "name": "solute carrier organic anion transporter (chenodiol)",
+    "name": "transport of chenodiol (extracellular to cytosol) and glutathionyl-leukotriene C4 (cytosol to extracellular)",
     "bigg_id": "MAR01886",
     "reversibility": true,
     "label_x": 3761.6,
@@ -2175,7 +2163,7 @@
     }
    },
    "396": {
-    "name": "solute carrier organic anion transporter (glycocholate)",
+    "name": "transport of glycocholate (extracellular to cytosol) and S-glutathionyl-ethacrynic acid (cytosol to extracellular)",
     "bigg_id": "MAR01885",
     "reversibility": true,
     "label_x": 3758.4,
@@ -2367,7 +2355,7 @@
     }
    },
    "418": {
-    "name": "solute carrier organic anion transporter (glycocholate)",
+    "name": "transport of glycocholate (extracellular to cytosol) and S-glutathionyl-2-4-dinitrobenzene (cytosol to extracellular)",
     "bigg_id": "MAR01884",
     "reversibility": true,
     "label_x": 3775.7,
@@ -2473,7 +2461,7 @@
     }
    },
    "430": {
-    "name": "solute carrier organic anion transporter (glutathionyl-leukotriene C4)",
+    "name": "transport of glutathionyl-leukotriene C4 (cytosol to extracellular) and glycocholate (extracellular to cytosol)",
     "bigg_id": "MAR01883",
     "reversibility": true,
     "label_x": 3775.7,
@@ -2567,11 +2555,11 @@
     }
    },
    "443": {
-    "name": "glycocholate phosphorylation",
+    "name": "ATP-driven transport of glycocholate (cytosol to extracellular)",
     "bigg_id": "MAR01868",
     "reversibility": false,
     "label_x": 3774.5,
-    "label_y": 4224.4,
+    "label_y": 4412.9,
     "gene_reaction_rule": "ENSG00000073734 or ENSG00000108846 or ENSG00000125257 or ENSG00000163959 or ENSG00000186198 or ENSG00000121270",
     "genes": [
      {
@@ -2785,7 +2773,7 @@
     }
    },
    "465": {
-    "name": "solute carrier organic anion transporter (glutathionyl-leukotriene C4)",
+    "name": "transport of glutathionyl-leukotriene C4 (cytosol to extracellular) and taurocholate (extracellular to cytosol)",
     "bigg_id": "MAR01889",
     "reversibility": true,
     "label_x": 895.9,
@@ -2977,7 +2965,7 @@
     }
    },
    "487": {
-    "name": "solute carrier organic anion transporter (chenodiol)",
+    "name": "transport of chenodiol (extracellular to cytosol) and S-glutathionyl-ethacrynic acid (cytosol to extracellular)",
     "bigg_id": "MAR01888",
     "reversibility": true,
     "label_x": 3775.7,
@@ -3169,7 +3157,7 @@
     }
    },
    "509": {
-    "name": "solute carrier organic anion transporter (chenodiol)",
+    "name": "transport of chenodiol (extracellular to cytosol) and S-glutathionyl-2-4-dinitrobenzene (cytosol to extracellular)",
     "bigg_id": "MAR01887",
     "reversibility": true,
     "label_x": 3775.7,

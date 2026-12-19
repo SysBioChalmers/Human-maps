@@ -1,28 +1,28 @@
 [
  {
-  "map_name": "Estrogen metabolism (Human-GEM 2.1.1)",
+  "map_name": "Estrogen metabolism (Human-GEM 2.2.0)",
   "map_id": "estrogen_metabolism",
-  "map_description": "Estrogen metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Estrogen metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
  {
   "reactions": {
-   "256": {
+   "257": {
     "name": "catechol O-methyltransferase (4-hydroxy-17beta-estradiol)",
     "bigg_id": "MAR02048",
     "reversibility": true,
     "label_x": 2383.0,
     "label_y": 2494.3,
-    "gene_reaction_rule": "ENSG00000093010 or ENSG00000184154",
+    "gene_reaction_rule": "ENSG00000093010 or ENSG00000284844",
     "genes": [
      {
       "bigg_id": "ENSG00000093010",
       "name": "COMT"
      },
      {
-      "bigg_id": "ENSG00000184154",
-      "name": "LRTOMT"
+      "bigg_id": "ENSG00000284844",
+      "name": "TOMT"
      }
     ],
     "metabolites": [
@@ -48,51 +48,51 @@
      }
     ],
     "segments": {
-     "249": {
-      "from_node_id": "247",
-      "to_node_id": "246",
-      "b1": null,
-      "b2": null
-     },
      "250": {
-      "from_node_id": "246",
-      "to_node_id": "248",
+      "from_node_id": "248",
+      "to_node_id": "247",
       "b1": null,
       "b2": null
      },
      "251": {
-      "from_node_id": "1",
-      "to_node_id": "247",
+      "from_node_id": "247",
+      "to_node_id": "249",
       "b1": null,
       "b2": null
      },
      "252": {
-      "from_node_id": "2",
-      "to_node_id": "247",
+      "from_node_id": "1",
+      "to_node_id": "248",
       "b1": null,
       "b2": null
      },
      "253": {
-      "from_node_id": "248",
-      "to_node_id": "3",
+      "from_node_id": "2",
+      "to_node_id": "248",
       "b1": null,
       "b2": null
      },
      "254": {
-      "from_node_id": "248",
-      "to_node_id": "4",
+      "from_node_id": "249",
+      "to_node_id": "3",
       "b1": null,
       "b2": null
      },
      "255": {
-      "from_node_id": "248",
+      "from_node_id": "249",
+      "to_node_id": "4",
+      "b1": null,
+      "b2": null
+     },
+     "256": {
+      "from_node_id": "249",
       "to_node_id": "5",
       "b1": null,
       "b2": null
      }
     }
    },
-   "269": {
+   "270": {
     "name": "cytochrome P450 (estrone)",
     "bigg_id": "MAR02049",
     "reversibility": false,
@@ -136,63 +136,63 @@
      }
     ],
     "segments": {
-     "260": {
-      "from_node_id": "258",
-      "to_node_id": "257",
-      "b1": null,
-      "b2": null
-     },
      "261": {
-      "from_node_id": "257",
-      "to_node_id": "259",
+      "from_node_id": "259",
+      "to_node_id": "258",
       "b1": null,
       "b2": null
      },
      "262": {
-      "from_node_id": "6",
-      "to_node_id": "258",
+      "from_node_id": "258",
+      "to_node_id": "260",
       "b1": null,
       "b2": null
      },
      "263": {
-      "from_node_id": "7",
-      "to_node_id": "258",
+      "from_node_id": "6",
+      "to_node_id": "259",
       "b1": null,
       "b2": null
      },
      "264": {
-      "from_node_id": "8",
-      "to_node_id": "258",
+      "from_node_id": "7",
+      "to_node_id": "259",
       "b1": null,
       "b2": null
      },
      "265": {
-      "from_node_id": "9",
-      "to_node_id": "258",
+      "from_node_id": "8",
+      "to_node_id": "259",
       "b1": null,
       "b2": null
      },
      "266": {
-      "from_node_id": "259",
-      "to_node_id": "10",
+      "from_node_id": "9",
+      "to_node_id": "259",
       "b1": null,
       "b2": null
      },
      "267": {
-      "from_node_id": "259",
-      "to_node_id": "11",
+      "from_node_id": "260",
+      "to_node_id": "10",
       "b1": null,
       "b2": null
      },
      "268": {
-      "from_node_id": "259",
+      "from_node_id": "260",
+      "to_node_id": "11",
+      "b1": null,
+      "b2": null
+     },
+     "269": {
+      "from_node_id": "260",
       "to_node_id": "12",
       "b1": null,
       "b2": null
      }
     }
    },
-   "279": {
+   "280": {
     "name": "peroxidase (17beta-estradiol-3,4-semiquinone)",
     "bigg_id": "MAR02088",
     "reversibility": true,
@@ -224,11 +224,11 @@
     "metabolites": [
      {
       "bigg_id": "MAM00413c",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM00986c",
-      "coefficient": 1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040c",
@@ -240,59 +240,59 @@
      }
     ],
     "segments": {
-     "273": {
-      "from_node_id": "271",
-      "to_node_id": "270",
-      "b1": null,
-      "b2": null
-     },
      "274": {
-      "from_node_id": "270",
-      "to_node_id": "272",
+      "from_node_id": "272",
+      "to_node_id": "271",
       "b1": null,
       "b2": null
      },
      "275": {
-      "from_node_id": "13",
-      "to_node_id": "271",
+      "from_node_id": "271",
+      "to_node_id": "273",
       "b1": null,
       "b2": null
      },
      "276": {
-      "from_node_id": "14",
-      "to_node_id": "271",
+      "from_node_id": "13",
+      "to_node_id": "272",
       "b1": null,
       "b2": null
      },
      "277": {
-      "from_node_id": "272",
-      "to_node_id": "2",
+      "from_node_id": "14",
+      "to_node_id": "272",
       "b1": null,
       "b2": null
      },
      "278": {
-      "from_node_id": "272",
+      "from_node_id": "273",
+      "to_node_id": "2",
+      "b1": null,
+      "b2": null
+     },
+     "279": {
+      "from_node_id": "273",
       "to_node_id": "15",
       "b1": null,
       "b2": null
      }
     }
    },
-   "290": {
+   "291": {
     "name": "catechol O-methyltransferase (2-hydroxy-3-methoxy-17beta-estradiol)",
     "bigg_id": "MAR02044",
     "reversibility": true,
     "label_x": 2038.3,
     "label_y": 1713.5,
-    "gene_reaction_rule": "ENSG00000093010 or ENSG00000184154",
+    "gene_reaction_rule": "ENSG00000093010 or ENSG00000284844",
     "genes": [
      {
       "bigg_id": "ENSG00000093010",
       "name": "COMT"
      },
      {
-      "bigg_id": "ENSG00000184154",
-      "name": "LRTOMT"
+      "bigg_id": "ENSG00000284844",
+      "name": "TOMT"
      }
     ],
     "metabolites": [
@@ -318,44 +318,44 @@
      }
     ],
     "segments": {
-     "283": {
-      "from_node_id": "281",
-      "to_node_id": "280",
-      "b1": null,
-      "b2": null
-     },
      "284": {
-      "from_node_id": "280",
-      "to_node_id": "282",
+      "from_node_id": "282",
+      "to_node_id": "281",
       "b1": null,
       "b2": null
      },
      "285": {
-      "from_node_id": "16",
-      "to_node_id": "281",
+      "from_node_id": "281",
+      "to_node_id": "283",
       "b1": null,
       "b2": null
      },
      "286": {
-      "from_node_id": "17",
-      "to_node_id": "281",
+      "from_node_id": "16",
+      "to_node_id": "282",
       "b1": null,
       "b2": null
      },
      "287": {
-      "from_node_id": "18",
-      "to_node_id": "281",
+      "from_node_id": "17",
+      "to_node_id": "282",
       "b1": null,
       "b2": null
      },
      "288": {
-      "from_node_id": "282",
-      "to_node_id": "19",
+      "from_node_id": "18",
+      "to_node_id": "282",
       "b1": null,
       "b2": null
      },
      "289": {
-      "from_node_id": "282",
+      "from_node_id": "283",
+      "to_node_id": "19",
+      "b1": null,
+      "b2": null
+     },
+     "290": {
+      "from_node_id": "283",
       "to_node_id": "20",
       "b1": {
        "x": 2114.2,
@@ -368,7 +368,7 @@
      }
     }
    },
-   "300": {
+   "301": {
     "name": "peroxidase (17beta-estradiol-3,4-semiquinone)",
     "bigg_id": "MAR02089",
     "reversibility": true,
@@ -396,11 +396,11 @@
     "metabolites": [
      {
       "bigg_id": "MAM00413l",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM00986l",
-      "coefficient": 1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040l",
@@ -412,59 +412,59 @@
      }
     ],
     "segments": {
-     "294": {
-      "from_node_id": "292",
-      "to_node_id": "291",
-      "b1": null,
-      "b2": null
-     },
      "295": {
-      "from_node_id": "291",
-      "to_node_id": "293",
+      "from_node_id": "293",
+      "to_node_id": "292",
       "b1": null,
       "b2": null
      },
      "296": {
-      "from_node_id": "21",
-      "to_node_id": "292",
+      "from_node_id": "292",
+      "to_node_id": "294",
       "b1": null,
       "b2": null
      },
      "297": {
-      "from_node_id": "22",
-      "to_node_id": "292",
+      "from_node_id": "21",
+      "to_node_id": "293",
       "b1": null,
       "b2": null
      },
      "298": {
-      "from_node_id": "293",
-      "to_node_id": "23",
+      "from_node_id": "22",
+      "to_node_id": "293",
       "b1": null,
       "b2": null
      },
      "299": {
-      "from_node_id": "293",
+      "from_node_id": "294",
+      "to_node_id": "23",
+      "b1": null,
+      "b2": null
+     },
+     "300": {
+      "from_node_id": "294",
       "to_node_id": "24",
       "b1": null,
       "b2": null
      }
     }
    },
-   "311": {
+   "312": {
     "name": "catechol O-methyltransferase (2-hydroxyestradiol-17beta)",
     "bigg_id": "MAR02045",
     "reversibility": true,
     "label_x": 1471.0,
     "label_y": 1700.0,
-    "gene_reaction_rule": "ENSG00000093010 or ENSG00000184154",
+    "gene_reaction_rule": "ENSG00000093010 or ENSG00000284844",
     "genes": [
      {
       "bigg_id": "ENSG00000093010",
       "name": "COMT"
      },
      {
-      "bigg_id": "ENSG00000184154",
-      "name": "LRTOMT"
+      "bigg_id": "ENSG00000284844",
+      "name": "TOMT"
      }
     ],
     "metabolites": [
@@ -490,27 +490,27 @@
      }
     ],
     "segments": {
-     "304": {
-      "from_node_id": "302",
-      "to_node_id": "301",
-      "b1": null,
-      "b2": null
-     },
      "305": {
-      "from_node_id": "301",
-      "to_node_id": "303",
+      "from_node_id": "303",
+      "to_node_id": "302",
       "b1": null,
       "b2": null
      },
      "306": {
-      "from_node_id": "25",
-      "to_node_id": "302",
+      "from_node_id": "302",
+      "to_node_id": "304",
       "b1": null,
       "b2": null
      },
      "307": {
+      "from_node_id": "25",
+      "to_node_id": "303",
+      "b1": null,
+      "b2": null
+     },
+     "308": {
       "from_node_id": "20",
-      "to_node_id": "302",
+      "to_node_id": "303",
       "b1": {
        "x": 1680.9,
        "y": 1584.5
@@ -520,27 +520,27 @@
        "y": 1584.5
       }
      },
-     "308": {
-      "from_node_id": "303",
+     "309": {
+      "from_node_id": "304",
       "to_node_id": "26",
       "b1": null,
       "b2": null
      },
-     "309": {
-      "from_node_id": "303",
+     "310": {
+      "from_node_id": "304",
       "to_node_id": "27",
       "b1": null,
       "b2": null
      },
-     "310": {
-      "from_node_id": "303",
+     "311": {
+      "from_node_id": "304",
       "to_node_id": "28",
       "b1": null,
       "b2": null
      }
     }
    },
-   "324": {
+   "325": {
     "name": "cytochrome P450 (estradiol-17beta)",
     "bigg_id": "MAR02046",
     "reversibility": false,
@@ -584,63 +584,63 @@
      }
     ],
     "segments": {
-     "315": {
-      "from_node_id": "313",
-      "to_node_id": "312",
-      "b1": null,
-      "b2": null
-     },
      "316": {
-      "from_node_id": "312",
-      "to_node_id": "314",
+      "from_node_id": "314",
+      "to_node_id": "313",
       "b1": null,
       "b2": null
      },
      "317": {
-      "from_node_id": "29",
-      "to_node_id": "313",
+      "from_node_id": "313",
+      "to_node_id": "315",
       "b1": null,
       "b2": null
      },
      "318": {
-      "from_node_id": "30",
-      "to_node_id": "313",
+      "from_node_id": "29",
+      "to_node_id": "314",
       "b1": null,
       "b2": null
      },
      "319": {
-      "from_node_id": "31",
-      "to_node_id": "313",
+      "from_node_id": "30",
+      "to_node_id": "314",
       "b1": null,
       "b2": null
      },
      "320": {
-      "from_node_id": "32",
-      "to_node_id": "313",
+      "from_node_id": "31",
+      "to_node_id": "314",
       "b1": null,
       "b2": null
      },
      "321": {
-      "from_node_id": "314",
-      "to_node_id": "33",
+      "from_node_id": "32",
+      "to_node_id": "314",
       "b1": null,
       "b2": null
      },
      "322": {
-      "from_node_id": "314",
-      "to_node_id": "34",
+      "from_node_id": "315",
+      "to_node_id": "33",
       "b1": null,
       "b2": null
      },
      "323": {
-      "from_node_id": "314",
+      "from_node_id": "315",
+      "to_node_id": "34",
+      "b1": null,
+      "b2": null
+     },
+     "324": {
+      "from_node_id": "315",
       "to_node_id": "2",
       "b1": null,
       "b2": null
      }
     }
    },
-   "337": {
+   "338": {
     "name": "cytochrome P450 (estradiol-17beta)",
     "bigg_id": "MAR02047",
     "reversibility": false,
@@ -684,63 +684,63 @@
      }
     ],
     "segments": {
-     "328": {
-      "from_node_id": "326",
-      "to_node_id": "325",
-      "b1": null,
-      "b2": null
-     },
      "329": {
-      "from_node_id": "325",
-      "to_node_id": "327",
+      "from_node_id": "327",
+      "to_node_id": "326",
       "b1": null,
       "b2": null
      },
      "330": {
-      "from_node_id": "35",
-      "to_node_id": "326",
+      "from_node_id": "326",
+      "to_node_id": "328",
       "b1": null,
       "b2": null
      },
      "331": {
-      "from_node_id": "36",
-      "to_node_id": "326",
+      "from_node_id": "35",
+      "to_node_id": "327",
       "b1": null,
       "b2": null
      },
      "332": {
-      "from_node_id": "37",
-      "to_node_id": "326",
+      "from_node_id": "36",
+      "to_node_id": "327",
       "b1": null,
       "b2": null
      },
      "333": {
-      "from_node_id": "38",
-      "to_node_id": "326",
+      "from_node_id": "37",
+      "to_node_id": "327",
       "b1": null,
       "b2": null
      },
      "334": {
-      "from_node_id": "327",
-      "to_node_id": "39",
+      "from_node_id": "38",
+      "to_node_id": "327",
       "b1": null,
       "b2": null
      },
      "335": {
-      "from_node_id": "327",
-      "to_node_id": "40",
+      "from_node_id": "328",
+      "to_node_id": "39",
       "b1": null,
       "b2": null
      },
      "336": {
-      "from_node_id": "327",
+      "from_node_id": "328",
+      "to_node_id": "40",
+      "b1": null,
+      "b2": null
+     },
+     "337": {
+      "from_node_id": "328",
       "to_node_id": "41",
       "b1": null,
       "b2": null
      }
     }
    },
-   "346": {
+   "347": {
     "name": "glutathione transferase (4-hydroxyestrone-2-S-glutathione)",
     "bigg_id": "MAR02084",
     "reversibility": true,
@@ -844,39 +844,39 @@
      }
     ],
     "segments": {
-     "341": {
-      "from_node_id": "339",
-      "to_node_id": "338",
-      "b1": null,
-      "b2": null
-     },
      "342": {
-      "from_node_id": "338",
-      "to_node_id": "340",
-      "b1": null,
-      "b2": null
-     },
-     "343": {
-      "from_node_id": "42",
+      "from_node_id": "340",
       "to_node_id": "339",
       "b1": null,
       "b2": null
      },
+     "343": {
+      "from_node_id": "339",
+      "to_node_id": "341",
+      "b1": null,
+      "b2": null
+     },
      "344": {
-      "from_node_id": "340",
-      "to_node_id": "43",
+      "from_node_id": "42",
+      "to_node_id": "340",
       "b1": null,
       "b2": null
      },
      "345": {
-      "from_node_id": "340",
+      "from_node_id": "341",
+      "to_node_id": "43",
+      "b1": null,
+      "b2": null
+     },
+     "346": {
+      "from_node_id": "341",
       "to_node_id": "44",
       "b1": null,
       "b2": null
      }
     }
    },
-   "355": {
+   "356": {
     "name": "glutathione transferase (4-hydroxyestrone-2-S-glutathione)",
     "bigg_id": "MAR02085",
     "reversibility": true,
@@ -980,39 +980,39 @@
      }
     ],
     "segments": {
-     "350": {
-      "from_node_id": "348",
-      "to_node_id": "347",
-      "b1": null,
-      "b2": null
-     },
      "351": {
-      "from_node_id": "347",
-      "to_node_id": "349",
-      "b1": null,
-      "b2": null
-     },
-     "352": {
-      "from_node_id": "45",
+      "from_node_id": "349",
       "to_node_id": "348",
       "b1": null,
       "b2": null
      },
+     "352": {
+      "from_node_id": "348",
+      "to_node_id": "350",
+      "b1": null,
+      "b2": null
+     },
      "353": {
-      "from_node_id": "349",
-      "to_node_id": "46",
+      "from_node_id": "45",
+      "to_node_id": "349",
       "b1": null,
       "b2": null
      },
      "354": {
-      "from_node_id": "349",
+      "from_node_id": "350",
+      "to_node_id": "46",
+      "b1": null,
+      "b2": null
+     },
+     "355": {
+      "from_node_id": "350",
       "to_node_id": "47",
       "b1": null,
       "b2": null
      }
     }
    },
-   "364": {
+   "365": {
     "name": "glutathione transferase (4-hydroxyestrone-2-S-glutathione)",
     "bigg_id": "MAR02086",
     "reversibility": true,
@@ -1116,39 +1116,39 @@
      }
     ],
     "segments": {
-     "359": {
-      "from_node_id": "357",
-      "to_node_id": "356",
-      "b1": null,
-      "b2": null
-     },
      "360": {
-      "from_node_id": "356",
-      "to_node_id": "358",
-      "b1": null,
-      "b2": null
-     },
-     "361": {
-      "from_node_id": "48",
+      "from_node_id": "358",
       "to_node_id": "357",
       "b1": null,
       "b2": null
      },
+     "361": {
+      "from_node_id": "357",
+      "to_node_id": "359",
+      "b1": null,
+      "b2": null
+     },
      "362": {
-      "from_node_id": "358",
-      "to_node_id": "49",
+      "from_node_id": "48",
+      "to_node_id": "358",
       "b1": null,
       "b2": null
      },
      "363": {
-      "from_node_id": "358",
+      "from_node_id": "359",
+      "to_node_id": "49",
+      "b1": null,
+      "b2": null
+     },
+     "364": {
+      "from_node_id": "359",
       "to_node_id": "50",
       "b1": null,
       "b2": null
      }
     }
    },
-   "377": {
+   "378": {
     "name": "unspecific monooxygenase (estradiol-17beta)",
     "bigg_id": "MAR02042",
     "reversibility": false,
@@ -1288,63 +1288,63 @@
      }
     ],
     "segments": {
-     "368": {
-      "from_node_id": "366",
-      "to_node_id": "365",
-      "b1": null,
-      "b2": null
-     },
      "369": {
-      "from_node_id": "365",
-      "to_node_id": "367",
+      "from_node_id": "367",
+      "to_node_id": "366",
       "b1": null,
       "b2": null
      },
      "370": {
-      "from_node_id": "29",
-      "to_node_id": "366",
+      "from_node_id": "366",
+      "to_node_id": "368",
       "b1": null,
       "b2": null
      },
      "371": {
-      "from_node_id": "51",
-      "to_node_id": "366",
+      "from_node_id": "29",
+      "to_node_id": "367",
       "b1": null,
       "b2": null
      },
      "372": {
-      "from_node_id": "52",
-      "to_node_id": "366",
+      "from_node_id": "51",
+      "to_node_id": "367",
       "b1": null,
       "b2": null
      },
      "373": {
-      "from_node_id": "53",
-      "to_node_id": "366",
+      "from_node_id": "52",
+      "to_node_id": "367",
       "b1": null,
       "b2": null
      },
      "374": {
-      "from_node_id": "367",
-      "to_node_id": "54",
+      "from_node_id": "53",
+      "to_node_id": "367",
       "b1": null,
       "b2": null
      },
      "375": {
-      "from_node_id": "367",
-      "to_node_id": "55",
+      "from_node_id": "368",
+      "to_node_id": "54",
       "b1": null,
       "b2": null
      },
      "376": {
-      "from_node_id": "367",
+      "from_node_id": "368",
+      "to_node_id": "55",
+      "b1": null,
+      "b2": null
+     },
+     "377": {
+      "from_node_id": "368",
       "to_node_id": "20",
       "b1": null,
       "b2": null
      }
     }
    },
-   "390": {
+   "391": {
     "name": "unspecific monooxygenase (estradiol-17beta)",
     "bigg_id": "MAR02043",
     "reversibility": false,
@@ -1484,21 +1484,21 @@
      }
     ],
     "segments": {
-     "381": {
-      "from_node_id": "379",
-      "to_node_id": "378",
-      "b1": null,
-      "b2": null
-     },
      "382": {
-      "from_node_id": "378",
-      "to_node_id": "380",
+      "from_node_id": "380",
+      "to_node_id": "379",
       "b1": null,
       "b2": null
      },
      "383": {
+      "from_node_id": "379",
+      "to_node_id": "381",
+      "b1": null,
+      "b2": null
+     },
+     "384": {
       "from_node_id": "35",
-      "to_node_id": "379",
+      "to_node_id": "380",
       "b1": {
        "x": 4400.5,
        "y": 872.0
@@ -1508,45 +1508,45 @@
        "y": 872.0
       }
      },
-     "384": {
-      "from_node_id": "56",
-      "to_node_id": "379",
-      "b1": null,
-      "b2": null
-     },
      "385": {
-      "from_node_id": "57",
-      "to_node_id": "379",
+      "from_node_id": "56",
+      "to_node_id": "380",
       "b1": null,
       "b2": null
      },
      "386": {
-      "from_node_id": "58",
-      "to_node_id": "379",
+      "from_node_id": "57",
+      "to_node_id": "380",
       "b1": null,
       "b2": null
      },
      "387": {
-      "from_node_id": "380",
-      "to_node_id": "59",
+      "from_node_id": "58",
+      "to_node_id": "380",
       "b1": null,
       "b2": null
      },
      "388": {
-      "from_node_id": "380",
-      "to_node_id": "60",
+      "from_node_id": "381",
+      "to_node_id": "59",
       "b1": null,
       "b2": null
      },
      "389": {
-      "from_node_id": "380",
+      "from_node_id": "381",
+      "to_node_id": "60",
+      "b1": null,
+      "b2": null
+     },
+     "390": {
+      "from_node_id": "381",
       "to_node_id": "61",
       "b1": null,
       "b2": null
      }
     }
    },
-   "399": {
+   "400": {
     "name": "glutathione transferase (4-hydroxyestrone-2-S-glutathione)",
     "bigg_id": "MAR02083",
     "reversibility": true,
@@ -1650,53 +1650,53 @@
      }
     ],
     "segments": {
-     "394": {
-      "from_node_id": "392",
-      "to_node_id": "391",
-      "b1": null,
-      "b2": null
-     },
      "395": {
-      "from_node_id": "391",
-      "to_node_id": "393",
-      "b1": null,
-      "b2": null
-     },
-     "396": {
-      "from_node_id": "62",
+      "from_node_id": "393",
       "to_node_id": "392",
       "b1": null,
       "b2": null
      },
+     "396": {
+      "from_node_id": "392",
+      "to_node_id": "394",
+      "b1": null,
+      "b2": null
+     },
      "397": {
-      "from_node_id": "393",
-      "to_node_id": "63",
+      "from_node_id": "62",
+      "to_node_id": "393",
       "b1": null,
       "b2": null
      },
      "398": {
-      "from_node_id": "393",
+      "from_node_id": "394",
+      "to_node_id": "63",
+      "b1": null,
+      "b2": null
+     },
+     "399": {
+      "from_node_id": "394",
       "to_node_id": "64",
       "b1": null,
       "b2": null
      }
     }
    },
-   "410": {
+   "411": {
     "name": "S-adenosyl-L-methionine:2-Hydroxyestrone O-methyltransferase",
     "bigg_id": "MAR02059",
     "reversibility": true,
     "label_x": 4808.7,
     "label_y": 1255.2,
-    "gene_reaction_rule": "ENSG00000093010 or ENSG00000184154",
+    "gene_reaction_rule": "ENSG00000093010 or ENSG00000284844",
     "genes": [
      {
       "bigg_id": "ENSG00000093010",
       "name": "COMT"
      },
      {
-      "bigg_id": "ENSG00000184154",
-      "name": "LRTOMT"
+      "bigg_id": "ENSG00000284844",
+      "name": "TOMT"
      }
     ],
     "metabolites": [
@@ -1722,44 +1722,44 @@
      }
     ],
     "segments": {
-     "403": {
-      "from_node_id": "401",
-      "to_node_id": "400",
-      "b1": null,
-      "b2": null
-     },
      "404": {
-      "from_node_id": "400",
-      "to_node_id": "402",
+      "from_node_id": "402",
+      "to_node_id": "401",
       "b1": null,
       "b2": null
      },
      "405": {
-      "from_node_id": "65",
-      "to_node_id": "401",
+      "from_node_id": "401",
+      "to_node_id": "403",
       "b1": null,
       "b2": null
      },
      "406": {
-      "from_node_id": "66",
-      "to_node_id": "401",
+      "from_node_id": "65",
+      "to_node_id": "402",
       "b1": null,
       "b2": null
      },
      "407": {
-      "from_node_id": "402",
-      "to_node_id": "67",
+      "from_node_id": "66",
+      "to_node_id": "402",
       "b1": null,
       "b2": null
      },
      "408": {
-      "from_node_id": "402",
-      "to_node_id": "68",
+      "from_node_id": "403",
+      "to_node_id": "67",
       "b1": null,
       "b2": null
      },
      "409": {
-      "from_node_id": "402",
+      "from_node_id": "403",
+      "to_node_id": "68",
+      "b1": null,
+      "b2": null
+     },
+     "410": {
+      "from_node_id": "403",
       "to_node_id": "69",
       "b1": null,
       "b2": null
@@ -1798,15 +1798,11 @@
     "metabolites": [
      {
       "bigg_id": "MAM00411c",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM00649c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02039c",
-      "coefficient": 1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040c",
@@ -1818,52 +1814,46 @@
      }
     ],
     "segments": {
-     "414": {
-      "from_node_id": "412",
-      "to_node_id": "411",
-      "b1": null,
-      "b2": null
-     },
      "415": {
-      "from_node_id": "411",
-      "to_node_id": "413",
+      "from_node_id": "413",
+      "to_node_id": "412",
       "b1": null,
       "b2": null
      },
      "416": {
-      "from_node_id": "70",
-      "to_node_id": "412",
+      "from_node_id": "412",
+      "to_node_id": "414",
       "b1": null,
       "b2": null
      },
      "417": {
-      "from_node_id": "71",
-      "to_node_id": "412",
+      "from_node_id": "70",
+      "to_node_id": "413",
       "b1": null,
       "b2": null
      },
      "418": {
-      "from_node_id": "413",
-      "to_node_id": "20",
+      "from_node_id": "71",
+      "to_node_id": "413",
       "b1": null,
       "b2": null
      },
      "419": {
-      "from_node_id": "413",
-      "to_node_id": "72",
+      "from_node_id": "414",
+      "to_node_id": "20",
       "b1": null,
       "b2": null
      },
      "420": {
-      "from_node_id": "413",
-      "to_node_id": "73",
+      "from_node_id": "414",
+      "to_node_id": "72",
       "b1": null,
       "b2": null
      }
     }
    },
    "434": {
-    "name": "cytochrome P450 (estrone)",
+    "name": "estrone 2-hydroxylase",
     "bigg_id": "MAR02055",
     "reversibility": false,
     "label_x": 627.7,
@@ -1931,45 +1921,45 @@
       }
      },
      "428": {
-      "from_node_id": "74",
+      "from_node_id": "73",
       "to_node_id": "423",
       "b1": null,
       "b2": null
      },
      "429": {
-      "from_node_id": "75",
+      "from_node_id": "74",
       "to_node_id": "423",
       "b1": null,
       "b2": null
      },
      "430": {
-      "from_node_id": "76",
+      "from_node_id": "75",
       "to_node_id": "423",
       "b1": null,
       "b2": null
      },
      "431": {
       "from_node_id": "424",
-      "to_node_id": "77",
+      "to_node_id": "76",
       "b1": null,
       "b2": null
      },
      "432": {
       "from_node_id": "424",
-      "to_node_id": "78",
+      "to_node_id": "77",
       "b1": null,
       "b2": null
      },
      "433": {
       "from_node_id": "424",
-      "to_node_id": "79",
+      "to_node_id": "78",
       "b1": null,
       "b2": null
      }
     }
    },
    "447": {
-    "name": "cytochrome P450 (estrone)",
+    "name": "estrone 2-hydroxylase",
     "bigg_id": "MAR02056",
     "reversibility": false,
     "label_x": 5205.8,
@@ -2025,7 +2015,7 @@
       "b2": null
      },
      "440": {
-      "from_node_id": "80",
+      "from_node_id": "79",
       "to_node_id": "436",
       "b1": {
        "x": 5483.9,
@@ -2037,45 +2027,45 @@
       }
      },
      "441": {
-      "from_node_id": "81",
+      "from_node_id": "80",
       "to_node_id": "436",
       "b1": null,
       "b2": null
      },
      "442": {
-      "from_node_id": "82",
+      "from_node_id": "81",
       "to_node_id": "436",
       "b1": null,
       "b2": null
      },
      "443": {
-      "from_node_id": "83",
+      "from_node_id": "82",
       "to_node_id": "436",
       "b1": null,
       "b2": null
      },
      "444": {
       "from_node_id": "437",
-      "to_node_id": "84",
+      "to_node_id": "83",
       "b1": null,
       "b2": null
      },
      "445": {
       "from_node_id": "437",
-      "to_node_id": "85",
+      "to_node_id": "84",
       "b1": null,
       "b2": null
      },
      "446": {
       "from_node_id": "437",
-      "to_node_id": "86",
+      "to_node_id": "85",
       "b1": null,
       "b2": null
      }
     }
    },
    "460": {
-    "name": "cytochrome P450 (estrone)",
+    "name": "estrone 2-hydroxylase",
     "bigg_id": "MAR02057",
     "reversibility": false,
     "label_x": 5262.3,
@@ -2131,32 +2121,32 @@
       "b2": null
      },
      "453": {
-      "from_node_id": "87",
+      "from_node_id": "86",
       "to_node_id": "449",
       "b1": null,
       "b2": null
      },
      "454": {
-      "from_node_id": "88",
+      "from_node_id": "87",
       "to_node_id": "449",
       "b1": null,
       "b2": null
      },
      "455": {
-      "from_node_id": "89",
+      "from_node_id": "88",
       "to_node_id": "449",
       "b1": null,
       "b2": null
      },
      "456": {
-      "from_node_id": "90",
+      "from_node_id": "89",
       "to_node_id": "449",
       "b1": null,
       "b2": null
      },
      "457": {
       "from_node_id": "450",
-      "to_node_id": "91",
+      "to_node_id": "90",
       "b1": null,
       "b2": null
      },
@@ -2168,7 +2158,7 @@
      },
      "459": {
       "from_node_id": "450",
-      "to_node_id": "92",
+      "to_node_id": "91",
       "b1": null,
       "b2": null
      }
@@ -2179,16 +2169,16 @@
     "bigg_id": "MAR02058",
     "reversibility": true,
     "label_x": 375.0,
-    "label_y": 1558.9,
-    "gene_reaction_rule": "ENSG00000093010 or ENSG00000184154",
+    "label_y": 1657.4,
+    "gene_reaction_rule": "ENSG00000093010 or ENSG00000284844",
     "genes": [
      {
       "bigg_id": "ENSG00000093010",
       "name": "COMT"
      },
      {
-      "bigg_id": "ENSG00000184154",
-      "name": "LRTOMT"
+      "bigg_id": "ENSG00000284844",
+      "name": "TOMT"
      }
     ],
     "metabolites": [
@@ -2227,13 +2217,13 @@
       "b2": null
      },
      "466": {
-      "from_node_id": "93",
+      "from_node_id": "92",
       "to_node_id": "462",
       "b1": null,
       "b2": null
      },
      "467": {
-      "from_node_id": "79",
+      "from_node_id": "78",
       "to_node_id": "462",
       "b1": {
        "x": 450.9,
@@ -2246,19 +2236,19 @@
      },
      "468": {
       "from_node_id": "463",
-      "to_node_id": "94",
+      "to_node_id": "93",
       "b1": null,
       "b2": null
      },
      "469": {
       "from_node_id": "463",
-      "to_node_id": "95",
+      "to_node_id": "94",
       "b1": null,
       "b2": null
      },
      "470": {
       "from_node_id": "463",
-      "to_node_id": "96",
+      "to_node_id": "95",
       "b1": null,
       "b2": null
      }
@@ -2321,44 +2311,44 @@
       "b2": null
      },
      "477": {
-      "from_node_id": "87",
+      "from_node_id": "86",
       "to_node_id": "473",
       "b1": null,
       "b2": null
      },
      "478": {
-      "from_node_id": "97",
+      "from_node_id": "96",
       "to_node_id": "473",
       "b1": null,
       "b2": null
      },
      "479": {
-      "from_node_id": "98",
+      "from_node_id": "97",
       "to_node_id": "473",
       "b1": null,
       "b2": null
      },
      "480": {
-      "from_node_id": "99",
+      "from_node_id": "98",
       "to_node_id": "473",
       "b1": null,
       "b2": null
      },
      "481": {
       "from_node_id": "474",
-      "to_node_id": "100",
+      "to_node_id": "99",
       "b1": null,
       "b2": null
      },
      "482": {
       "from_node_id": "474",
-      "to_node_id": "101",
+      "to_node_id": "100",
       "b1": null,
       "b2": null
      },
      "483": {
       "from_node_id": "474",
-      "to_node_id": "102",
+      "to_node_id": "101",
       "b1": null,
       "b2": null
      }
@@ -2481,20 +2471,20 @@
       "b2": null
      },
      "490": {
-      "from_node_id": "103",
+      "from_node_id": "102",
       "to_node_id": "486",
       "b1": null,
       "b2": null
      },
      "491": {
-      "from_node_id": "104",
+      "from_node_id": "103",
       "to_node_id": "486",
       "b1": null,
       "b2": null
      },
      "492": {
       "from_node_id": "487",
-      "to_node_id": "105",
+      "to_node_id": "104",
       "b1": null,
       "b2": null
      }
@@ -2617,7 +2607,7 @@
       "b2": null
      },
      "499": {
-      "from_node_id": "106",
+      "from_node_id": "105",
       "to_node_id": "495",
       "b1": null,
       "b2": null
@@ -2630,7 +2620,7 @@
      },
      "501": {
       "from_node_id": "496",
-      "to_node_id": "107",
+      "to_node_id": "106",
       "b1": null,
       "b2": null
      }
@@ -2642,15 +2632,15 @@
     "reversibility": true,
     "label_x": 1306.3,
     "label_y": 1699.7,
-    "gene_reaction_rule": "ENSG00000093010 or ENSG00000184154",
+    "gene_reaction_rule": "ENSG00000093010 or ENSG00000284844",
     "genes": [
      {
       "bigg_id": "ENSG00000093010",
       "name": "COMT"
      },
      {
-      "bigg_id": "ENSG00000184154",
-      "name": "LRTOMT"
+      "bigg_id": "ENSG00000284844",
+      "name": "TOMT"
      }
     ],
     "metabolites": [
@@ -2689,7 +2679,7 @@
       "b2": null
      },
      "508": {
-      "from_node_id": "108",
+      "from_node_id": "107",
       "to_node_id": "504",
       "b1": null,
       "b2": null
@@ -2702,19 +2692,19 @@
      },
      "510": {
       "from_node_id": "505",
-      "to_node_id": "109",
+      "to_node_id": "108",
       "b1": null,
       "b2": null
      },
      "511": {
       "from_node_id": "505",
-      "to_node_id": "110",
+      "to_node_id": "109",
       "b1": null,
       "b2": null
      },
      "512": {
       "from_node_id": "505",
-      "to_node_id": "111",
+      "to_node_id": "110",
       "b1": null,
       "b2": null
      }
@@ -2837,7 +2827,7 @@
       "b2": null
      },
      "519": {
-      "from_node_id": "112",
+      "from_node_id": "111",
       "to_node_id": "515",
       "b1": null,
       "b2": null
@@ -2850,7 +2840,7 @@
      },
      "521": {
       "from_node_id": "516",
-      "to_node_id": "113",
+      "to_node_id": "112",
       "b1": null,
       "b2": null
      }
@@ -3017,38 +3007,38 @@
       }
      },
      "529": {
-      "from_node_id": "114",
+      "from_node_id": "113",
       "to_node_id": "524",
       "b1": null,
       "b2": null
      },
      "530": {
-      "from_node_id": "115",
+      "from_node_id": "114",
       "to_node_id": "524",
       "b1": null,
       "b2": null
      },
      "531": {
-      "from_node_id": "116",
+      "from_node_id": "115",
       "to_node_id": "524",
       "b1": null,
       "b2": null
      },
      "532": {
       "from_node_id": "525",
-      "to_node_id": "117",
+      "to_node_id": "116",
       "b1": null,
       "b2": null
      },
      "533": {
       "from_node_id": "525",
-      "to_node_id": "118",
+      "to_node_id": "117",
       "b1": null,
       "b2": null
      },
      "534": {
       "from_node_id": "525",
-      "to_node_id": "119",
+      "to_node_id": "118",
       "b1": null,
       "b2": null
      }
@@ -3171,7 +3161,7 @@
       "b2": null
      },
      "541": {
-      "from_node_id": "120",
+      "from_node_id": "119",
       "to_node_id": "537",
       "b1": null,
       "b2": null
@@ -3184,7 +3174,7 @@
      },
      "543": {
       "from_node_id": "538",
-      "to_node_id": "121",
+      "to_node_id": "120",
       "b1": null,
       "b2": null
      }
@@ -3339,54 +3329,54 @@
       "b2": null
      },
      "550": {
-      "from_node_id": "87",
+      "from_node_id": "86",
       "to_node_id": "546",
       "b1": null,
       "b2": null
      },
      "551": {
-      "from_node_id": "122",
+      "from_node_id": "121",
       "to_node_id": "546",
       "b1": null,
       "b2": null
      },
      "552": {
-      "from_node_id": "123",
+      "from_node_id": "122",
       "to_node_id": "546",
       "b1": null,
       "b2": null
      },
      "553": {
-      "from_node_id": "124",
+      "from_node_id": "123",
       "to_node_id": "546",
       "b1": null,
       "b2": null
      },
      "554": {
       "from_node_id": "547",
-      "to_node_id": "125",
+      "to_node_id": "124",
       "b1": null,
       "b2": null
      },
      "555": {
       "from_node_id": "547",
-      "to_node_id": "126",
+      "to_node_id": "125",
       "b1": null,
       "b2": null
      },
      "556": {
       "from_node_id": "547",
-      "to_node_id": "127",
+      "to_node_id": "126",
       "b1": null,
       "b2": null
      }
     }
    },
-   "567": {
+   "568": {
     "name": "17beta-estradiol-3,4-semiquinone to 17beta-estradiol-3,4-quinone conversion",
     "bigg_id": "MAR02091",
     "reversibility": false,
-    "label_x": 2383.0,
+    "label_x": 2473.0,
     "label_y": 1559.2,
     "gene_reaction_rule": "",
     "genes": [],
@@ -3398,6 +3388,10 @@
      {
       "bigg_id": "MAM00413c",
       "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02039c",
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM02630c",
@@ -3422,7 +3416,7 @@
       "b2": null
      },
      "563": {
-      "from_node_id": "128",
+      "from_node_id": "127",
       "to_node_id": "559",
       "b1": null,
       "b2": null
@@ -3435,19 +3429,25 @@
      },
      "565": {
       "from_node_id": "560",
-      "to_node_id": "129",
+      "to_node_id": "128",
       "b1": null,
       "b2": null
      },
      "566": {
       "from_node_id": "560",
-      "to_node_id": "104",
+      "to_node_id": "103",
+      "b1": null,
+      "b2": null
+     },
+     "567": {
+      "from_node_id": "560",
+      "to_node_id": "238",
       "b1": null,
       "b2": null
      }
     }
    },
-   "580": {
+   "581": {
     "name": "cytochrome P450 (estrone)",
     "bigg_id": "MAR02050",
     "reversibility": false,
@@ -3491,21 +3491,21 @@
      }
     ],
     "segments": {
-     "571": {
-      "from_node_id": "569",
-      "to_node_id": "568",
-      "b1": null,
-      "b2": null
-     },
      "572": {
-      "from_node_id": "568",
-      "to_node_id": "570",
+      "from_node_id": "570",
+      "to_node_id": "569",
       "b1": null,
       "b2": null
      },
      "573": {
-      "from_node_id": "80",
-      "to_node_id": "569",
+      "from_node_id": "569",
+      "to_node_id": "571",
+      "b1": null,
+      "b2": null
+     },
+     "574": {
+      "from_node_id": "79",
+      "to_node_id": "570",
       "b1": {
        "x": 5483.9,
        "y": 2764.1
@@ -3515,46 +3515,46 @@
        "y": 2764.1
       }
      },
-     "574": {
-      "from_node_id": "130",
-      "to_node_id": "569",
-      "b1": null,
-      "b2": null
-     },
      "575": {
-      "from_node_id": "131",
-      "to_node_id": "569",
+      "from_node_id": "129",
+      "to_node_id": "570",
       "b1": null,
       "b2": null
      },
      "576": {
-      "from_node_id": "132",
-      "to_node_id": "569",
+      "from_node_id": "130",
+      "to_node_id": "570",
       "b1": null,
       "b2": null
      },
      "577": {
-      "from_node_id": "570",
-      "to_node_id": "133",
+      "from_node_id": "131",
+      "to_node_id": "570",
       "b1": null,
       "b2": null
      },
      "578": {
-      "from_node_id": "570",
-      "to_node_id": "134",
+      "from_node_id": "571",
+      "to_node_id": "132",
       "b1": null,
       "b2": null
      },
      "579": {
-      "from_node_id": "570",
-      "to_node_id": "135",
+      "from_node_id": "571",
+      "to_node_id": "133",
+      "b1": null,
+      "b2": null
+     },
+     "580": {
+      "from_node_id": "571",
+      "to_node_id": "134",
       "b1": null,
       "b2": null
      }
     }
    },
-   "589": {
-    "name": "glutathione transferase (17beta-estradiol-2,3-quinone)",
+   "590": {
+    "name": "glutathione transferase (17beta-estradiol-2,3-quinone to 2-hydroxy-17beta-estradiol-4-S-glutathione)",
     "bigg_id": "MAR02106",
     "reversibility": true,
     "label_x": 2040.9,
@@ -3657,40 +3657,40 @@
      }
     ],
     "segments": {
-     "584": {
-      "from_node_id": "582",
-      "to_node_id": "581",
-      "b1": null,
-      "b2": null
-     },
      "585": {
-      "from_node_id": "581",
-      "to_node_id": "583",
+      "from_node_id": "583",
+      "to_node_id": "582",
       "b1": null,
       "b2": null
      },
      "586": {
-      "from_node_id": "136",
-      "to_node_id": "582",
+      "from_node_id": "582",
+      "to_node_id": "584",
       "b1": null,
       "b2": null
      },
      "587": {
-      "from_node_id": "137",
-      "to_node_id": "582",
+      "from_node_id": "135",
+      "to_node_id": "583",
       "b1": null,
       "b2": null
      },
      "588": {
-      "from_node_id": "583",
-      "to_node_id": "138",
+      "from_node_id": "136",
+      "to_node_id": "583",
+      "b1": null,
+      "b2": null
+     },
+     "589": {
+      "from_node_id": "584",
+      "to_node_id": "137",
       "b1": null,
       "b2": null
      }
     }
    },
-   "600": {
-    "name": "cytochrome P450 (testosterone)",
+   "603": {
+    "name": "cytochrome P450 (testosterone to 19-hydroxytestosterone)",
     "bigg_id": "MAR02029",
     "reversibility": false,
     "label_x": 1483.4,
@@ -3709,11 +3709,19 @@
      },
      {
       "bigg_id": "MAM02039c",
-      "coefficient": -2.0
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02040c",
       "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02554c",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02555c",
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02630c",
@@ -3725,51 +3733,63 @@
      }
     ],
     "segments": {
-     "593": {
-      "from_node_id": "591",
-      "to_node_id": "590",
-      "b1": null,
-      "b2": null
-     },
      "594": {
-      "from_node_id": "590",
-      "to_node_id": "592",
+      "from_node_id": "592",
+      "to_node_id": "591",
       "b1": null,
       "b2": null
      },
      "595": {
-      "from_node_id": "139",
-      "to_node_id": "591",
+      "from_node_id": "591",
+      "to_node_id": "593",
       "b1": null,
       "b2": null
      },
      "596": {
-      "from_node_id": "140",
-      "to_node_id": "591",
+      "from_node_id": "138",
+      "to_node_id": "592",
       "b1": null,
       "b2": null
      },
      "597": {
-      "from_node_id": "141",
-      "to_node_id": "591",
+      "from_node_id": "139",
+      "to_node_id": "592",
       "b1": null,
       "b2": null
      },
      "598": {
-      "from_node_id": "592",
-      "to_node_id": "142",
+      "from_node_id": "140",
+      "to_node_id": "592",
       "b1": null,
       "b2": null
      },
      "599": {
-      "from_node_id": "592",
-      "to_node_id": "143",
+      "from_node_id": "593",
+      "to_node_id": "141",
+      "b1": null,
+      "b2": null
+     },
+     "600": {
+      "from_node_id": "593",
+      "to_node_id": "142",
+      "b1": null,
+      "b2": null
+     },
+     "601": {
+      "from_node_id": "593",
+      "to_node_id": "239",
+      "b1": null,
+      "b2": null
+     },
+     "602": {
+      "from_node_id": "240",
+      "to_node_id": "592",
       "b1": null,
       "b2": null
      }
     }
    },
-   "611": {
+   "613": {
     "name": "peroxidase (17beta-estradiol-2,3-semiquinone)",
     "bigg_id": "MAR02100",
     "reversibility": true,
@@ -3801,15 +3821,11 @@
     "metabolites": [
      {
       "bigg_id": "MAM00411l",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM00649l",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02039l",
-      "coefficient": 1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040l",
@@ -3821,51 +3837,45 @@
      }
     ],
     "segments": {
-     "604": {
-      "from_node_id": "602",
-      "to_node_id": "601",
-      "b1": null,
-      "b2": null
-     },
-     "605": {
-      "from_node_id": "601",
-      "to_node_id": "603",
-      "b1": null,
-      "b2": null
-     },
-     "606": {
-      "from_node_id": "144",
-      "to_node_id": "602",
-      "b1": null,
-      "b2": null
-     },
      "607": {
-      "from_node_id": "145",
-      "to_node_id": "602",
+      "from_node_id": "605",
+      "to_node_id": "604",
       "b1": null,
       "b2": null
      },
      "608": {
-      "from_node_id": "603",
-      "to_node_id": "146",
+      "from_node_id": "604",
+      "to_node_id": "606",
       "b1": null,
       "b2": null
      },
      "609": {
-      "from_node_id": "603",
-      "to_node_id": "147",
+      "from_node_id": "143",
+      "to_node_id": "605",
       "b1": null,
       "b2": null
      },
      "610": {
-      "from_node_id": "603",
-      "to_node_id": "148",
+      "from_node_id": "144",
+      "to_node_id": "605",
+      "b1": null,
+      "b2": null
+     },
+     "611": {
+      "from_node_id": "606",
+      "to_node_id": "145",
+      "b1": null,
+      "b2": null
+     },
+     "612": {
+      "from_node_id": "606",
+      "to_node_id": "146",
       "b1": null,
       "b2": null
      }
     }
    },
-   "620": {
+   "622": {
     "name": "glutathione transferase (2-hydroxyestrone-1-S-glutathione)",
     "bigg_id": "MAR02068",
     "reversibility": true,
@@ -3969,27 +3979,27 @@
      }
     ],
     "segments": {
-     "615": {
-      "from_node_id": "613",
-      "to_node_id": "612",
-      "b1": null,
-      "b2": null
-     },
-     "616": {
-      "from_node_id": "612",
-      "to_node_id": "614",
-      "b1": null,
-      "b2": null
-     },
      "617": {
-      "from_node_id": "149",
-      "to_node_id": "613",
+      "from_node_id": "615",
+      "to_node_id": "614",
       "b1": null,
       "b2": null
      },
      "618": {
       "from_node_id": "614",
-      "to_node_id": "150",
+      "to_node_id": "616",
+      "b1": null,
+      "b2": null
+     },
+     "619": {
+      "from_node_id": "147",
+      "to_node_id": "615",
+      "b1": null,
+      "b2": null
+     },
+     "620": {
+      "from_node_id": "616",
+      "to_node_id": "148",
       "b1": {
        "x": 405.1,
        "y": 1076.4
@@ -3999,15 +4009,15 @@
        "y": 1076.4
       }
      },
-     "619": {
-      "from_node_id": "614",
-      "to_node_id": "151",
+     "621": {
+      "from_node_id": "616",
+      "to_node_id": "149",
       "b1": null,
       "b2": null
      }
     }
    },
-   "629": {
+   "631": {
     "name": "glutathione transferase (2-hydroxyestrone-1-S-glutathione)",
     "bigg_id": "MAR02069",
     "reversibility": true,
@@ -4111,27 +4121,27 @@
      }
     ],
     "segments": {
-     "624": {
-      "from_node_id": "622",
-      "to_node_id": "621",
-      "b1": null,
-      "b2": null
-     },
-     "625": {
-      "from_node_id": "621",
-      "to_node_id": "623",
-      "b1": null,
-      "b2": null
-     },
      "626": {
-      "from_node_id": "152",
-      "to_node_id": "622",
+      "from_node_id": "624",
+      "to_node_id": "623",
       "b1": null,
       "b2": null
      },
      "627": {
       "from_node_id": "623",
-      "to_node_id": "153",
+      "to_node_id": "625",
+      "b1": null,
+      "b2": null
+     },
+     "628": {
+      "from_node_id": "150",
+      "to_node_id": "624",
+      "b1": null,
+      "b2": null
+     },
+     "629": {
+      "from_node_id": "625",
+      "to_node_id": "151",
       "b1": {
        "x": 2867.4,
        "y": 1490.2
@@ -4141,8 +4151,8 @@
        "y": 1490.2
       }
      },
-     "628": {
-      "from_node_id": "623",
+     "630": {
+      "from_node_id": "625",
       "to_node_id": "44",
       "b1": {
        "x": 3077.5,
@@ -4155,7 +4165,7 @@
      }
     }
    },
-   "640": {
+   "642": {
     "name": "17beta-estradiol-2,3-semiquinone to 17beta-estradiol-2,3-quinone conversion",
     "bigg_id": "MAR02102",
     "reversibility": false,
@@ -4186,52 +4196,52 @@
      }
     ],
     "segments": {
-     "633": {
-      "from_node_id": "631",
-      "to_node_id": "630",
-      "b1": null,
-      "b2": null
-     },
-     "634": {
-      "from_node_id": "630",
+     "635": {
+      "from_node_id": "633",
       "to_node_id": "632",
       "b1": null,
       "b2": null
      },
-     "635": {
-      "from_node_id": "71",
-      "to_node_id": "631",
-      "b1": null,
-      "b2": null
-     },
      "636": {
-      "from_node_id": "154",
-      "to_node_id": "631",
+      "from_node_id": "632",
+      "to_node_id": "634",
       "b1": null,
       "b2": null
      },
      "637": {
-      "from_node_id": "632",
-      "to_node_id": "136",
+      "from_node_id": "71",
+      "to_node_id": "633",
       "b1": null,
       "b2": null
      },
      "638": {
-      "from_node_id": "632",
-      "to_node_id": "155",
+      "from_node_id": "152",
+      "to_node_id": "633",
       "b1": null,
       "b2": null
      },
      "639": {
-      "from_node_id": "632",
-      "to_node_id": "156",
+      "from_node_id": "634",
+      "to_node_id": "135",
+      "b1": null,
+      "b2": null
+     },
+     "640": {
+      "from_node_id": "634",
+      "to_node_id": "153",
+      "b1": null,
+      "b2": null
+     },
+     "641": {
+      "from_node_id": "634",
+      "to_node_id": "154",
       "b1": null,
       "b2": null
      }
     }
    },
-   "649": {
-    "name": "glutathione transferase (17beta-estradiol-2,3-quinone)",
+   "651": {
+    "name": "glutathione transferase (17beta-estradiol-2,3-quinone to 2-hydroxy-17beta-estradiol-4-S-glutathione)",
     "bigg_id": "MAR02107",
     "reversibility": true,
     "label_x": 3594.0,
@@ -4334,52 +4344,52 @@
      }
     ],
     "segments": {
-     "644": {
-      "from_node_id": "642",
-      "to_node_id": "641",
-      "b1": null,
-      "b2": null
-     },
-     "645": {
-      "from_node_id": "641",
+     "646": {
+      "from_node_id": "644",
       "to_node_id": "643",
       "b1": null,
       "b2": null
      },
-     "646": {
-      "from_node_id": "157",
-      "to_node_id": "642",
-      "b1": {
-       "x": 3962.4,
-       "y": 1143.0
-      },
-      "b2": {
-       "x": 3962.4,
-       "y": 1143.0
-      }
-     },
      "647": {
-      "from_node_id": "44",
-      "to_node_id": "642",
-      "b1": {
-       "x": 3744.0,
-       "y": 1267.8
-      },
-      "b2": {
-       "x": 3744.0,
-       "y": 1267.8
-      }
+      "from_node_id": "643",
+      "to_node_id": "645",
+      "b1": null,
+      "b2": null
      },
      "648": {
-      "from_node_id": "643",
-      "to_node_id": "158",
+      "from_node_id": "155",
+      "to_node_id": "644",
+      "b1": {
+       "x": 3962.4,
+       "y": 1143.0
+      },
+      "b2": {
+       "x": 3962.4,
+       "y": 1143.0
+      }
+     },
+     "649": {
+      "from_node_id": "44",
+      "to_node_id": "644",
+      "b1": {
+       "x": 3744.0,
+       "y": 1267.8
+      },
+      "b2": {
+       "x": 3744.0,
+       "y": 1267.8
+      }
+     },
+     "650": {
+      "from_node_id": "645",
+      "to_node_id": "156",
       "b1": null,
       "b2": null
      }
     }
    },
-   "658": {
-    "name": "glutathione transferase (17beta-estradiol-2,3-quinone)",
+   "660": {
+    "name": "glutathione transferase (17beta-estradiol-2,3-quinone to 2-hydroxy-17beta-estradiol-4-S-glutathione)",
     "bigg_id": "MAR02108",
     "reversibility": true,
     "label_x": 5723.9,
@@ -4482,27 +4492,27 @@
      }
     ],
     "segments": {
-     "653": {
-      "from_node_id": "651",
-      "to_node_id": "650",
-      "b1": null,
-      "b2": null
-     },
-     "654": {
-      "from_node_id": "650",
+     "655": {
+      "from_node_id": "653",
       "to_node_id": "652",
       "b1": null,
       "b2": null
      },
-     "655": {
-      "from_node_id": "159",
-      "to_node_id": "651",
+     "656": {
+      "from_node_id": "652",
+      "to_node_id": "654",
       "b1": null,
       "b2": null
      },
-     "656": {
+     "657": {
+      "from_node_id": "157",
+      "to_node_id": "653",
+      "b1": null,
+      "b2": null
+     },
+     "658": {
       "from_node_id": "47",
-      "to_node_id": "651",
+      "to_node_id": "653",
       "b1": {
        "x": 5437.9,
        "y": 1949.5
@@ -4512,16 +4522,16 @@
        "y": 1949.5
       }
      },
-     "657": {
-      "from_node_id": "652",
-      "to_node_id": "160",
+     "659": {
+      "from_node_id": "654",
+      "to_node_id": "158",
       "b1": null,
       "b2": null
      }
     }
    },
-   "667": {
-    "name": "glutathione transferase (17beta-estradiol-2,3-quinone)",
+   "669": {
+    "name": "glutathione transferase (17beta-estradiol-2,3-quinone to 2-hydroxy-17beta-estradiol-4-S-glutathione)",
     "bigg_id": "MAR02109",
     "reversibility": true,
     "label_x": 3594.0,
@@ -4624,51 +4634,51 @@
      }
     ],
     "segments": {
-     "662": {
-      "from_node_id": "660",
-      "to_node_id": "659",
-      "b1": null,
-      "b2": null
-     },
-     "663": {
-      "from_node_id": "659",
+     "664": {
+      "from_node_id": "662",
       "to_node_id": "661",
       "b1": null,
       "b2": null
      },
-     "664": {
-      "from_node_id": "161",
-      "to_node_id": "660",
-      "b1": {
-       "x": 3962.4,
-       "y": 2725.9
-      },
-      "b2": {
-       "x": 3962.4,
-       "y": 2725.9
-      }
-     },
      "665": {
-      "from_node_id": "50",
-      "to_node_id": "660",
-      "b1": {
-       "x": 3744.0,
-       "y": 2839.5
-      },
-      "b2": {
-       "x": 3744.0,
-       "y": 2839.5
-      }
+      "from_node_id": "661",
+      "to_node_id": "663",
+      "b1": null,
+      "b2": null
      },
      "666": {
-      "from_node_id": "661",
-      "to_node_id": "162",
+      "from_node_id": "159",
+      "to_node_id": "662",
+      "b1": {
+       "x": 3962.4,
+       "y": 2725.9
+      },
+      "b2": {
+       "x": 3962.4,
+       "y": 2725.9
+      }
+     },
+     "667": {
+      "from_node_id": "50",
+      "to_node_id": "662",
+      "b1": {
+       "x": 3744.0,
+       "y": 2839.5
+      },
+      "b2": {
+       "x": 3744.0,
+       "y": 2839.5
+      }
+     },
+     "668": {
+      "from_node_id": "663",
+      "to_node_id": "160",
       "b1": null,
       "b2": null
      }
     }
    },
-   "678": {
+   "679": {
     "name": "peroxidase (2-hydroxyestrone)",
     "bigg_id": "MAR02062",
     "reversibility": true,
@@ -4700,15 +4710,11 @@
     "metabolites": [
      {
       "bigg_id": "MAM00650l",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM01792l",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02039l",
-      "coefficient": -1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040l",
@@ -4720,45 +4726,39 @@
      }
     ],
     "segments": {
-     "671": {
-      "from_node_id": "669",
-      "to_node_id": "668",
-      "b1": null,
-      "b2": null
-     },
-     "672": {
-      "from_node_id": "668",
+     "673": {
+      "from_node_id": "671",
       "to_node_id": "670",
       "b1": null,
       "b2": null
      },
-     "673": {
-      "from_node_id": "85",
-      "to_node_id": "669",
-      "b1": null,
-      "b2": null
-     },
      "674": {
-      "from_node_id": "163",
-      "to_node_id": "669",
+      "from_node_id": "670",
+      "to_node_id": "672",
       "b1": null,
       "b2": null
      },
      "675": {
-      "from_node_id": "164",
-      "to_node_id": "669",
+      "from_node_id": "84",
+      "to_node_id": "671",
       "b1": null,
       "b2": null
      },
      "676": {
-      "from_node_id": "670",
-      "to_node_id": "165",
+      "from_node_id": "161",
+      "to_node_id": "671",
       "b1": null,
       "b2": null
      },
      "677": {
-      "from_node_id": "670",
-      "to_node_id": "166",
+      "from_node_id": "672",
+      "to_node_id": "162",
+      "b1": null,
+      "b2": null
+     },
+     "678": {
+      "from_node_id": "672",
+      "to_node_id": "163",
       "b1": null,
       "b2": null
      }
@@ -4796,15 +4796,11 @@
     "metabolites": [
      {
       "bigg_id": "MAM00650r",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM01792r",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02039r",
-      "coefficient": -1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040r",
@@ -4816,45 +4812,39 @@
      }
     ],
     "segments": {
-     "682": {
-      "from_node_id": "680",
-      "to_node_id": "679",
-      "b1": null,
-      "b2": null
-     },
      "683": {
-      "from_node_id": "679",
-      "to_node_id": "681",
+      "from_node_id": "681",
+      "to_node_id": "680",
       "b1": null,
       "b2": null
      },
      "684": {
-      "from_node_id": "65",
-      "to_node_id": "680",
+      "from_node_id": "680",
+      "to_node_id": "682",
       "b1": null,
       "b2": null
      },
      "685": {
-      "from_node_id": "167",
-      "to_node_id": "680",
+      "from_node_id": "65",
+      "to_node_id": "681",
       "b1": null,
       "b2": null
      },
      "686": {
-      "from_node_id": "168",
-      "to_node_id": "680",
+      "from_node_id": "164",
+      "to_node_id": "681",
       "b1": null,
       "b2": null
      },
      "687": {
-      "from_node_id": "681",
-      "to_node_id": "169",
+      "from_node_id": "682",
+      "to_node_id": "165",
       "b1": null,
       "b2": null
      },
      "688": {
-      "from_node_id": "681",
-      "to_node_id": "170",
+      "from_node_id": "682",
+      "to_node_id": "166",
       "b1": null,
       "b2": null
      }
@@ -4904,32 +4894,32 @@
       "b2": null
      },
      "695": {
-      "from_node_id": "171",
+      "from_node_id": "167",
       "to_node_id": "691",
       "b1": null,
       "b2": null
      },
      "696": {
-      "from_node_id": "172",
+      "from_node_id": "168",
       "to_node_id": "691",
       "b1": null,
       "b2": null
      },
      "697": {
       "from_node_id": "692",
-      "to_node_id": "150",
+      "to_node_id": "148",
       "b1": null,
       "b2": null
      },
      "698": {
       "from_node_id": "692",
-      "to_node_id": "173",
+      "to_node_id": "169",
       "b1": null,
       "b2": null
      },
      "699": {
       "from_node_id": "692",
-      "to_node_id": "174",
+      "to_node_id": "170",
       "b1": null,
       "b2": null
      }
@@ -4941,15 +4931,15 @@
     "reversibility": true,
     "label_x": 375.0,
     "label_y": 1904.1,
-    "gene_reaction_rule": "ENSG00000093010 or ENSG00000184154",
+    "gene_reaction_rule": "ENSG00000093010 or ENSG00000284844",
     "genes": [
      {
       "bigg_id": "ENSG00000093010",
       "name": "COMT"
      },
      {
-      "bigg_id": "ENSG00000184154",
-      "name": "LRTOMT"
+      "bigg_id": "ENSG00000284844",
+      "name": "TOMT"
      }
     ],
     "metabolites": [
@@ -4988,32 +4978,32 @@
       "b2": null
      },
      "706": {
-      "from_node_id": "175",
+      "from_node_id": "171",
       "to_node_id": "702",
       "b1": null,
       "b2": null
      },
      "707": {
-      "from_node_id": "176",
+      "from_node_id": "172",
       "to_node_id": "702",
       "b1": null,
       "b2": null
      },
      "708": {
-      "from_node_id": "177",
+      "from_node_id": "173",
       "to_node_id": "702",
       "b1": null,
       "b2": null
      },
      "709": {
       "from_node_id": "703",
-      "to_node_id": "178",
+      "to_node_id": "174",
       "b1": null,
       "b2": null
      },
      "710": {
       "from_node_id": "703",
-      "to_node_id": "79",
+      "to_node_id": "78",
       "b1": {
        "x": 450.9,
        "y": 1827.7
@@ -5025,7 +5015,7 @@
      }
     }
    },
-   "722": {
+   "721": {
     "name": "peroxidase (2-hydroxyestrone)",
     "bigg_id": "MAR02061",
     "reversibility": true,
@@ -5057,15 +5047,11 @@
     "metabolites": [
      {
       "bigg_id": "MAM00650c",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM01792c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02039c",
-      "coefficient": -1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040c",
@@ -5090,38 +5076,32 @@
       "b2": null
      },
      "717": {
-      "from_node_id": "79",
+      "from_node_id": "78",
       "to_node_id": "713",
       "b1": null,
       "b2": null
      },
      "718": {
-      "from_node_id": "179",
+      "from_node_id": "175",
       "to_node_id": "713",
       "b1": null,
       "b2": null
      },
      "719": {
-      "from_node_id": "180",
-      "to_node_id": "713",
+      "from_node_id": "714",
+      "to_node_id": "176",
       "b1": null,
       "b2": null
      },
      "720": {
       "from_node_id": "714",
-      "to_node_id": "181",
-      "b1": null,
-      "b2": null
-     },
-     "721": {
-      "from_node_id": "714",
-      "to_node_id": "172",
+      "to_node_id": "168",
       "b1": null,
       "b2": null
      }
     }
    },
-   "733": {
+   "732": {
     "name": "3'-Phosphoadenylylsulfate:estrone 3-sulfotransferase",
     "bigg_id": "MAR02037",
     "reversibility": false,
@@ -5165,21 +5145,21 @@
      }
     ],
     "segments": {
+     "725": {
+      "from_node_id": "723",
+      "to_node_id": "722",
+      "b1": null,
+      "b2": null
+     },
      "726": {
-      "from_node_id": "724",
-      "to_node_id": "723",
+      "from_node_id": "722",
+      "to_node_id": "724",
       "b1": null,
       "b2": null
      },
      "727": {
-      "from_node_id": "723",
-      "to_node_id": "725",
-      "b1": null,
-      "b2": null
-     },
-     "728": {
       "from_node_id": "6",
-      "to_node_id": "724",
+      "to_node_id": "723",
       "b1": {
        "x": 949.6,
        "y": 2597.1
@@ -5189,21 +5169,21 @@
        "y": 2597.1
       }
      },
+     "728": {
+      "from_node_id": "177",
+      "to_node_id": "723",
+      "b1": null,
+      "b2": null
+     },
      "729": {
-      "from_node_id": "182",
-      "to_node_id": "724",
+      "from_node_id": "724",
+      "to_node_id": "178",
       "b1": null,
       "b2": null
      },
      "730": {
-      "from_node_id": "725",
-      "to_node_id": "183",
-      "b1": null,
-      "b2": null
-     },
-     "731": {
-      "from_node_id": "725",
-      "to_node_id": "184",
+      "from_node_id": "724",
+      "to_node_id": "179",
       "b1": {
        "x": 523.4,
        "y": 2597.1
@@ -5213,15 +5193,15 @@
        "y": 2597.1
       }
      },
-     "732": {
-      "from_node_id": "725",
-      "to_node_id": "185",
+     "731": {
+      "from_node_id": "724",
+      "to_node_id": "180",
       "b1": null,
       "b2": null
      }
     }
    },
-   "744": {
+   "743": {
     "name": "Estrone 3-sulfate sulfohydrolase",
     "bigg_id": "MAR02038",
     "reversibility": false,
@@ -5257,27 +5237,27 @@
      }
     ],
     "segments": {
+     "736": {
+      "from_node_id": "734",
+      "to_node_id": "733",
+      "b1": null,
+      "b2": null
+     },
      "737": {
-      "from_node_id": "735",
-      "to_node_id": "734",
+      "from_node_id": "733",
+      "to_node_id": "735",
       "b1": null,
       "b2": null
      },
      "738": {
-      "from_node_id": "734",
-      "to_node_id": "736",
+      "from_node_id": "181",
+      "to_node_id": "734",
       "b1": null,
       "b2": null
      },
      "739": {
-      "from_node_id": "186",
-      "to_node_id": "735",
-      "b1": null,
-      "b2": null
-     },
-     "740": {
-      "from_node_id": "184",
-      "to_node_id": "735",
+      "from_node_id": "179",
+      "to_node_id": "734",
       "b1": {
        "x": 523.4,
        "y": 2390.6
@@ -5287,14 +5267,14 @@
        "y": 2390.6
       }
      },
-     "741": {
-      "from_node_id": "736",
-      "to_node_id": "187",
+     "740": {
+      "from_node_id": "735",
+      "to_node_id": "182",
       "b1": null,
       "b2": null
      },
-     "742": {
-      "from_node_id": "736",
+     "741": {
+      "from_node_id": "735",
       "to_node_id": "6",
       "b1": {
        "x": 916.6,
@@ -5305,15 +5285,15 @@
        "y": 2390.6
       }
      },
-     "743": {
-      "from_node_id": "736",
-      "to_node_id": "188",
+     "742": {
+      "from_node_id": "735",
+      "to_node_id": "183",
       "b1": null,
       "b2": null
      }
     }
    },
-   "755": {
+   "753": {
     "name": "peroxidase (4-hydroxyestrone)",
     "bigg_id": "MAR02077",
     "reversibility": true,
@@ -5341,15 +5321,11 @@
     "metabolites": [
      {
       "bigg_id": "MAM01000l",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM01794l",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02039l",
-      "coefficient": -1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040l",
@@ -5361,52 +5337,46 @@
      }
     ],
     "segments": {
+     "747": {
+      "from_node_id": "745",
+      "to_node_id": "744",
+      "b1": null,
+      "b2": null
+     },
      "748": {
-      "from_node_id": "746",
-      "to_node_id": "745",
+      "from_node_id": "744",
+      "to_node_id": "746",
       "b1": null,
       "b2": null
      },
      "749": {
-      "from_node_id": "745",
-      "to_node_id": "747",
+      "from_node_id": "184",
+      "to_node_id": "745",
       "b1": null,
       "b2": null
      },
      "750": {
-      "from_node_id": "189",
-      "to_node_id": "746",
+      "from_node_id": "134",
+      "to_node_id": "745",
       "b1": null,
       "b2": null
      },
      "751": {
-      "from_node_id": "190",
-      "to_node_id": "746",
+      "from_node_id": "746",
+      "to_node_id": "185",
       "b1": null,
       "b2": null
      },
      "752": {
-      "from_node_id": "135",
-      "to_node_id": "746",
-      "b1": null,
-      "b2": null
-     },
-     "753": {
-      "from_node_id": "747",
-      "to_node_id": "191",
-      "b1": null,
-      "b2": null
-     },
-     "754": {
-      "from_node_id": "747",
-      "to_node_id": "192",
+      "from_node_id": "746",
+      "to_node_id": "186",
       "b1": null,
       "b2": null
      }
     }
    },
-   "764": {
-    "name": "glutathione transferase (17beta-estradiol-2,3-quinone)",
+   "762": {
+    "name": "glutathione transferase (17beta-estradiol-2,3-quinone to 2-hydroxy-17beta-estradiol-1-S-glutathione)",
     "bigg_id": "MAR02110",
     "reversibility": true,
     "label_x": 1598.1,
@@ -5509,33 +5479,33 @@
      }
     ],
     "segments": {
-     "759": {
-      "from_node_id": "757",
+     "757": {
+      "from_node_id": "755",
+      "to_node_id": "754",
+      "b1": null,
+      "b2": null
+     },
+     "758": {
+      "from_node_id": "754",
       "to_node_id": "756",
       "b1": null,
       "b2": null
      },
+     "759": {
+      "from_node_id": "135",
+      "to_node_id": "755",
+      "b1": null,
+      "b2": null
+     },
      "760": {
-      "from_node_id": "756",
-      "to_node_id": "758",
+      "from_node_id": "187",
+      "to_node_id": "755",
       "b1": null,
       "b2": null
      },
      "761": {
-      "from_node_id": "136",
-      "to_node_id": "757",
-      "b1": null,
-      "b2": null
-     },
-     "762": {
-      "from_node_id": "193",
-      "to_node_id": "757",
-      "b1": null,
-      "b2": null
-     },
-     "763": {
-      "from_node_id": "758",
-      "to_node_id": "194",
+      "from_node_id": "756",
+      "to_node_id": "188",
       "b1": null,
       "b2": null
      }
@@ -5545,8 +5515,8 @@
     "name": "cytochrome P450 (19-hydroxyandrostenedione)",
     "bigg_id": "MAR02033",
     "reversibility": false,
-    "label_x": 1125.6,
-    "label_y": 3122.0,
+    "label_x": 697.6,
+    "label_y": 3062.0,
     "gene_reaction_rule": "ENSG00000137869",
     "genes": [
      {
@@ -5565,11 +5535,19 @@
      },
      {
       "bigg_id": "MAM02039c",
-      "coefficient": -2.0
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02040c",
       "coefficient": 2.0
+     },
+     {
+      "bigg_id": "MAM02554c",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02555c",
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02630c",
@@ -5577,52 +5555,64 @@
      }
     ],
     "segments": {
-     "768": {
-      "from_node_id": "766",
+     "766": {
+      "from_node_id": "764",
+      "to_node_id": "763",
+      "b1": null,
+      "b2": null
+     },
+     "767": {
+      "from_node_id": "763",
       "to_node_id": "765",
       "b1": null,
       "b2": null
      },
+     "768": {
+      "from_node_id": "189",
+      "to_node_id": "764",
+      "b1": null,
+      "b2": null
+     },
      "769": {
-      "from_node_id": "765",
-      "to_node_id": "767",
+      "from_node_id": "190",
+      "to_node_id": "764",
       "b1": null,
       "b2": null
      },
      "770": {
-      "from_node_id": "195",
-      "to_node_id": "766",
+      "from_node_id": "191",
+      "to_node_id": "764",
       "b1": null,
       "b2": null
      },
      "771": {
-      "from_node_id": "196",
-      "to_node_id": "766",
+      "from_node_id": "765",
+      "to_node_id": "192",
       "b1": null,
       "b2": null
      },
      "772": {
-      "from_node_id": "197",
-      "to_node_id": "766",
+      "from_node_id": "765",
+      "to_node_id": "193",
       "b1": null,
       "b2": null
      },
      "773": {
-      "from_node_id": "767",
-      "to_node_id": "198",
+      "from_node_id": "765",
+      "to_node_id": "241",
       "b1": null,
       "b2": null
      },
      "774": {
-      "from_node_id": "767",
-      "to_node_id": "199",
+      "from_node_id": "242",
+      "to_node_id": "764",
       "b1": null,
       "b2": null
      }
     }
    },
    "784": {
-    "name": "glutathione transferase (17beta-estradiol-2,3-quinone)",
+    "name": "glutathione transferase (17beta-estradiol-2,3-quinone to 2-hydroxy-17beta-estradiol-1-S-glutathione)",
     "bigg_id": "MAR02111",
     "reversibility": true,
     "label_x": 3668.1,
@@ -5738,7 +5728,7 @@
       "b2": null
      },
      "781": {
-      "from_node_id": "157",
+      "from_node_id": "155",
       "to_node_id": "777",
       "b1": {
        "x": 3962.4,
@@ -5763,13 +5753,13 @@
      },
      "783": {
       "from_node_id": "778",
-      "to_node_id": "200",
+      "to_node_id": "194",
       "b1": null,
       "b2": null
      }
     }
    },
-   "795": {
+   "794": {
     "name": "peroxidase (4-hydroxyestrone)",
     "bigg_id": "MAR02078",
     "reversibility": true,
@@ -5801,15 +5791,11 @@
     "metabolites": [
      {
       "bigg_id": "MAM01000r",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM01794r",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02039r",
-      "coefficient": -1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040r",
@@ -5834,38 +5820,32 @@
       "b2": null
      },
      "790": {
-      "from_node_id": "201",
+      "from_node_id": "101",
       "to_node_id": "786",
       "b1": null,
       "b2": null
      },
      "791": {
-      "from_node_id": "102",
+      "from_node_id": "195",
       "to_node_id": "786",
       "b1": null,
       "b2": null
      },
      "792": {
-      "from_node_id": "202",
-      "to_node_id": "786",
+      "from_node_id": "787",
+      "to_node_id": "196",
       "b1": null,
       "b2": null
      },
      "793": {
       "from_node_id": "787",
-      "to_node_id": "203",
-      "b1": null,
-      "b2": null
-     },
-     "794": {
-      "from_node_id": "787",
-      "to_node_id": "204",
+      "to_node_id": "197",
       "b1": null,
       "b2": null
      }
     }
    },
-   "808": {
+   "807": {
     "name": "cytochrome P450 (19-oxoandrostenedione)",
     "bigg_id": "MAR02034",
     "reversibility": false,
@@ -5909,64 +5889,64 @@
      }
     ],
     "segments": {
+     "798": {
+      "from_node_id": "796",
+      "to_node_id": "795",
+      "b1": null,
+      "b2": null
+     },
      "799": {
-      "from_node_id": "797",
-      "to_node_id": "796",
+      "from_node_id": "795",
+      "to_node_id": "797",
       "b1": null,
       "b2": null
      },
      "800": {
-      "from_node_id": "796",
-      "to_node_id": "798",
+      "from_node_id": "193",
+      "to_node_id": "796",
       "b1": null,
       "b2": null
      },
      "801": {
-      "from_node_id": "199",
-      "to_node_id": "797",
+      "from_node_id": "198",
+      "to_node_id": "796",
       "b1": null,
       "b2": null
      },
      "802": {
-      "from_node_id": "205",
-      "to_node_id": "797",
+      "from_node_id": "199",
+      "to_node_id": "796",
       "b1": null,
       "b2": null
      },
      "803": {
-      "from_node_id": "206",
-      "to_node_id": "797",
+      "from_node_id": "797",
+      "to_node_id": "200",
       "b1": null,
       "b2": null
      },
      "804": {
-      "from_node_id": "798",
-      "to_node_id": "207",
+      "from_node_id": "797",
+      "to_node_id": "201",
       "b1": null,
       "b2": null
      },
      "805": {
-      "from_node_id": "798",
-      "to_node_id": "208",
-      "b1": null,
-      "b2": null
-     },
-     "806": {
-      "from_node_id": "798",
+      "from_node_id": "797",
       "to_node_id": "6",
       "b1": null,
       "b2": null
      },
-     "807": {
-      "from_node_id": "798",
-      "to_node_id": "209",
+     "806": {
+      "from_node_id": "797",
+      "to_node_id": "202",
       "b1": null,
       "b2": null
      }
     }
    },
-   "817": {
-    "name": "glutathione transferase (17beta-estradiol-2,3-quinone)",
+   "816": {
+    "name": "glutathione transferase (17beta-estradiol-2,3-quinone to 2-hydroxy-17beta-estradiol-1-S-glutathione)",
     "bigg_id": "MAR02112",
     "reversibility": true,
     "label_x": 5723.9,
@@ -6069,27 +6049,27 @@
      }
     ],
     "segments": {
+     "811": {
+      "from_node_id": "809",
+      "to_node_id": "808",
+      "b1": null,
+      "b2": null
+     },
      "812": {
-      "from_node_id": "810",
-      "to_node_id": "809",
+      "from_node_id": "808",
+      "to_node_id": "810",
       "b1": null,
       "b2": null
      },
      "813": {
-      "from_node_id": "809",
-      "to_node_id": "811",
+      "from_node_id": "157",
+      "to_node_id": "809",
       "b1": null,
       "b2": null
      },
      "814": {
-      "from_node_id": "159",
-      "to_node_id": "810",
-      "b1": null,
-      "b2": null
-     },
-     "815": {
       "from_node_id": "47",
-      "to_node_id": "810",
+      "to_node_id": "809",
       "b1": {
        "x": 5432.7,
        "y": 1628.9
@@ -6099,15 +6079,15 @@
        "y": 1628.9
       }
      },
-     "816": {
-      "from_node_id": "811",
-      "to_node_id": "210",
+     "815": {
+      "from_node_id": "810",
+      "to_node_id": "203",
       "b1": null,
       "b2": null
      }
     }
    },
-   "828": {
+   "827": {
     "name": "estrone-3,4-semiquinone to estrone-3,4-quinone conversion",
     "bigg_id": "MAR02079",
     "reversibility": false,
@@ -6138,52 +6118,52 @@
      }
     ],
     "segments": {
+     "820": {
+      "from_node_id": "818",
+      "to_node_id": "817",
+      "b1": null,
+      "b2": null
+     },
      "821": {
-      "from_node_id": "819",
-      "to_node_id": "818",
+      "from_node_id": "817",
+      "to_node_id": "819",
       "b1": null,
       "b2": null
      },
      "822": {
-      "from_node_id": "818",
-      "to_node_id": "820",
+      "from_node_id": "204",
+      "to_node_id": "818",
       "b1": null,
       "b2": null
      },
      "823": {
-      "from_node_id": "211",
-      "to_node_id": "819",
+      "from_node_id": "205",
+      "to_node_id": "818",
       "b1": null,
       "b2": null
      },
      "824": {
-      "from_node_id": "212",
-      "to_node_id": "819",
-      "b1": null,
-      "b2": null
-     },
-     "825": {
-      "from_node_id": "820",
+      "from_node_id": "819",
       "to_node_id": "63",
       "b1": null,
       "b2": null
      },
-     "826": {
-      "from_node_id": "820",
-      "to_node_id": "213",
+     "825": {
+      "from_node_id": "819",
+      "to_node_id": "206",
       "b1": null,
       "b2": null
      },
-     "827": {
-      "from_node_id": "820",
-      "to_node_id": "214",
+     "826": {
+      "from_node_id": "819",
+      "to_node_id": "207",
       "b1": null,
       "b2": null
      }
     }
    },
-   "837": {
-    "name": "glutathione transferase (17beta-estradiol-2,3-quinone)",
+   "836": {
+    "name": "glutathione transferase (17beta-estradiol-2,3-quinone to 2-hydroxy-17beta-estradiol-1-S-glutathione)",
     "bigg_id": "MAR02113",
     "reversibility": true,
     "label_x": 3668.1,
@@ -6286,21 +6266,21 @@
      }
     ],
     "segments": {
+     "831": {
+      "from_node_id": "829",
+      "to_node_id": "828",
+      "b1": null,
+      "b2": null
+     },
      "832": {
-      "from_node_id": "830",
-      "to_node_id": "829",
+      "from_node_id": "828",
+      "to_node_id": "830",
       "b1": null,
       "b2": null
      },
      "833": {
-      "from_node_id": "829",
-      "to_node_id": "831",
-      "b1": null,
-      "b2": null
-     },
-     "834": {
-      "from_node_id": "161",
-      "to_node_id": "830",
+      "from_node_id": "159",
+      "to_node_id": "829",
       "b1": {
        "x": 3962.4,
        "y": 3067.8
@@ -6308,29 +6288,29 @@
       "b2": {
        "x": 3962.4,
        "y": 3067.8
+      }
+     },
+     "834": {
+      "from_node_id": "50",
+      "to_node_id": "829",
+      "b1": {
+       "x": 3744.0,
+       "y": 2950.9
+      },
+      "b2": {
+       "x": 3744.0,
+       "y": 2950.9
       }
      },
      "835": {
-      "from_node_id": "50",
-      "to_node_id": "830",
-      "b1": {
-       "x": 3744.0,
-       "y": 2950.9
-      },
-      "b2": {
-       "x": 3744.0,
-       "y": 2950.9
-      }
-     },
-     "836": {
-      "from_node_id": "831",
-      "to_node_id": "215",
+      "from_node_id": "830",
+      "to_node_id": "208",
       "b1": null,
       "b2": null
      }
     }
    },
-   "848": {
+   "847": {
     "name": "Estradiol-17beta:NADP+ 17-oxidoreductase",
     "bigg_id": "MAR02036",
     "reversibility": true,
@@ -6390,51 +6370,51 @@
      }
     ],
     "segments": {
+     "840": {
+      "from_node_id": "838",
+      "to_node_id": "837",
+      "b1": null,
+      "b2": null
+     },
      "841": {
-      "from_node_id": "839",
-      "to_node_id": "838",
+      "from_node_id": "837",
+      "to_node_id": "839",
       "b1": null,
       "b2": null
      },
      "842": {
-      "from_node_id": "838",
-      "to_node_id": "840",
+      "from_node_id": "6",
+      "to_node_id": "838",
       "b1": null,
       "b2": null
      },
      "843": {
-      "from_node_id": "6",
-      "to_node_id": "839",
+      "from_node_id": "209",
+      "to_node_id": "838",
       "b1": null,
       "b2": null
      },
      "844": {
-      "from_node_id": "216",
-      "to_node_id": "839",
+      "from_node_id": "210",
+      "to_node_id": "838",
       "b1": null,
       "b2": null
      },
      "845": {
-      "from_node_id": "217",
-      "to_node_id": "839",
+      "from_node_id": "839",
+      "to_node_id": "211",
       "b1": null,
       "b2": null
      },
      "846": {
-      "from_node_id": "840",
-      "to_node_id": "218",
-      "b1": null,
-      "b2": null
-     },
-     "847": {
-      "from_node_id": "840",
+      "from_node_id": "839",
       "to_node_id": "29",
       "b1": null,
       "b2": null
      }
     }
    },
-   "857": {
+   "856": {
     "name": "glutathione transferase (2-hydroxyestrone-4-S-glutathione)",
     "bigg_id": "MAR02073",
     "reversibility": true,
@@ -6538,27 +6518,27 @@
      }
     ],
     "segments": {
-     "852": {
-      "from_node_id": "850",
-      "to_node_id": "849",
-      "b1": null,
-      "b2": null
-     },
-     "853": {
+     "851": {
       "from_node_id": "849",
-      "to_node_id": "851",
+      "to_node_id": "848",
       "b1": null,
       "b2": null
      },
-     "854": {
-      "from_node_id": "219",
+     "852": {
+      "from_node_id": "848",
       "to_node_id": "850",
       "b1": null,
       "b2": null
      },
-     "855": {
-      "from_node_id": "851",
-      "to_node_id": "153",
+     "853": {
+      "from_node_id": "212",
+      "to_node_id": "849",
+      "b1": null,
+      "b2": null
+     },
+     "854": {
+      "from_node_id": "850",
+      "to_node_id": "151",
       "b1": {
        "x": 2867.4,
        "y": 1143.0
@@ -6568,8 +6548,8 @@
        "y": 1143.0
       }
      },
-     "856": {
-      "from_node_id": "851",
+     "855": {
+      "from_node_id": "850",
       "to_node_id": "44",
       "b1": {
        "x": 3077.5,
@@ -6582,7 +6562,7 @@
      }
     }
    },
-   "866": {
+   "865": {
     "name": "glutathione transferase (2-hydroxyestrone-4-S-glutathione)",
     "bigg_id": "MAR02074",
     "reversibility": true,
@@ -6686,32 +6666,32 @@
      }
     ],
     "segments": {
-     "861": {
-      "from_node_id": "859",
-      "to_node_id": "858",
-      "b1": null,
-      "b2": null
-     },
-     "862": {
+     "860": {
       "from_node_id": "858",
-      "to_node_id": "860",
+      "to_node_id": "857",
       "b1": null,
       "b2": null
      },
-     "863": {
-      "from_node_id": "220",
+     "861": {
+      "from_node_id": "857",
       "to_node_id": "859",
       "b1": null,
       "b2": null
      },
-     "864": {
-      "from_node_id": "860",
-      "to_node_id": "221",
+     "862": {
+      "from_node_id": "213",
+      "to_node_id": "858",
       "b1": null,
       "b2": null
      },
-     "865": {
-      "from_node_id": "860",
+     "863": {
+      "from_node_id": "859",
+      "to_node_id": "214",
+      "b1": null,
+      "b2": null
+     },
+     "864": {
+      "from_node_id": "859",
       "to_node_id": "47",
       "b1": {
        "x": 5091.9,
@@ -6724,12 +6704,12 @@
      }
     }
    },
-   "877": {
+   "878": {
     "name": "cytochrome P450 (19-hydroxytestosterone)",
     "bigg_id": "MAR02030",
     "reversibility": false,
-    "label_x": 1941.4,
-    "label_y": 3105.6,
+    "label_x": 1513.4,
+    "label_y": 3045.6,
     "gene_reaction_rule": "ENSG00000137869",
     "genes": [
      {
@@ -6748,11 +6728,19 @@
      },
      {
       "bigg_id": "MAM02039c",
-      "coefficient": -2.0
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02040c",
       "coefficient": 2.0
+     },
+     {
+      "bigg_id": "MAM02554c",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02555c",
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02630c",
@@ -6760,51 +6748,63 @@
      }
     ],
     "segments": {
+     "869": {
+      "from_node_id": "867",
+      "to_node_id": "866",
+      "b1": null,
+      "b2": null
+     },
      "870": {
-      "from_node_id": "868",
-      "to_node_id": "867",
+      "from_node_id": "866",
+      "to_node_id": "868",
       "b1": null,
       "b2": null
      },
      "871": {
-      "from_node_id": "867",
-      "to_node_id": "869",
+      "from_node_id": "142",
+      "to_node_id": "867",
       "b1": null,
       "b2": null
      },
      "872": {
-      "from_node_id": "143",
-      "to_node_id": "868",
+      "from_node_id": "215",
+      "to_node_id": "867",
       "b1": null,
       "b2": null
      },
      "873": {
-      "from_node_id": "222",
-      "to_node_id": "868",
+      "from_node_id": "216",
+      "to_node_id": "867",
       "b1": null,
       "b2": null
      },
      "874": {
-      "from_node_id": "223",
-      "to_node_id": "868",
+      "from_node_id": "868",
+      "to_node_id": "217",
       "b1": null,
       "b2": null
      },
      "875": {
-      "from_node_id": "869",
-      "to_node_id": "224",
+      "from_node_id": "868",
+      "to_node_id": "218",
       "b1": null,
       "b2": null
      },
      "876": {
-      "from_node_id": "869",
-      "to_node_id": "225",
+      "from_node_id": "868",
+      "to_node_id": "243",
+      "b1": null,
+      "b2": null
+     },
+     "877": {
+      "from_node_id": "244",
+      "to_node_id": "867",
       "b1": null,
       "b2": null
      }
     }
    },
-   "886": {
+   "887": {
     "name": "glutathione transferase (2-hydroxyestrone-4-S-glutathione)",
     "bigg_id": "MAR02075",
     "reversibility": true,
@@ -6908,27 +6908,27 @@
      }
     ],
     "segments": {
-     "881": {
-      "from_node_id": "879",
-      "to_node_id": "878",
-      "b1": null,
-      "b2": null
-     },
      "882": {
-      "from_node_id": "878",
-      "to_node_id": "880",
-      "b1": null,
-      "b2": null
-     },
-     "883": {
-      "from_node_id": "226",
+      "from_node_id": "880",
       "to_node_id": "879",
       "b1": null,
       "b2": null
      },
+     "883": {
+      "from_node_id": "879",
+      "to_node_id": "881",
+      "b1": null,
+      "b2": null
+     },
      "884": {
-      "from_node_id": "880",
-      "to_node_id": "227",
+      "from_node_id": "219",
+      "to_node_id": "880",
+      "b1": null,
+      "b2": null
+     },
+     "885": {
+      "from_node_id": "881",
+      "to_node_id": "220",
       "b1": {
        "x": 2867.4,
        "y": 2725.9
@@ -6938,8 +6938,8 @@
        "y": 2725.9
       }
      },
-     "885": {
-      "from_node_id": "880",
+     "886": {
+      "from_node_id": "881",
       "to_node_id": "50",
       "b1": {
        "x": 3077.5,
@@ -6952,7 +6952,7 @@
      }
     }
    },
-   "899": {
+   "900": {
     "name": "cytochrome P450 (19-oxo-testosterone)",
     "bigg_id": "MAR02031",
     "reversibility": false,
@@ -6996,57 +6996,57 @@
      }
     ],
     "segments": {
-     "890": {
-      "from_node_id": "888",
-      "to_node_id": "887",
-      "b1": null,
-      "b2": null
-     },
      "891": {
-      "from_node_id": "887",
-      "to_node_id": "889",
+      "from_node_id": "889",
+      "to_node_id": "888",
       "b1": null,
       "b2": null
      },
      "892": {
-      "from_node_id": "228",
-      "to_node_id": "888",
+      "from_node_id": "888",
+      "to_node_id": "890",
       "b1": null,
       "b2": null
      },
      "893": {
-      "from_node_id": "225",
-      "to_node_id": "888",
+      "from_node_id": "221",
+      "to_node_id": "889",
       "b1": null,
       "b2": null
      },
      "894": {
-      "from_node_id": "229",
-      "to_node_id": "888",
+      "from_node_id": "218",
+      "to_node_id": "889",
       "b1": null,
       "b2": null
      },
      "895": {
-      "from_node_id": "889",
-      "to_node_id": "230",
+      "from_node_id": "222",
+      "to_node_id": "889",
       "b1": null,
       "b2": null
      },
      "896": {
-      "from_node_id": "889",
-      "to_node_id": "208",
+      "from_node_id": "890",
+      "to_node_id": "223",
       "b1": null,
       "b2": null
      },
      "897": {
-      "from_node_id": "889",
-      "to_node_id": "29",
+      "from_node_id": "890",
+      "to_node_id": "201",
       "b1": null,
       "b2": null
      },
      "898": {
-      "from_node_id": "889",
-      "to_node_id": "231",
+      "from_node_id": "890",
+      "to_node_id": "29",
+      "b1": null,
+      "b2": null
+     },
+     "899": {
+      "from_node_id": "890",
+      "to_node_id": "224",
       "b1": null,
       "b2": null
      }
@@ -7056,8 +7056,8 @@
     "name": "peroxidase (4-hydroxyestrone)",
     "bigg_id": "MAR02076",
     "reversibility": true,
-    "label_x": 1011.7,
-    "label_y": 1668.2,
+    "label_x": 1147.6,
+    "label_y": 1555.3,
     "gene_reaction_rule": "ENSG00000005381 or ENSG00000115705 or ENSG00000117592 or ENSG00000121053 or ENSG00000167419",
     "genes": [
      {
@@ -7084,15 +7084,11 @@
     "metabolites": [
      {
       "bigg_id": "MAM01000c",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM01794c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02039c",
-      "coefficient": -1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM02040c",
@@ -7104,56 +7100,50 @@
      }
     ],
     "segments": {
-     "903": {
-      "from_node_id": "901",
-      "to_node_id": "900",
-      "b1": null,
-      "b2": null
-     },
      "904": {
-      "from_node_id": "900",
-      "to_node_id": "902",
+      "from_node_id": "902",
+      "to_node_id": "901",
       "b1": null,
       "b2": null
      },
      "905": {
-      "from_node_id": "232",
-      "to_node_id": "901",
+      "from_node_id": "901",
+      "to_node_id": "903",
       "b1": null,
       "b2": null
      },
      "906": {
-      "from_node_id": "12",
-      "to_node_id": "901",
+      "from_node_id": "225",
+      "to_node_id": "902",
       "b1": null,
       "b2": null
      },
      "907": {
-      "from_node_id": "233",
-      "to_node_id": "901",
+      "from_node_id": "12",
+      "to_node_id": "902",
       "b1": null,
       "b2": null
      },
      "908": {
-      "from_node_id": "902",
-      "to_node_id": "234",
+      "from_node_id": "903",
+      "to_node_id": "226",
       "b1": null,
       "b2": null
      },
      "909": {
-      "from_node_id": "902",
-      "to_node_id": "211",
+      "from_node_id": "903",
+      "to_node_id": "204",
       "b1": null,
       "b2": null
      }
     }
    },
-   "921": {
-    "name": "19-hydroxyandrostenedione,NADPH-hemoprotein reductase:oxygen 19-oxidoreductase",
+   "923": {
+    "name": "cytochrome P450 (4-androstene-3,17-dione)",
     "bigg_id": "MAR02032",
     "reversibility": false,
-    "label_x": 753.4,
-    "label_y": 3475.9,
+    "label_x": 709.3,
+    "label_y": 3422.9,
     "gene_reaction_rule": "ENSG00000137869",
     "genes": [
      {
@@ -7172,11 +7162,19 @@
      },
      {
       "bigg_id": "MAM02039c",
-      "coefficient": -2.0
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02040c",
       "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02554c",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02555c",
+      "coefficient": -1.0
      },
      {
       "bigg_id": "MAM02630c",
@@ -7197,38 +7195,50 @@
       "b2": null
      },
      "916": {
-      "from_node_id": "235",
+      "from_node_id": "227",
       "to_node_id": "912",
       "b1": null,
       "b2": null
      },
      "917": {
-      "from_node_id": "236",
+      "from_node_id": "228",
       "to_node_id": "912",
       "b1": null,
       "b2": null
      },
      "918": {
-      "from_node_id": "237",
+      "from_node_id": "229",
       "to_node_id": "912",
       "b1": null,
       "b2": null
      },
      "919": {
       "from_node_id": "913",
-      "to_node_id": "195",
+      "to_node_id": "189",
       "b1": null,
       "b2": null
      },
      "920": {
       "from_node_id": "913",
-      "to_node_id": "238",
+      "to_node_id": "230",
+      "b1": null,
+      "b2": null
+     },
+     "921": {
+      "from_node_id": "913",
+      "to_node_id": "245",
+      "b1": null,
+      "b2": null
+     },
+     "922": {
+      "from_node_id": "246",
+      "to_node_id": "912",
       "b1": null,
       "b2": null
      }
     }
    },
-   "930": {
+   "932": {
     "name": "glutathione transferase (2-hydroxyestrone-1-S-glutathione)",
     "bigg_id": "MAR02070",
     "reversibility": true,
@@ -7332,32 +7342,32 @@
      }
     ],
     "segments": {
-     "925": {
-      "from_node_id": "923",
-      "to_node_id": "922",
-      "b1": null,
-      "b2": null
-     },
-     "926": {
-      "from_node_id": "922",
-      "to_node_id": "924",
-      "b1": null,
-      "b2": null
-     },
      "927": {
-      "from_node_id": "239",
-      "to_node_id": "923",
+      "from_node_id": "925",
+      "to_node_id": "924",
       "b1": null,
       "b2": null
      },
      "928": {
       "from_node_id": "924",
-      "to_node_id": "221",
+      "to_node_id": "926",
       "b1": null,
       "b2": null
      },
      "929": {
-      "from_node_id": "924",
+      "from_node_id": "231",
+      "to_node_id": "925",
+      "b1": null,
+      "b2": null
+     },
+     "930": {
+      "from_node_id": "926",
+      "to_node_id": "214",
+      "b1": null,
+      "b2": null
+     },
+     "931": {
+      "from_node_id": "926",
       "to_node_id": "47",
       "b1": {
        "x": 5090.1,
@@ -7370,7 +7380,7 @@
      }
     }
    },
-   "939": {
+   "941": {
     "name": "glutathione transferase (2-hydroxyestrone-1-S-glutathione)",
     "bigg_id": "MAR02071",
     "reversibility": true,
@@ -7474,27 +7484,27 @@
      }
     ],
     "segments": {
-     "934": {
-      "from_node_id": "932",
-      "to_node_id": "931",
-      "b1": null,
-      "b2": null
-     },
-     "935": {
-      "from_node_id": "931",
-      "to_node_id": "933",
-      "b1": null,
-      "b2": null
-     },
      "936": {
-      "from_node_id": "240",
-      "to_node_id": "932",
+      "from_node_id": "934",
+      "to_node_id": "933",
       "b1": null,
       "b2": null
      },
      "937": {
       "from_node_id": "933",
-      "to_node_id": "227",
+      "to_node_id": "935",
+      "b1": null,
+      "b2": null
+     },
+     "938": {
+      "from_node_id": "232",
+      "to_node_id": "934",
+      "b1": null,
+      "b2": null
+     },
+     "939": {
+      "from_node_id": "935",
+      "to_node_id": "220",
       "b1": {
        "x": 2867.4,
        "y": 3067.8
@@ -7504,8 +7514,8 @@
        "y": 3067.8
       }
      },
-     "938": {
-      "from_node_id": "933",
+     "940": {
+      "from_node_id": "935",
       "to_node_id": "50",
       "b1": {
        "x": 3077.5,
@@ -7518,7 +7528,7 @@
      }
     }
    },
-   "948": {
+   "950": {
     "name": "glutathione transferase (2-hydroxyestrone-4-S-glutathione)",
     "bigg_id": "MAR02072",
     "reversibility": true,
@@ -7622,39 +7632,39 @@
      }
     ],
     "segments": {
-     "943": {
-      "from_node_id": "941",
-      "to_node_id": "940",
-      "b1": null,
-      "b2": null
-     },
-     "944": {
-      "from_node_id": "940",
-      "to_node_id": "942",
-      "b1": null,
-      "b2": null
-     },
      "945": {
-      "from_node_id": "241",
-      "to_node_id": "941",
+      "from_node_id": "943",
+      "to_node_id": "942",
       "b1": null,
       "b2": null
      },
      "946": {
       "from_node_id": "942",
-      "to_node_id": "150",
+      "to_node_id": "944",
       "b1": null,
       "b2": null
      },
      "947": {
-      "from_node_id": "942",
-      "to_node_id": "242",
+      "from_node_id": "233",
+      "to_node_id": "943",
+      "b1": null,
+      "b2": null
+     },
+     "948": {
+      "from_node_id": "944",
+      "to_node_id": "148",
+      "b1": null,
+      "b2": null
+     },
+     "949": {
+      "from_node_id": "944",
+      "to_node_id": "234",
       "b1": null,
       "b2": null
      }
     }
    },
-   "959": {
+   "961": {
     "name": "17-beta-estradiol 17-dehydrogenase",
     "bigg_id": "MAR02041",
     "reversibility": true,
@@ -7714,21 +7724,21 @@
      }
     ],
     "segments": {
-     "952": {
-      "from_node_id": "950",
-      "to_node_id": "949",
-      "b1": null,
-      "b2": null
-     },
-     "953": {
-      "from_node_id": "949",
+     "954": {
+      "from_node_id": "952",
       "to_node_id": "951",
       "b1": null,
       "b2": null
      },
-     "954": {
-      "from_node_id": "87",
-      "to_node_id": "950",
+     "955": {
+      "from_node_id": "951",
+      "to_node_id": "953",
+      "b1": null,
+      "b2": null
+     },
+     "956": {
+      "from_node_id": "86",
+      "to_node_id": "952",
       "b1": {
        "x": 5555.4,
        "y": 1060.5
@@ -7738,8 +7748,8 @@
        "y": 1060.5
       }
      },
-     "955": {
-      "from_node_id": "951",
+     "957": {
+      "from_node_id": "953",
       "to_node_id": "35",
       "b1": {
        "x": 5378.6,
@@ -7750,21 +7760,21 @@
        "y": 1043.3
       }
      },
-     "956": {
-      "from_node_id": "243",
-      "to_node_id": "950",
-      "b1": null,
-      "b2": null
-     },
-     "957": {
-      "from_node_id": "244",
-      "to_node_id": "950",
-      "b1": null,
-      "b2": null
-     },
      "958": {
-      "from_node_id": "951",
-      "to_node_id": "245",
+      "from_node_id": "235",
+      "to_node_id": "952",
+      "b1": null,
+      "b2": null
+     },
+     "959": {
+      "from_node_id": "236",
+      "to_node_id": "952",
+      "b1": null,
+      "b2": null
+     },
+     "960": {
+      "from_node_id": "953",
+      "to_node_id": "237",
       "b1": null,
       "b2": null
      }
@@ -8494,16 +8504,6 @@
    },
    "73": {
     "node_type": "metabolite",
-    "x": 1813.4,
-    "y": 1561.8,
-    "bigg_id": "MAM02039c",
-    "name": "H+",
-    "label_x": 1774.6,
-    "label_y": 1568.5,
-    "node_is_primary": false
-   },
-   "74": {
-    "node_type": "metabolite",
     "x": 837.7,
     "y": 2106.3,
     "bigg_id": "MAM02630c",
@@ -8512,7 +8512,7 @@
     "label_y": 2113.0,
     "node_is_primary": false
    },
-   "75": {
+   "74": {
     "node_type": "metabolite",
     "x": 837.7,
     "y": 2156.3,
@@ -8522,7 +8522,7 @@
     "label_y": 2163.0,
     "node_is_primary": false
    },
-   "76": {
+   "75": {
     "node_type": "metabolite",
     "x": 837.7,
     "y": 2206.3,
@@ -8532,7 +8532,7 @@
     "label_y": 2213.0,
     "node_is_primary": false
    },
-   "77": {
+   "76": {
     "node_type": "metabolite",
     "x": 837.7,
     "y": 1876.3,
@@ -8542,7 +8542,7 @@
     "label_y": 1883.0,
     "node_is_primary": false
    },
-   "78": {
+   "77": {
     "node_type": "metabolite",
     "x": 837.7,
     "y": 1926.3,
@@ -8552,7 +8552,7 @@
     "label_y": 1933.0,
     "node_is_primary": false
    },
-   "79": {
+   "78": {
     "node_type": "metabolite",
     "x": 747.7,
     "y": 1827.7,
@@ -8562,7 +8562,7 @@
     "label_y": 1799.7,
     "node_is_primary": true
    },
-   "80": {
+   "79": {
     "node_type": "metabolite",
     "x": 5483.9,
     "y": 2957.7,
@@ -8572,7 +8572,7 @@
     "label_y": 2964.7,
     "node_is_primary": true
    },
-   "81": {
+   "80": {
     "node_type": "metabolite",
     "x": 5371.7,
     "y": 3226.2,
@@ -8582,7 +8582,7 @@
     "label_y": 3232.9,
     "node_is_primary": false
    },
-   "82": {
+   "81": {
     "node_type": "metabolite",
     "x": 5451.7,
     "y": 3226.2,
@@ -8592,7 +8592,7 @@
     "label_y": 3232.9,
     "node_is_primary": false
    },
-   "83": {
+   "82": {
     "node_type": "metabolite",
     "x": 5531.7,
     "y": 3226.2,
@@ -8602,7 +8602,7 @@
     "label_y": 3232.9,
     "node_is_primary": false
    },
-   "84": {
+   "83": {
     "node_type": "metabolite",
     "x": 5191.7,
     "y": 3226.2,
@@ -8612,7 +8612,7 @@
     "label_y": 3232.9,
     "node_is_primary": false
    },
-   "85": {
+   "84": {
     "node_type": "metabolite",
     "x": 5041.2,
     "y": 3136.2,
@@ -8622,7 +8622,7 @@
     "label_y": 3108.2,
     "node_is_primary": true
    },
-   "86": {
+   "85": {
     "node_type": "metabolite",
     "x": 5111.7,
     "y": 3226.2,
@@ -8632,7 +8632,7 @@
     "label_y": 3232.9,
     "node_is_primary": false
    },
-   "87": {
+   "86": {
     "node_type": "metabolite",
     "x": 5555.4,
     "y": 1104.7,
@@ -8642,7 +8642,7 @@
     "label_y": 1145.7,
     "node_is_primary": true
    },
-   "88": {
+   "87": {
     "node_type": "metabolite",
     "x": 5428.2,
     "y": 1194.7,
@@ -8652,7 +8652,7 @@
     "label_y": 1201.4,
     "node_is_primary": false
    },
-   "89": {
+   "88": {
     "node_type": "metabolite",
     "x": 5508.2,
     "y": 1194.7,
@@ -8662,7 +8662,7 @@
     "label_y": 1201.4,
     "node_is_primary": false
    },
-   "90": {
+   "89": {
     "node_type": "metabolite",
     "x": 5588.2,
     "y": 1194.7,
@@ -8672,7 +8672,7 @@
     "label_y": 1201.4,
     "node_is_primary": false
    },
-   "91": {
+   "90": {
     "node_type": "metabolite",
     "x": 5248.2,
     "y": 1194.7,
@@ -8682,7 +8682,7 @@
     "label_y": 1201.4,
     "node_is_primary": false
    },
-   "92": {
+   "91": {
     "node_type": "metabolite",
     "x": 5168.2,
     "y": 1194.7,
@@ -8692,7 +8692,7 @@
     "label_y": 1201.4,
     "node_is_primary": false
    },
-   "93": {
+   "92": {
     "node_type": "metabolite",
     "x": 540.9,
     "y": 1686.9,
@@ -8702,7 +8702,7 @@
     "label_y": 1693.6,
     "node_is_primary": false
    },
-   "94": {
+   "93": {
     "node_type": "metabolite",
     "x": 450.9,
     "y": 1435.9,
@@ -8712,7 +8712,7 @@
     "label_y": 1407.9,
     "node_is_primary": true
    },
-   "95": {
+   "94": {
     "node_type": "metabolite",
     "x": 540.9,
     "y": 1456.9,
@@ -8722,7 +8722,7 @@
     "label_y": 1463.6,
     "node_is_primary": false
    },
-   "96": {
+   "95": {
     "node_type": "metabolite",
     "x": 540.9,
     "y": 1506.9,
@@ -8732,7 +8732,7 @@
     "label_y": 1513.6,
     "node_is_primary": false
    },
-   "97": {
+   "96": {
     "node_type": "metabolite",
     "x": 5661.5,
     "y": 1014.7,
@@ -8742,7 +8742,7 @@
     "label_y": 1021.4,
     "node_is_primary": false
    },
-   "98": {
+   "97": {
     "node_type": "metabolite",
     "x": 5741.5,
     "y": 1014.7,
@@ -8752,7 +8752,7 @@
     "label_y": 1021.4,
     "node_is_primary": false
    },
-   "99": {
+   "98": {
     "node_type": "metabolite",
     "x": 5742.7,
     "y": 965.6,
@@ -8762,7 +8762,7 @@
     "label_y": 972.3,
     "node_is_primary": false
    },
-   "100": {
+   "99": {
     "node_type": "metabolite",
     "x": 5921.5,
     "y": 1014.7,
@@ -8772,7 +8772,7 @@
     "label_y": 1021.4,
     "node_is_primary": false
    },
-   "101": {
+   "100": {
     "node_type": "metabolite",
     "x": 6001.5,
     "y": 1014.7,
@@ -8782,7 +8782,7 @@
     "label_y": 1021.4,
     "node_is_primary": false
    },
-   "102": {
+   "101": {
     "node_type": "metabolite",
     "x": 6029.5,
     "y": 1104.7,
@@ -8792,7 +8792,7 @@
     "label_y": 1076.7,
     "node_is_primary": true
    },
-   "103": {
+   "102": {
     "node_type": "metabolite",
     "x": 2435.0,
     "y": 1239.6,
@@ -8802,7 +8802,7 @@
     "label_y": 1246.3,
     "node_is_primary": false
    },
-   "104": {
+   "103": {
     "node_type": "metabolite",
     "x": 2345.0,
     "y": 1309.2,
@@ -8812,7 +8812,7 @@
     "label_y": 1316.2,
     "node_is_primary": true
    },
-   "105": {
+   "104": {
     "node_type": "metabolite",
     "x": 2345.0,
     "y": 904.0,
@@ -8822,7 +8822,7 @@
     "label_y": 876.0,
     "node_is_primary": true
    },
-   "106": {
+   "105": {
     "node_type": "metabolite",
     "x": 3197.1,
     "y": 1757.6,
@@ -8832,7 +8832,7 @@
     "label_y": 1729.6,
     "node_is_primary": true
    },
-   "107": {
+   "106": {
     "node_type": "metabolite",
     "x": 3629.6,
     "y": 1757.6,
@@ -8842,7 +8842,7 @@
     "label_y": 1729.6,
     "node_is_primary": true
    },
-   "108": {
+   "107": {
     "node_type": "metabolite",
     "x": 1292.2,
     "y": 1737.7,
@@ -8852,7 +8852,7 @@
     "label_y": 1744.4,
     "node_is_primary": false
    },
-   "109": {
+   "108": {
     "node_type": "metabolite",
     "x": 1552.2,
     "y": 1737.7,
@@ -8862,7 +8862,7 @@
     "label_y": 1744.4,
     "node_is_primary": false
    },
-   "110": {
+   "109": {
     "node_type": "metabolite",
     "x": 1626.4,
     "y": 1827.7,
@@ -8872,7 +8872,7 @@
     "label_y": 1799.7,
     "node_is_primary": true
    },
-   "111": {
+   "110": {
     "node_type": "metabolite",
     "x": 1472.2,
     "y": 1737.7,
@@ -8882,7 +8882,7 @@
     "label_y": 1744.4,
     "node_is_primary": false
    },
-   "112": {
+   "111": {
     "node_type": "metabolite",
     "x": 5090.3,
     "y": 1465.5,
@@ -8892,7 +8892,7 @@
     "label_y": 1437.5,
     "node_is_primary": true
    },
-   "113": {
+   "112": {
     "node_type": "metabolite",
     "x": 5437.9,
     "y": 1465.5,
@@ -8902,7 +8902,7 @@
     "label_y": 1437.5,
     "node_is_primary": true
    },
-   "114": {
+   "113": {
     "node_type": "metabolite",
     "x": 1319.7,
     "y": 2400.6,
@@ -8912,7 +8912,7 @@
     "label_y": 2407.3,
     "node_is_primary": false
    },
-   "115": {
+   "114": {
     "node_type": "metabolite",
     "x": 1319.6,
     "y": 2354.3,
@@ -8922,7 +8922,7 @@
     "label_y": 2361.0,
     "node_is_primary": false
    },
-   "116": {
+   "115": {
     "node_type": "metabolite",
     "x": 1399.7,
     "y": 2400.6,
@@ -8932,7 +8932,7 @@
     "label_y": 2407.3,
     "node_is_primary": false
    },
-   "117": {
+   "116": {
     "node_type": "metabolite",
     "x": 1579.7,
     "y": 2400.6,
@@ -8942,7 +8942,7 @@
     "label_y": 2407.3,
     "node_is_primary": false
    },
-   "118": {
+   "117": {
     "node_type": "metabolite",
     "x": 1659.7,
     "y": 2400.6,
@@ -8952,7 +8952,7 @@
     "label_y": 2407.3,
     "node_is_primary": false
    },
-   "119": {
+   "118": {
     "node_type": "metabolite",
     "x": 1694.4,
     "y": 2490.6,
@@ -8962,7 +8962,7 @@
     "label_y": 2531.6,
     "node_is_primary": true
    },
-   "120": {
+   "119": {
     "node_type": "metabolite",
     "x": 3629.6,
     "y": 2429.4,
@@ -8972,7 +8972,7 @@
     "label_y": 2401.4,
     "node_is_primary": true
    },
-   "121": {
+   "120": {
     "node_type": "metabolite",
     "x": 3197.1,
     "y": 2429.4,
@@ -8982,7 +8982,7 @@
     "label_y": 2401.4,
     "node_is_primary": true
    },
-   "122": {
+   "121": {
     "node_type": "metabolite",
     "x": 5465.4,
     "y": 933.4,
@@ -8992,7 +8992,7 @@
     "label_y": 940.1,
     "node_is_primary": false
    },
-   "123": {
+   "122": {
     "node_type": "metabolite",
     "x": 5465.4,
     "y": 983.4,
@@ -9002,7 +9002,7 @@
     "label_y": 990.1,
     "node_is_primary": false
    },
-   "124": {
+   "123": {
     "node_type": "metabolite",
     "x": 5465.4,
     "y": 1033.4,
@@ -9012,7 +9012,7 @@
     "label_y": 1040.1,
     "node_is_primary": false
    },
-   "125": {
+   "124": {
     "node_type": "metabolite",
     "x": 5465.4,
     "y": 703.4,
@@ -9022,7 +9022,7 @@
     "label_y": 710.1,
     "node_is_primary": false
    },
-   "126": {
+   "125": {
     "node_type": "metabolite",
     "x": 5465.4,
     "y": 753.4,
@@ -9032,7 +9032,7 @@
     "label_y": 760.1,
     "node_is_primary": false
    },
-   "127": {
+   "126": {
     "node_type": "metabolite",
     "x": 5555.4,
     "y": 673.1,
@@ -9042,7 +9042,7 @@
     "label_y": 645.1,
     "node_is_primary": true
    },
-   "128": {
+   "127": {
     "node_type": "metabolite",
     "x": 2435.0,
     "y": 1641.7,
@@ -9052,7 +9052,7 @@
     "label_y": 1648.4,
     "node_is_primary": false
    },
-   "129": {
+   "128": {
     "node_type": "metabolite",
     "x": 2435.0,
     "y": 1461.7,
@@ -9062,7 +9062,7 @@
     "label_y": 1468.4,
     "node_is_primary": false
    },
-   "130": {
+   "129": {
     "node_type": "metabolite",
     "x": 5374.9,
     "y": 2674.1,
@@ -9072,7 +9072,7 @@
     "label_y": 2680.8,
     "node_is_primary": false
    },
-   "131": {
+   "130": {
     "node_type": "metabolite",
     "x": 5454.9,
     "y": 2674.1,
@@ -9082,7 +9082,7 @@
     "label_y": 2680.8,
     "node_is_primary": false
    },
-   "132": {
+   "131": {
     "node_type": "metabolite",
     "x": 5534.9,
     "y": 2674.1,
@@ -9092,7 +9092,7 @@
     "label_y": 2680.8,
     "node_is_primary": false
    },
-   "133": {
+   "132": {
     "node_type": "metabolite",
     "x": 5194.9,
     "y": 2674.1,
@@ -9102,7 +9102,7 @@
     "label_y": 2680.8,
     "node_is_primary": false
    },
-   "134": {
+   "133": {
     "node_type": "metabolite",
     "x": 5114.9,
     "y": 2674.1,
@@ -9112,7 +9112,7 @@
     "label_y": 2680.8,
     "node_is_primary": false
    },
-   "135": {
+   "134": {
     "node_type": "metabolite",
     "x": 5036.3,
     "y": 2764.1,
@@ -9122,7 +9122,7 @@
     "label_y": 2736.1,
     "node_is_primary": true
    },
-   "136": {
+   "135": {
     "node_type": "metabolite",
     "x": 1903.4,
     "y": 759.7,
@@ -9132,7 +9132,7 @@
     "label_y": 731.7,
     "node_is_primary": true
    },
-   "137": {
+   "136": {
     "node_type": "metabolite",
     "x": 2100.9,
     "y": 849.7,
@@ -9142,7 +9142,7 @@
     "label_y": 856.4,
     "node_is_primary": false
    },
-   "138": {
+   "137": {
     "node_type": "metabolite",
     "x": 2345.0,
     "y": 759.7,
@@ -9152,7 +9152,7 @@
     "label_y": 731.7,
     "node_is_primary": true
    },
-   "139": {
+   "138": {
     "node_type": "metabolite",
     "x": 1303.4,
     "y": 3325.1,
@@ -9162,7 +9162,7 @@
     "label_y": 3297.1,
     "node_is_primary": true
    },
-   "140": {
+   "139": {
     "node_type": "metabolite",
     "x": 1433.4,
     "y": 3235.1,
@@ -9172,7 +9172,7 @@
     "label_y": 3241.8,
     "node_is_primary": false
    },
-   "141": {
+   "140": {
     "node_type": "metabolite",
     "x": 1513.4,
     "y": 3235.1,
@@ -9182,7 +9182,7 @@
     "label_y": 3241.8,
     "node_is_primary": false
    },
-   "142": {
+   "141": {
     "node_type": "metabolite",
     "x": 1693.4,
     "y": 3235.1,
@@ -9192,7 +9192,7 @@
     "label_y": 3241.8,
     "node_is_primary": false
    },
-   "143": {
+   "142": {
     "node_type": "metabolite",
     "x": 1903.4,
     "y": 3325.1,
@@ -9202,7 +9202,7 @@
     "label_y": 3366.1,
     "node_is_primary": true
    },
-   "144": {
+   "143": {
     "node_type": "metabolite",
     "x": 4502.6,
     "y": 2857.0,
@@ -9212,7 +9212,7 @@
     "label_y": 2863.7,
     "node_is_primary": false
    },
-   "145": {
+   "144": {
     "node_type": "metabolite",
     "x": 4412.6,
     "y": 2761.7,
@@ -9222,17 +9222,7 @@
     "label_y": 2733.7,
     "node_is_primary": true
    },
-   "146": {
-    "node_type": "metabolite",
-    "x": 4502.6,
-    "y": 3087.0,
-    "bigg_id": "MAM02039l",
-    "name": "H+",
-    "label_x": 4515.2,
-    "label_y": 3093.7,
-    "node_is_primary": false
-   },
-   "147": {
+   "145": {
     "node_type": "metabolite",
     "x": 4412.6,
     "y": 3141.1,
@@ -9242,7 +9232,7 @@
     "label_y": 3182.1,
     "node_is_primary": true
    },
-   "148": {
+   "146": {
     "node_type": "metabolite",
     "x": 4502.6,
     "y": 3037.0,
@@ -9252,7 +9242,7 @@
     "label_y": 3043.7,
     "node_is_primary": false
    },
-   "149": {
+   "147": {
     "node_type": "metabolite",
     "x": 405.1,
     "y": 687.4,
@@ -9262,7 +9252,7 @@
     "label_y": 659.4,
     "node_is_primary": true
    },
-   "150": {
+   "148": {
     "node_type": "metabolite",
     "x": 747.7,
     "y": 1076.4,
@@ -9272,7 +9262,7 @@
     "label_y": 1083.4,
     "node_is_primary": true
    },
-   "151": {
+   "149": {
     "node_type": "metabolite",
     "x": 315.1,
     "y": 985.3,
@@ -9282,7 +9272,7 @@
     "label_y": 992.0,
     "node_is_primary": false
    },
-   "152": {
+   "150": {
     "node_type": "metabolite",
     "x": 3276.7,
     "y": 1490.2,
@@ -9292,7 +9282,7 @@
     "label_y": 1462.2,
     "node_is_primary": true
    },
-   "153": {
+   "151": {
     "node_type": "metabolite",
     "x": 2867.4,
     "y": 1326.3,
@@ -9302,7 +9292,7 @@
     "label_y": 1333.3,
     "node_is_primary": true
    },
-   "154": {
+   "152": {
     "node_type": "metabolite",
     "x": 1993.4,
     "y": 1054.0,
@@ -9312,7 +9302,7 @@
     "label_y": 1060.7,
     "node_is_primary": false
    },
-   "155": {
+   "153": {
     "node_type": "metabolite",
     "x": 1993.4,
     "y": 824.0,
@@ -9322,7 +9312,7 @@
     "label_y": 830.7,
     "node_is_primary": false
    },
-   "156": {
+   "154": {
     "node_type": "metabolite",
     "x": 1993.4,
     "y": 874.0,
@@ -9332,7 +9322,7 @@
     "label_y": 880.7,
     "node_is_primary": false
    },
-   "157": {
+   "155": {
     "node_type": "metabolite",
     "x": 3962.4,
     "y": 1326.3,
@@ -9342,7 +9332,7 @@
     "label_y": 1333.3,
     "node_is_primary": true
    },
-   "158": {
+   "156": {
     "node_type": "metabolite",
     "x": 3559.3,
     "y": 1143.0,
@@ -9352,7 +9342,7 @@
     "label_y": 1115.0,
     "node_is_primary": true
    },
-   "159": {
+   "157": {
     "node_type": "metabolite",
     "x": 5641.4,
     "y": 1786.3,
@@ -9362,7 +9352,7 @@
     "label_y": 1793.3,
     "node_is_primary": true
    },
-   "160": {
+   "158": {
     "node_type": "metabolite",
     "x": 5641.4,
     "y": 2112.7,
@@ -9372,7 +9362,7 @@
     "label_y": 2153.7,
     "node_is_primary": true
    },
-   "161": {
+   "159": {
     "node_type": "metabolite",
     "x": 3962.4,
     "y": 2906.2,
@@ -9382,7 +9372,7 @@
     "label_y": 2913.2,
     "node_is_primary": true
    },
-   "162": {
+   "160": {
     "node_type": "metabolite",
     "x": 3559.3,
     "y": 2725.9,
@@ -9392,17 +9382,7 @@
     "label_y": 2697.9,
     "node_is_primary": true
    },
-   "163": {
-    "node_type": "metabolite",
-    "x": 4916.2,
-    "y": 3046.2,
-    "bigg_id": "MAM02039l",
-    "name": "H+",
-    "label_x": 4928.8,
-    "label_y": 3052.9,
-    "node_is_primary": false
-   },
-   "164": {
+   "161": {
     "node_type": "metabolite",
     "x": 4996.2,
     "y": 3046.2,
@@ -9412,7 +9392,7 @@
     "label_y": 3052.9,
     "node_is_primary": false
    },
-   "165": {
+   "162": {
     "node_type": "metabolite",
     "x": 4736.2,
     "y": 3046.2,
@@ -9422,27 +9402,17 @@
     "label_y": 3052.9,
     "node_is_primary": false
    },
-   "166": {
+   "163": {
     "node_type": "metabolite",
     "x": 4624.0,
     "y": 3136.2,
     "bigg_id": "MAM01792l",
     "name": "estrone-2,3-semiquinone",
     "label_x": 4505.6,
-    "label_y": 3177.2,
+    "label_y": 3108.2,
     "node_is_primary": true
    },
-   "167": {
-    "node_type": "metabolite",
-    "x": 5076.2,
-    "y": 976.2,
-    "bigg_id": "MAM02039r",
-    "name": "H+",
-    "label_x": 5037.4,
-    "label_y": 982.9,
-    "node_is_primary": false
-   },
-   "168": {
+   "164": {
     "node_type": "metabolite",
     "x": 5076.2,
     "y": 926.2,
@@ -9452,7 +9422,7 @@
     "label_y": 932.9,
     "node_is_primary": false
    },
-   "169": {
+   "165": {
     "node_type": "metabolite",
     "x": 5076.2,
     "y": 746.2,
@@ -9462,7 +9432,7 @@
     "label_y": 752.9,
     "node_is_primary": false
    },
-   "170": {
+   "166": {
     "node_type": "metabolite",
     "x": 5166.2,
     "y": 673.7,
@@ -9472,7 +9442,7 @@
     "label_y": 645.7,
     "node_is_primary": true
    },
-   "171": {
+   "167": {
     "node_type": "metabolite",
     "x": 837.7,
     "y": 1364.2,
@@ -9482,7 +9452,7 @@
     "label_y": 1370.9,
     "node_is_primary": false
    },
-   "172": {
+   "168": {
     "node_type": "metabolite",
     "x": 747.7,
     "y": 1430.6,
@@ -9492,7 +9462,7 @@
     "label_y": 1437.6,
     "node_is_primary": true
    },
-   "173": {
+   "169": {
     "node_type": "metabolite",
     "x": 837.7,
     "y": 1134.2,
@@ -9502,7 +9472,7 @@
     "label_y": 1140.9,
     "node_is_primary": false
    },
-   "174": {
+   "170": {
     "node_type": "metabolite",
     "x": 837.7,
     "y": 1184.2,
@@ -9512,7 +9482,7 @@
     "label_y": 1190.9,
     "node_is_primary": false
    },
-   "175": {
+   "171": {
     "node_type": "metabolite",
     "x": 450.9,
     "y": 2217.2,
@@ -9522,7 +9492,7 @@
     "label_y": 2258.2,
     "node_is_primary": true
    },
-   "176": {
+   "172": {
     "node_type": "metabolite",
     "x": 540.9,
     "y": 2122.1,
@@ -9532,7 +9502,7 @@
     "label_y": 2128.8,
     "node_is_primary": false
    },
-   "177": {
+   "173": {
     "node_type": "metabolite",
     "x": 540.9,
     "y": 2172.1,
@@ -9542,7 +9512,7 @@
     "label_y": 2178.8,
     "node_is_primary": false
    },
-   "178": {
+   "174": {
     "node_type": "metabolite",
     "x": 540.9,
     "y": 1942.1,
@@ -9552,7 +9522,7 @@
     "label_y": 1948.8,
     "node_is_primary": false
    },
-   "179": {
+   "175": {
     "node_type": "metabolite",
     "x": 837.7,
     "y": 1697.7,
@@ -9562,17 +9532,7 @@
     "label_y": 1704.4,
     "node_is_primary": false
    },
-   "180": {
-    "node_type": "metabolite",
-    "x": 837.7,
-    "y": 1747.7,
-    "bigg_id": "MAM02039c",
-    "name": "H+",
-    "label_x": 850.3,
-    "label_y": 1754.4,
-    "node_is_primary": false
-   },
-   "181": {
+   "176": {
     "node_type": "metabolite",
     "x": 837.7,
     "y": 1517.7,
@@ -9582,7 +9542,7 @@
     "label_y": 1524.4,
     "node_is_primary": false
    },
-   "182": {
+   "177": {
     "node_type": "metabolite",
     "x": 828.0,
     "y": 2687.1,
@@ -9592,7 +9552,7 @@
     "label_y": 2693.8,
     "node_is_primary": false
    },
-   "183": {
+   "178": {
     "node_type": "metabolite",
     "x": 568.0,
     "y": 2687.1,
@@ -9602,7 +9562,7 @@
     "label_y": 2693.8,
     "node_is_primary": false
    },
-   "184": {
+   "179": {
     "node_type": "metabolite",
     "x": 523.4,
     "y": 2485.4,
@@ -9612,7 +9572,7 @@
     "label_y": 2492.4,
     "node_is_primary": true
    },
-   "185": {
+   "180": {
     "node_type": "metabolite",
     "x": 648.0,
     "y": 2687.1,
@@ -9622,7 +9582,7 @@
     "label_y": 2693.8,
     "node_is_primary": false
    },
-   "186": {
+   "181": {
     "node_type": "metabolite",
     "x": 648.0,
     "y": 2300.6,
@@ -9632,7 +9592,7 @@
     "label_y": 2307.3,
     "node_is_primary": false
    },
-   "187": {
+   "182": {
     "node_type": "metabolite",
     "x": 908.0,
     "y": 2300.6,
@@ -9642,7 +9602,7 @@
     "label_y": 2307.3,
     "node_is_primary": false
    },
-   "188": {
+   "183": {
     "node_type": "metabolite",
     "x": 828.0,
     "y": 2300.6,
@@ -9652,17 +9612,7 @@
     "label_y": 2307.3,
     "node_is_primary": false
    },
-   "189": {
-    "node_type": "metabolite",
-    "x": 4911.3,
-    "y": 2854.1,
-    "bigg_id": "MAM02039l",
-    "name": "H+",
-    "label_x": 4923.9,
-    "label_y": 2860.8,
-    "node_is_primary": false
-   },
-   "190": {
+   "184": {
     "node_type": "metabolite",
     "x": 4991.3,
     "y": 2854.1,
@@ -9672,7 +9622,7 @@
     "label_y": 2860.8,
     "node_is_primary": false
    },
-   "191": {
+   "185": {
     "node_type": "metabolite",
     "x": 4731.3,
     "y": 2854.1,
@@ -9682,7 +9632,7 @@
     "label_y": 2860.8,
     "node_is_primary": false
    },
-   "192": {
+   "186": {
     "node_type": "metabolite",
     "x": 4624.0,
     "y": 2764.1,
@@ -9692,7 +9642,7 @@
     "label_y": 2805.1,
     "node_is_primary": true
    },
-   "193": {
+   "187": {
     "node_type": "metabolite",
     "x": 1764.0,
     "y": 669.9,
@@ -9702,7 +9652,7 @@
     "label_y": 676.6,
     "node_is_primary": false
    },
-   "194": {
+   "188": {
     "node_type": "metabolite",
     "x": 1428.5,
     "y": 759.7,
@@ -9712,7 +9662,7 @@
     "label_y": 731.7,
     "node_is_primary": true
    },
-   "195": {
+   "189": {
     "node_type": "metabolite",
     "x": 1087.6,
     "y": 3325.4,
@@ -9722,7 +9672,7 @@
     "label_y": 3366.4,
     "node_is_primary": true
    },
-   "196": {
+   "190": {
     "node_type": "metabolite",
     "x": 1177.6,
     "y": 3204.5,
@@ -9732,7 +9682,7 @@
     "label_y": 3211.2,
     "node_is_primary": false
    },
-   "197": {
+   "191": {
     "node_type": "metabolite",
     "x": 1177.6,
     "y": 3254.5,
@@ -9742,7 +9692,7 @@
     "label_y": 3261.2,
     "node_is_primary": false
    },
-   "198": {
+   "192": {
     "node_type": "metabolite",
     "x": 1177.6,
     "y": 3024.5,
@@ -9752,7 +9702,7 @@
     "label_y": 3031.2,
     "node_is_primary": false
    },
-   "199": {
+   "193": {
     "node_type": "metabolite",
     "x": 1087.6,
     "y": 2949.2,
@@ -9762,7 +9712,7 @@
     "label_y": 2956.2,
     "node_is_primary": true
    },
-   "200": {
+   "194": {
     "node_type": "metabolite",
     "x": 3559.3,
     "y": 1490.2,
@@ -9772,17 +9722,7 @@
     "label_y": 1531.2,
     "node_is_primary": true
    },
-   "201": {
-    "node_type": "metabolite",
-    "x": 6119.5,
-    "y": 1197.4,
-    "bigg_id": "MAM02039r",
-    "name": "H+",
-    "label_x": 6132.1,
-    "label_y": 1204.1,
-    "node_is_primary": false
-   },
-   "202": {
+   "195": {
     "node_type": "metabolite",
     "x": 6119.5,
     "y": 1147.4,
@@ -9792,7 +9732,7 @@
     "label_y": 1154.1,
     "node_is_primary": false
    },
-   "203": {
+   "196": {
     "node_type": "metabolite",
     "x": 6119.5,
     "y": 1377.4,
@@ -9802,7 +9742,7 @@
     "label_y": 1384.1,
     "node_is_primary": false
    },
-   "204": {
+   "197": {
     "node_type": "metabolite",
     "x": 6029.5,
     "y": 1470.2,
@@ -9812,7 +9752,7 @@
     "label_y": 1511.2,
     "node_is_primary": true
    },
-   "205": {
+   "198": {
     "node_type": "metabolite",
     "x": 1177.6,
     "y": 2893.5,
@@ -9822,7 +9762,7 @@
     "label_y": 2900.2,
     "node_is_primary": false
    },
-   "206": {
+   "199": {
     "node_type": "metabolite",
     "x": 1270.2,
     "y": 2890.0,
@@ -9832,7 +9772,7 @@
     "label_y": 2896.7,
     "node_is_primary": false
    },
-   "207": {
+   "200": {
     "node_type": "metabolite",
     "x": 1177.6,
     "y": 2663.5,
@@ -9842,7 +9782,7 @@
     "label_y": 2670.2,
     "node_is_primary": false
    },
-   "208": {
+   "201": {
     "node_type": "metabolite",
     "x": 1486.0,
     "y": 2803.5,
@@ -9852,7 +9792,7 @@
     "label_y": 2775.5,
     "node_is_primary": true
    },
-   "209": {
+   "202": {
     "node_type": "metabolite",
     "x": 1177.6,
     "y": 2713.5,
@@ -9862,7 +9802,7 @@
     "label_y": 2720.2,
     "node_is_primary": false
    },
-   "210": {
+   "203": {
     "node_type": "metabolite",
     "x": 5641.4,
     "y": 1465.5,
@@ -9872,7 +9812,7 @@
     "label_y": 1506.5,
     "node_is_primary": true
    },
-   "211": {
+   "204": {
     "node_type": "metabolite",
     "x": 1087.6,
     "y": 1430.6,
@@ -9882,7 +9822,7 @@
     "label_y": 1437.6,
     "node_is_primary": true
    },
-   "212": {
+   "205": {
     "node_type": "metabolite",
     "x": 1177.6,
     "y": 1366.1,
@@ -9892,7 +9832,7 @@
     "label_y": 1372.8,
     "node_is_primary": false
    },
-   "213": {
+   "206": {
     "node_type": "metabolite",
     "x": 1177.6,
     "y": 1136.1,
@@ -9902,7 +9842,7 @@
     "label_y": 1142.8,
     "node_is_primary": false
    },
-   "214": {
+   "207": {
     "node_type": "metabolite",
     "x": 1177.6,
     "y": 1186.1,
@@ -9912,7 +9852,7 @@
     "label_y": 1192.8,
     "node_is_primary": false
    },
-   "215": {
+   "208": {
     "node_type": "metabolite",
     "x": 3559.3,
     "y": 3067.8,
@@ -9922,7 +9862,7 @@
     "label_y": 3108.8,
     "node_is_primary": true
    },
-   "216": {
+   "209": {
     "node_type": "metabolite",
     "x": 1454.4,
     "y": 2171.0,
@@ -9932,7 +9872,7 @@
     "label_y": 2177.7,
     "node_is_primary": false
    },
-   "217": {
+   "210": {
     "node_type": "metabolite",
     "x": 1534.4,
     "y": 2171.0,
@@ -9942,7 +9882,7 @@
     "label_y": 2177.7,
     "node_is_primary": false
    },
-   "218": {
+   "211": {
     "node_type": "metabolite",
     "x": 1714.4,
     "y": 2171.0,
@@ -9952,7 +9892,7 @@
     "label_y": 2177.7,
     "node_is_primary": false
    },
-   "219": {
+   "212": {
     "node_type": "metabolite",
     "x": 3276.7,
     "y": 1143.0,
@@ -9962,7 +9902,7 @@
     "label_y": 1184.0,
     "node_is_primary": true
    },
-   "220": {
+   "213": {
     "node_type": "metabolite",
     "x": 4890.6,
     "y": 2112.7,
@@ -9972,7 +9912,7 @@
     "label_y": 2153.7,
     "node_is_primary": true
    },
-   "221": {
+   "214": {
     "node_type": "metabolite",
     "x": 4890.6,
     "y": 1786.3,
@@ -9982,7 +9922,7 @@
     "label_y": 1793.3,
     "node_is_primary": true
    },
-   "222": {
+   "215": {
     "node_type": "metabolite",
     "x": 1993.4,
     "y": 3188.1,
@@ -9992,7 +9932,7 @@
     "label_y": 3194.8,
     "node_is_primary": false
    },
-   "223": {
+   "216": {
     "node_type": "metabolite",
     "x": 1993.4,
     "y": 3238.1,
@@ -10002,7 +9942,7 @@
     "label_y": 3244.8,
     "node_is_primary": false
    },
-   "224": {
+   "217": {
     "node_type": "metabolite",
     "x": 1993.4,
     "y": 3008.1,
@@ -10012,7 +9952,7 @@
     "label_y": 3014.8,
     "node_is_primary": false
    },
-   "225": {
+   "218": {
     "node_type": "metabolite",
     "x": 1903.4,
     "y": 2949.2,
@@ -10022,7 +9962,7 @@
     "label_y": 2956.2,
     "node_is_primary": true
    },
-   "226": {
+   "219": {
     "node_type": "metabolite",
     "x": 3276.7,
     "y": 2725.9,
@@ -10032,7 +9972,7 @@
     "label_y": 2766.9,
     "node_is_primary": true
    },
-   "227": {
+   "220": {
     "node_type": "metabolite",
     "x": 2867.4,
     "y": 2906.1,
@@ -10042,7 +9982,7 @@
     "label_y": 2913.1,
     "node_is_primary": true
    },
-   "228": {
+   "221": {
     "node_type": "metabolite",
     "x": 1813.4,
     "y": 2893.5,
@@ -10052,7 +9992,7 @@
     "label_y": 2900.2,
     "node_is_primary": false
    },
-   "229": {
+   "222": {
     "node_type": "metabolite",
     "x": 1717.0,
     "y": 2892.1,
@@ -10062,7 +10002,7 @@
     "label_y": 2898.8,
     "node_is_primary": false
    },
-   "230": {
+   "223": {
     "node_type": "metabolite",
     "x": 1813.4,
     "y": 2663.5,
@@ -10072,7 +10012,7 @@
     "label_y": 2670.2,
     "node_is_primary": false
    },
-   "231": {
+   "224": {
     "node_type": "metabolite",
     "x": 1813.4,
     "y": 2713.5,
@@ -10082,7 +10022,7 @@
     "label_y": 2720.2,
     "node_is_primary": false
    },
-   "232": {
+   "225": {
     "node_type": "metabolite",
     "x": 997.6,
     "y": 1697.7,
@@ -10092,17 +10032,7 @@
     "label_y": 1704.4,
     "node_is_primary": false
    },
-   "233": {
-    "node_type": "metabolite",
-    "x": 997.6,
-    "y": 1747.7,
-    "bigg_id": "MAM02039c",
-    "name": "H+",
-    "label_x": 958.8,
-    "label_y": 1754.4,
-    "node_is_primary": false
-   },
-   "234": {
+   "226": {
     "node_type": "metabolite",
     "x": 997.6,
     "y": 1517.7,
@@ -10112,7 +10042,7 @@
     "label_y": 1524.4,
     "node_is_primary": false
    },
-   "235": {
+   "227": {
     "node_type": "metabolite",
     "x": 548.9,
     "y": 3325.4,
@@ -10122,7 +10052,7 @@
     "label_y": 3297.4,
     "node_is_primary": true
    },
-   "236": {
+   "228": {
     "node_type": "metabolite",
     "x": 659.3,
     "y": 3235.4,
@@ -10132,7 +10062,7 @@
     "label_y": 3242.1,
     "node_is_primary": false
    },
-   "237": {
+   "229": {
     "node_type": "metabolite",
     "x": 739.3,
     "y": 3235.4,
@@ -10142,7 +10072,7 @@
     "label_y": 3242.1,
     "node_is_primary": false
    },
-   "238": {
+   "230": {
     "node_type": "metabolite",
     "x": 919.3,
     "y": 3235.4,
@@ -10152,7 +10082,7 @@
     "label_y": 3242.1,
     "node_is_primary": false
    },
-   "239": {
+   "231": {
     "node_type": "metabolite",
     "x": 4890.6,
     "y": 1465.5,
@@ -10162,7 +10092,7 @@
     "label_y": 1472.5,
     "node_is_primary": true
    },
-   "240": {
+   "232": {
     "node_type": "metabolite",
     "x": 3276.7,
     "y": 3067.8,
@@ -10172,7 +10102,7 @@
     "label_y": 3039.8,
     "node_is_primary": true
    },
-   "241": {
+   "233": {
     "node_type": "metabolite",
     "x": 747.7,
     "y": 687.4,
@@ -10182,7 +10112,7 @@
     "label_y": 659.4,
     "node_is_primary": true
    },
-   "242": {
+   "234": {
     "node_type": "metabolite",
     "x": 658.1,
     "y": 985.3,
@@ -10192,7 +10122,7 @@
     "label_y": 992.0,
     "node_is_primary": false
    },
-   "243": {
+   "235": {
     "node_type": "metabolite",
     "x": 5378.6,
     "y": 865.9,
@@ -10202,7 +10132,7 @@
     "label_y": 872.6,
     "node_is_primary": false
    },
-   "244": {
+   "236": {
     "node_type": "metabolite",
     "x": 5465.8,
     "y": 867.6,
@@ -10212,7 +10142,7 @@
     "label_y": 874.3,
     "node_is_primary": false
    },
-   "245": {
+   "237": {
     "node_type": "metabolite",
     "x": 5347.6,
     "y": 874.2,
@@ -10222,244 +10152,334 @@
     "label_y": 880.9,
     "node_is_primary": false
    },
+   "238": {
+    "node_type": "metabolite",
+    "x": 2415.5,
+    "y": 1526.0,
+    "bigg_id": "MAM02039c",
+    "name": "H+",
+    "label_x": 2427.5,
+    "label_y": 1532.7,
+    "node_is_primary": false
+   },
+   "239": {
+    "node_type": "metabolite",
+    "x": 1673.9,
+    "y": 3299.4,
+    "bigg_id": "MAM02554c",
+    "name": "NADP+",
+    "label_x": 1685.9,
+    "label_y": 3306.1,
+    "node_is_primary": false
+   },
+   "240": {
+    "node_type": "metabolite",
+    "x": 1532.9,
+    "y": 3350.8,
+    "bigg_id": "MAM02555c",
+    "name": "NADPH",
+    "label_x": 1449.8,
+    "label_y": 3357.5,
+    "node_is_primary": false
+   },
+   "241": {
+    "node_type": "metabolite",
+    "x": 1158.1,
+    "y": 3088.8,
+    "bigg_id": "MAM02554c",
+    "name": "NADP+",
+    "label_x": 1170.1,
+    "label_y": 3095.5,
+    "node_is_primary": false
+   },
+   "242": {
+    "node_type": "metabolite",
+    "x": 1158.1,
+    "y": 3140.2,
+    "bigg_id": "MAM02555c",
+    "name": "NADPH",
+    "label_x": 1170.1,
+    "label_y": 3146.9,
+    "node_is_primary": false
+   },
+   "243": {
+    "node_type": "metabolite",
+    "x": 1973.9,
+    "y": 3072.4,
+    "bigg_id": "MAM02554c",
+    "name": "NADP+",
+    "label_x": 1985.9,
+    "label_y": 3079.1,
+    "node_is_primary": false
+   },
+   "244": {
+    "node_type": "metabolite",
+    "x": 1973.9,
+    "y": 3123.8,
+    "bigg_id": "MAM02555c",
+    "name": "NADPH",
+    "label_x": 1985.9,
+    "label_y": 3130.5,
+    "node_is_primary": false
+   },
+   "245": {
+    "node_type": "metabolite",
+    "x": 899.8,
+    "y": 3299.7,
+    "bigg_id": "MAM02554c",
+    "name": "NADP+",
+    "label_x": 911.8,
+    "label_y": 3306.4,
+    "node_is_primary": false
+   },
    "246": {
+    "node_type": "metabolite",
+    "x": 758.8,
+    "y": 3351.1,
+    "bigg_id": "MAM02555c",
+    "name": "NADPH",
+    "label_x": 675.7,
+    "label_y": 3357.8,
+    "node_is_primary": false
+   },
+   "247": {
     "node_type": "midmarker",
     "x": 2345.0,
     "y": 2486.8
    },
-   "247": {
+   "248": {
     "node_type": "multimarker",
     "x": 2343.9,
     "y": 2466.8
    },
-   "248": {
+   "249": {
     "node_type": "multimarker",
     "x": 2346.1,
     "y": 2506.8
    },
-   "257": {
+   "258": {
     "node_type": "midmarker",
     "x": 1087.6,
     "y": 2033.1
    },
-   "258": {
+   "259": {
     "node_type": "multimarker",
     "x": 1090.3,
     "y": 2052.9
    },
-   "259": {
+   "260": {
     "node_type": "multimarker",
     "x": 1084.9,
     "y": 2013.3
    },
-   "270": {
+   "271": {
     "node_type": "midmarker",
     "x": 2345.0,
     "y": 2003.5
    },
-   "271": {
+   "272": {
     "node_type": "multimarker",
     "x": 2345.0,
     "y": 1983.5
    },
-   "272": {
+   "273": {
     "node_type": "multimarker",
     "x": 2345.0,
     "y": 2023.5
    },
-   "280": {
+   "281": {
     "node_type": "midmarker",
     "x": 2114.2,
     "y": 1563.0
    },
-   "281": {
+   "282": {
     "node_type": "multimarker",
     "x": 2115.2,
     "y": 1543.0
    },
-   "282": {
+   "283": {
     "node_type": "multimarker",
     "x": 2113.2,
     "y": 1583.0
    },
-   "291": {
+   "292": {
     "node_type": "midmarker",
     "x": 5690.7,
     "y": 2952.8
    },
-   "292": {
+   "293": {
     "node_type": "multimarker",
     "x": 5690.7,
     "y": 2972.8
    },
-   "293": {
+   "294": {
     "node_type": "multimarker",
     "x": 5690.7,
     "y": 2932.8
    },
-   "301": {
+   "302": {
     "node_type": "midmarker",
     "x": 1546.9,
     "y": 1584.5
    },
-   "302": {
+   "303": {
     "node_type": "multimarker",
     "x": 1566.9,
     "y": 1585.7
    },
-   "303": {
+   "304": {
     "node_type": "multimarker",
     "x": 1526.9,
     "y": 1583.3
    },
-   "312": {
+   "313": {
     "node_type": "midmarker",
     "x": 2136.4,
     "y": 2261.0
    },
-   "313": {
+   "314": {
     "node_type": "multimarker",
     "x": 2116.4,
     "y": 2261.2
    },
-   "314": {
+   "315": {
     "node_type": "multimarker",
     "x": 2156.4,
     "y": 2260.8
    },
-   "325": {
+   "326": {
     "node_type": "midmarker",
     "x": 4400.5,
     "y": 1287.8
    },
-   "326": {
+   "327": {
     "node_type": "multimarker",
     "x": 4401.1,
     "y": 1267.8
    },
-   "327": {
+   "328": {
     "node_type": "multimarker",
     "x": 4399.9,
     "y": 1307.8
    },
-   "338": {
+   "339": {
     "node_type": "midmarker",
     "x": 3413.4,
     "y": 844.9
    },
-   "339": {
+   "340": {
     "node_type": "multimarker",
     "x": 3398.0,
     "y": 832.1
    },
-   "340": {
+   "341": {
     "node_type": "multimarker",
     "x": 3428.8,
     "y": 857.7
    },
-   "347": {
+   "348": {
     "node_type": "midmarker",
     "x": 5265.4,
     "y": 2112.7
    },
-   "348": {
+   "349": {
     "node_type": "multimarker",
     "x": 5249.1,
     "y": 2124.2
    },
-   "349": {
+   "350": {
     "node_type": "multimarker",
     "x": 5281.7,
     "y": 2101.2
    },
-   "356": {
+   "357": {
     "node_type": "midmarker",
     "x": 3413.4,
     "y": 3328.1
    },
-   "357": {
+   "358": {
     "node_type": "multimarker",
     "x": 3429.7,
     "y": 3339.8
    },
-   "358": {
+   "359": {
     "node_type": "multimarker",
     "x": 3397.1,
     "y": 3316.4
    },
-   "365": {
+   "366": {
     "node_type": "midmarker",
     "x": 1903.4,
     "y": 2010.3
    },
-   "366": {
+   "367": {
     "node_type": "multimarker",
     "x": 1903.9,
     "y": 2030.3
    },
-   "367": {
+   "368": {
     "node_type": "multimarker",
     "x": 1902.9,
     "y": 1990.3
    },
-   "378": {
+   "379": {
     "node_type": "midmarker",
     "x": 4646.5,
     "y": 872.0
    },
-   "379": {
+   "380": {
     "node_type": "multimarker",
     "x": 4626.5,
     "y": 873.2
    },
-   "380": {
+   "381": {
     "node_type": "multimarker",
     "x": 4666.5,
     "y": 870.8
    },
-   "391": {
+   "392": {
     "node_type": "midmarker",
     "x": 1403.8,
     "y": 1076.4
    },
-   "392": {
+   "393": {
     "node_type": "multimarker",
     "x": 1423.7,
     "y": 1078.6
    },
-   "393": {
+   "394": {
     "node_type": "multimarker",
     "x": 1383.9,
     "y": 1074.2
    },
-   "400": {
+   "401": {
     "node_type": "midmarker",
     "x": 4884.6,
     "y": 1104.7
    },
-   "401": {
+   "402": {
     "node_type": "multimarker",
     "x": 4904.6,
     "y": 1105.7
    },
-   "402": {
+   "403": {
     "node_type": "multimarker",
     "x": 4864.6,
     "y": 1103.7
    },
-   "411": {
+   "412": {
     "node_type": "midmarker",
     "x": 1903.4,
     "y": 1421.8
    },
-   "412": {
-    "node_type": "multimarker",
-    "x": 1904.4,
-    "y": 1401.8
-   },
    "413": {
     "node_type": "multimarker",
-    "x": 1902.4,
+    "x": 1903.4,
+    "y": 1401.8
+   },
+   "414": {
+    "node_type": "multimarker",
+    "x": 1903.4,
     "y": 1441.8
    },
    "422": {
@@ -10649,192 +10669,192 @@
    },
    "559": {
     "node_type": "multimarker",
-    "x": 2345.0,
+    "x": 2344.3,
     "y": 1571.7
    },
    "560": {
     "node_type": "multimarker",
-    "x": 2345.0,
+    "x": 2345.7,
     "y": 1531.7
    },
-   "568": {
+   "569": {
     "node_type": "midmarker",
     "x": 5284.9,
     "y": 2764.1
    },
-   "569": {
+   "570": {
     "node_type": "multimarker",
     "x": 5304.9,
     "y": 2763.6
    },
-   "570": {
+   "571": {
     "node_type": "multimarker",
     "x": 5264.9,
     "y": 2764.6
    },
-   "581": {
+   "582": {
     "node_type": "midmarker",
     "x": 2190.9,
     "y": 759.7
    },
-   "582": {
+   "583": {
     "node_type": "multimarker",
     "x": 2171.1,
     "y": 762.3
    },
-   "583": {
+   "584": {
     "node_type": "multimarker",
     "x": 2210.7,
     "y": 757.1
    },
-   "590": {
+   "591": {
     "node_type": "midmarker",
     "x": 1603.4,
     "y": 3325.1
    },
-   "591": {
-    "node_type": "multimarker",
-    "x": 1583.4,
-    "y": 3324.3
-   },
    "592": {
     "node_type": "multimarker",
-    "x": 1623.4,
-    "y": 3325.9
+    "x": 1583.4,
+    "y": 3325.0
    },
-   "601": {
+   "593": {
+    "node_type": "multimarker",
+    "x": 1623.4,
+    "y": 3325.2
+   },
+   "604": {
     "node_type": "midmarker",
     "x": 4412.6,
     "y": 2947.0
    },
-   "602": {
+   "605": {
     "node_type": "multimarker",
-    "x": 4411.5,
+    "x": 4412.6,
     "y": 2927.0
    },
-   "603": {
+   "606": {
     "node_type": "multimarker",
-    "x": 4413.7,
+    "x": 4412.6,
     "y": 2967.0
    },
-   "612": {
+   "614": {
     "node_type": "midmarker",
     "x": 405.1,
     "y": 895.3
    },
-   "613": {
+   "615": {
     "node_type": "multimarker",
     "x": 407.5,
     "y": 875.4
    },
-   "614": {
+   "616": {
     "node_type": "multimarker",
     "x": 402.7,
     "y": 915.2
    },
-   "621": {
+   "623": {
     "node_type": "midmarker",
     "x": 3077.5,
     "y": 1490.2
    },
-   "622": {
+   "624": {
     "node_type": "multimarker",
     "x": 3097.0,
     "y": 1494.7
    },
-   "623": {
+   "625": {
     "node_type": "multimarker",
     "x": 3058.0,
     "y": 1485.7
    },
-   "630": {
+   "632": {
     "node_type": "midmarker",
     "x": 1903.4,
     "y": 964.0
    },
-   "631": {
+   "633": {
     "node_type": "multimarker",
     "x": 1902.5,
     "y": 984.0
    },
-   "632": {
+   "634": {
     "node_type": "multimarker",
     "x": 1904.3,
     "y": 944.0
    },
-   "641": {
+   "643": {
     "node_type": "midmarker",
     "x": 3744.0,
     "y": 1143.0
    },
-   "642": {
+   "644": {
     "node_type": "multimarker",
     "x": 3763.5,
     "y": 1147.7
    },
-   "643": {
+   "645": {
     "node_type": "multimarker",
     "x": 3724.5,
     "y": 1138.3
    },
-   "650": {
+   "652": {
     "node_type": "midmarker",
     "x": 5641.4,
     "y": 1949.5
    },
-   "651": {
+   "653": {
     "node_type": "multimarker",
     "x": 5632.7,
     "y": 1931.5
    },
-   "652": {
+   "654": {
     "node_type": "multimarker",
     "x": 5650.1,
     "y": 1967.5
    },
-   "659": {
+   "661": {
     "node_type": "midmarker",
     "x": 3744.0,
     "y": 2725.9
    },
-   "660": {
+   "662": {
     "node_type": "multimarker",
     "x": 3763.5,
     "y": 2730.2
    },
-   "661": {
+   "663": {
     "node_type": "multimarker",
     "x": 3724.5,
     "y": 2721.6
    },
-   "668": {
+   "670": {
     "node_type": "midmarker",
     "x": 4826.2,
     "y": 3136.2
    },
-   "669": {
+   "671": {
     "node_type": "multimarker",
     "x": 4846.2,
-    "y": 3135.1
+    "y": 3136.0
    },
-   "670": {
+   "672": {
     "node_type": "multimarker",
     "x": 4806.2,
-    "y": 3137.3
+    "y": 3136.4
    },
-   "679": {
+   "680": {
     "node_type": "midmarker",
     "x": 5166.2,
     "y": 836.2
    },
-   "680": {
-    "node_type": "multimarker",
-    "x": 5165.1,
-    "y": 856.2
-   },
    "681": {
     "node_type": "multimarker",
-    "x": 5167.3,
+    "x": 5166.2,
+    "y": 856.2
+   },
+   "682": {
+    "node_type": "multimarker",
+    "x": 5166.2,
     "y": 816.2
    },
    "690": {
@@ -10874,87 +10894,87 @@
    },
    "713": {
     "node_type": "multimarker",
-    "x": 748.8,
+    "x": 747.7,
     "y": 1627.7
    },
    "714": {
     "node_type": "multimarker",
-    "x": 746.6,
+    "x": 747.7,
     "y": 1587.7
    },
-   "723": {
+   "722": {
     "node_type": "midmarker",
     "x": 738.0,
     "y": 2597.1
    },
-   "724": {
+   "723": {
     "node_type": "multimarker",
     "x": 758.0,
     "y": 2596.1
    },
-   "725": {
+   "724": {
     "node_type": "multimarker",
     "x": 718.0,
     "y": 2598.1
    },
-   "734": {
+   "733": {
     "node_type": "midmarker",
     "x": 738.0,
     "y": 2390.6
    },
-   "735": {
+   "734": {
     "node_type": "multimarker",
     "x": 718.0,
     "y": 2391.6
    },
-   "736": {
+   "735": {
     "node_type": "multimarker",
     "x": 758.0,
     "y": 2389.6
    },
-   "745": {
+   "744": {
     "node_type": "midmarker",
     "x": 4821.3,
     "y": 2764.1
    },
-   "746": {
+   "745": {
     "node_type": "multimarker",
     "x": 4841.3,
-    "y": 2765.2
+    "y": 2764.3
    },
-   "747": {
+   "746": {
     "node_type": "multimarker",
     "x": 4801.3,
-    "y": 2763.0
+    "y": 2763.9
    },
-   "756": {
+   "754": {
     "node_type": "midmarker",
     "x": 1674.0,
     "y": 759.7
    },
-   "757": {
+   "755": {
     "node_type": "multimarker",
     "x": 1693.9,
     "y": 757.5
    },
-   "758": {
+   "756": {
     "node_type": "multimarker",
     "x": 1654.1,
     "y": 761.9
    },
-   "765": {
+   "763": {
     "node_type": "midmarker",
     "x": 1087.6,
     "y": 3114.5
    },
-   "766": {
+   "764": {
     "node_type": "multimarker",
-    "x": 1088.8,
+    "x": 1088.5,
     "y": 3134.5
    },
-   "767": {
+   "765": {
     "node_type": "multimarker",
-    "x": 1086.4,
+    "x": 1086.7,
     "y": 3094.5
    },
    "776": {
@@ -10979,177 +10999,177 @@
    },
    "786": {
     "node_type": "multimarker",
-    "x": 6030.7,
+    "x": 6029.6,
     "y": 1267.4
    },
    "787": {
     "node_type": "multimarker",
-    "x": 6028.3,
+    "x": 6029.4,
     "y": 1307.4
    },
-   "796": {
+   "795": {
     "node_type": "midmarker",
     "x": 1087.6,
     "y": 2803.5
    },
-   "797": {
+   "796": {
     "node_type": "multimarker",
     "x": 1084.0,
     "y": 2823.2
    },
-   "798": {
+   "797": {
     "node_type": "multimarker",
     "x": 1091.2,
     "y": 2783.8
    },
-   "809": {
+   "808": {
     "node_type": "midmarker",
     "x": 5641.4,
     "y": 1628.9
    },
-   "810": {
+   "809": {
     "node_type": "multimarker",
     "x": 5632.4,
     "y": 1646.8
    },
-   "811": {
+   "810": {
     "node_type": "multimarker",
     "x": 5650.4,
     "y": 1611.0
    },
-   "818": {
+   "817": {
     "node_type": "midmarker",
     "x": 1087.6,
     "y": 1274.2
    },
-   "819": {
+   "818": {
     "node_type": "multimarker",
     "x": 1086.4,
     "y": 1294.2
    },
-   "820": {
+   "819": {
     "node_type": "multimarker",
     "x": 1088.8,
     "y": 1254.2
    },
-   "829": {
+   "828": {
     "node_type": "midmarker",
     "x": 3744.0,
     "y": 3067.8
    },
-   "830": {
+   "829": {
     "node_type": "multimarker",
     "x": 3763.5,
     "y": 3063.4
    },
-   "831": {
+   "830": {
     "node_type": "multimarker",
     "x": 3724.5,
     "y": 3072.2
    },
-   "838": {
+   "837": {
     "node_type": "midmarker",
     "x": 1624.4,
     "y": 2261.0
    },
-   "839": {
+   "838": {
     "node_type": "multimarker",
     "x": 1604.4,
     "y": 2260.3
    },
-   "840": {
+   "839": {
     "node_type": "multimarker",
     "x": 1644.4,
     "y": 2261.7
    },
-   "849": {
+   "848": {
     "node_type": "midmarker",
     "x": 3077.5,
     "y": 1143.0
    },
-   "850": {
+   "849": {
     "node_type": "multimarker",
     "x": 3097.0,
     "y": 1138.6
    },
-   "851": {
+   "850": {
     "node_type": "multimarker",
     "x": 3058.0,
     "y": 1147.4
    },
-   "858": {
+   "857": {
     "node_type": "midmarker",
     "x": 4890.6,
     "y": 1949.5
    },
-   "859": {
+   "858": {
     "node_type": "multimarker",
     "x": 4882.0,
     "y": 1967.5
    },
-   "860": {
+   "859": {
     "node_type": "multimarker",
     "x": 4899.2,
     "y": 1931.5
    },
-   "867": {
+   "866": {
     "node_type": "midmarker",
     "x": 1903.4,
     "y": 3098.1
    },
-   "868": {
+   "867": {
     "node_type": "multimarker",
-    "x": 1904.6,
+    "x": 1904.3,
     "y": 3118.1
    },
-   "869": {
+   "868": {
     "node_type": "multimarker",
-    "x": 1902.2,
+    "x": 1902.5,
     "y": 3078.1
    },
-   "878": {
+   "879": {
     "node_type": "midmarker",
     "x": 3077.5,
     "y": 2725.9
    },
-   "879": {
+   "880": {
     "node_type": "multimarker",
     "x": 3097.1,
     "y": 2722.0
    },
-   "880": {
+   "881": {
     "node_type": "multimarker",
     "x": 3057.9,
     "y": 2729.8
    },
-   "887": {
+   "888": {
     "node_type": "midmarker",
     "x": 1903.4,
     "y": 2803.5
    },
-   "888": {
+   "889": {
     "node_type": "multimarker",
     "x": 1907.3,
     "y": 2823.1
    },
-   "889": {
+   "890": {
     "node_type": "multimarker",
     "x": 1899.5,
     "y": 2783.9
    },
-   "900": {
+   "901": {
     "node_type": "midmarker",
     "x": 1087.6,
     "y": 1607.7
    },
-   "901": {
-    "node_type": "multimarker",
-    "x": 1086.5,
-    "y": 1627.7
-   },
    "902": {
     "node_type": "multimarker",
-    "x": 1088.7,
+    "x": 1087.6,
+    "y": 1627.7
+   },
+   "903": {
+    "node_type": "multimarker",
+    "x": 1087.6,
     "y": 1587.7
    },
    "911": {
@@ -11160,101 +11180,101 @@
    "912": {
     "node_type": "multimarker",
     "x": 809.3,
-    "y": 3324.5
+    "y": 3325.3
    },
    "913": {
     "node_type": "multimarker",
     "x": 849.3,
-    "y": 3326.3
+    "y": 3325.5
    },
-   "922": {
+   "924": {
     "node_type": "midmarker",
     "x": 4890.6,
     "y": 1628.9
    },
-   "923": {
+   "925": {
     "node_type": "multimarker",
     "x": 4881.9,
     "y": 1610.9
    },
-   "924": {
+   "926": {
     "node_type": "multimarker",
     "x": 4899.3,
     "y": 1646.9
    },
-   "931": {
+   "933": {
     "node_type": "midmarker",
     "x": 3077.5,
     "y": 3067.8
    },
-   "932": {
+   "934": {
     "node_type": "multimarker",
     "x": 3097.1,
     "y": 3071.9
    },
-   "933": {
+   "935": {
     "node_type": "multimarker",
     "x": 3057.9,
     "y": 3063.7
    },
-   "940": {
+   "942": {
     "node_type": "midmarker",
     "x": 747.7,
     "y": 895.3
    },
-   "941": {
+   "943": {
     "node_type": "multimarker",
     "x": 750.2,
     "y": 875.5
    },
-   "942": {
+   "944": {
     "node_type": "multimarker",
     "x": 745.2,
     "y": 915.1
    },
-   "949": {
+   "951": {
     "node_type": "midmarker",
     "x": 5378.6,
     "y": 927.9
    },
-   "950": {
+   "952": {
     "node_type": "multimarker",
     "x": 5395.2,
     "y": 916.7
    },
-   "951": {
+   "953": {
     "node_type": "multimarker",
     "x": 5362.0,
     "y": 939.1
    }
   },
   "text_labels": {
-   "960": {
+   "962": {
     "text": "Mitochondria",
     "x": 2820.9,
     "y": 578.2
    },
-   "961": {
+   "963": {
     "text": "Lysosome",
     "x": 4320.4,
     "y": 2612.8
    },
-   "962": {
+   "964": {
     "text": "Peroxisome",
     "x": 2803.2,
     "y": 2258.8
    },
-   "963": {
+   "965": {
     "text": "Endoplasmic reticulum",
     "x": 4459.7,
     "y": 574.0
    },
-   "964": {
+   "966": {
     "text": "Cytosol",
     "x": 274.5,
     "y": 576.1
    },
-   "965": {
+   "967": {
     "text": "Estrogen metabolism",
     "x": 3018.4,
     "y": 364.5

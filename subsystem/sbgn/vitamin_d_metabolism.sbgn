@@ -3,7 +3,7 @@
   <map id="vitamin_d_metabolism" version="http://identifiers.org/combine.specifications/sbgn.pd.level-1.version-1.3">
     <glyph class="compartment" id="comp1">
       <label text="Mitochondria"/>
-      <bbox x="1935.8" y="497.5" w="2232.2" h="1834.0"/>
+      <bbox x="1935.8" y="497.5" w="2232.2" h="2294.0"/>
     </glyph>
     <glyph class="simple chemical" id="met1" compartmentRef="comp1">
       <label text="H+"/>
@@ -40,6 +40,7 @@
     </glyph>
     <glyph class="simple chemical" id="met8" compartmentRef="comp1">
       <label text="calcitriol"/>
+      <clone/>
       <bbox x="3532.3" y="1537.8" w="60.0" h="40.0"/>
     </glyph>
     <glyph class="simple chemical" id="met9" compartmentRef="comp1">
@@ -82,6 +83,7 @@
     </glyph>
     <glyph class="simple chemical" id="met17" compartmentRef="comp1">
       <label text="calcitetrol"/>
+      <clone/>
       <bbox x="3471.6" y="1991.3" w="60.0" h="40.0"/>
     </glyph>
     <glyph class="simple chemical" id="met18" compartmentRef="comp1">
@@ -120,6 +122,7 @@
     </glyph>
     <glyph class="simple chemical" id="met25" compartmentRef="comp1">
       <label text="(24R)-24,25-dihydroxycalciol"/>
+      <clone/>
       <bbox x="3063.6" y="1991.3" w="60.0" h="40.0"/>
     </glyph>
     <glyph class="simple chemical" id="met26" compartmentRef="comp1">
@@ -509,124 +512,194 @@
       <label text="calcitriol"/>
       <bbox x="1409.4" y="2213.7" w="60.0" h="40.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met106">
-      <label text="O2"/>
-      <clone/>
-      <bbox x="778.2" y="871.2" w="14.0" h="14.0"/>
-    </glyph>
-    <glyph class="simple chemical" id="met107">
-      <label text="NADPH"/>
-      <clone/>
-      <bbox x="778.2" y="921.2" w="14.0" h="14.0"/>
-    </glyph>
-    <glyph class="simple chemical" id="met108">
-      <label text="24,25,26,27-Tetranor-23-Oxo-Hydroxyvitamin D3"/>
-      <bbox x="845.2" y="782.5" w="60.0" h="40.0"/>
-    </glyph>
-    <glyph class="simple chemical" id="met109">
-      <label text="H2O"/>
-      <clone/>
-      <bbox x="778.2" y="1101.2" w="14.0" h="14.0"/>
-    </glyph>
-    <glyph class="simple chemical" id="met110">
-      <label text="calcitroic acid"/>
-      <bbox x="845.2" y="1182.5" w="60.0" h="40.0"/>
-    </glyph>
-    <glyph class="simple chemical" id="met111">
-      <label text="NADP+"/>
-      <clone/>
-      <bbox x="778.2" y="1151.2" w="14.0" h="14.0"/>
-    </glyph>
-    <glyph class="simple chemical" id="met112" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met106" compartmentRef="comp1">
       <label text="H2O"/>
       <clone/>
       <bbox x="2731.7" y="1460.8" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met113" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met107" compartmentRef="comp1">
       <label text="NADP+"/>
       <clone/>
       <bbox x="2651.7" y="1460.8" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met114" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met108" compartmentRef="comp1">
       <label text="H+"/>
       <clone/>
       <bbox x="2954.2" y="1460.8" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met115" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met109" compartmentRef="comp1">
       <label text="O2"/>
       <clone/>
       <bbox x="3034.2" y="1460.8" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met116" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met110" compartmentRef="comp1">
       <label text="NADPH"/>
       <clone/>
       <bbox x="2955.2" y="1416.0" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met117">
+    <glyph class="simple chemical" id="met111">
       <label text="previtamin D3"/>
       <bbox x="1066.5" y="1393.9" w="60.0" h="40.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met118">
+    <glyph class="simple chemical" id="met112">
       <label text="tachysterol 3"/>
       <bbox x="706.3" y="1567.0" w="60.0" h="40.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met119">
+    <glyph class="simple chemical" id="met113">
       <label text="lumisterol 3"/>
       <bbox x="706.3" y="1393.9" w="60.0" h="40.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met120" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met114" compartmentRef="comp1">
       <label text="O2"/>
       <clone/>
       <bbox x="3867.2" y="1020.2" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met121" compartmentRef="comp1">
-      <label text="24,25,26,27-Tetranor-23-Oxo-Hydroxyvitamin D3"/>
+    <glyph class="simple chemical" id="met115" compartmentRef="comp1">
+      <label text="1-hydroxy-23-oxo-24,25,26,27-tetranorvitamin D3"/>
       <bbox x="3967.0" y="1097.2" w="60.0" h="40.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met122" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met116" compartmentRef="comp1">
       <label text="NADPH"/>
       <clone/>
       <bbox x="3947.2" y="1020.2" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met123" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met117" compartmentRef="comp1">
       <label text="H2O"/>
       <clone/>
       <bbox x="3687.2" y="1020.2" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met124" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met118" compartmentRef="comp1">
       <label text="NADP+"/>
       <clone/>
       <bbox x="3607.2" y="1020.2" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met125" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met119" compartmentRef="comp1">
       <label text="H+"/>
       <clone/>
       <bbox x="2119.5" y="1821.3" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met126" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met120" compartmentRef="comp1">
       <label text="NADP+"/>
       <clone/>
       <bbox x="2119.5" y="1769.9" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met127" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met121" compartmentRef="comp1">
       <label text="NADPH"/>
       <clone/>
       <bbox x="2227.5" y="1860.6" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met128" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met122" compartmentRef="comp1">
       <label text="H+"/>
       <clone/>
       <bbox x="2422.0" y="2030.0" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met129" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met123" compartmentRef="comp1">
       <label text="NADP+"/>
       <clone/>
       <bbox x="2422.0" y="1978.6" w="14.0" h="14.0"/>
     </glyph>
-    <glyph class="simple chemical" id="met130" compartmentRef="comp1">
+    <glyph class="simple chemical" id="met124" compartmentRef="comp1">
       <label text="NADPH"/>
       <clone/>
       <bbox x="2421.5" y="2125.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met125" compartmentRef="comp1">
+      <label text="calcitriol"/>
+      <clone/>
+      <bbox x="3305.8" y="777.5" w="60.0" h="40.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met126" compartmentRef="comp1">
+      <label text="calcitetrol"/>
+      <clone/>
+      <bbox x="3725.8" y="777.5" w="60.0" h="40.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met127" compartmentRef="comp1">
+      <label text="H+"/>
+      <clone/>
+      <bbox x="3485.1" y="759.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met128" compartmentRef="comp1">
+      <label text="NADPH"/>
+      <clone/>
+      <bbox x="3452.8" y="852.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met129" compartmentRef="comp1">
+      <label text="O2"/>
+      <clone/>
+      <bbox x="3498.8" y="886.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met130" compartmentRef="comp1">
+      <label text="H2O"/>
+      <clone/>
+      <bbox x="3592.5" y="759.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met131" compartmentRef="comp1">
+      <label text="NADP+"/>
+      <clone/>
+      <bbox x="3624.8" y="852.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met132" compartmentRef="comp1">
+      <label text="(24R)-24,25-dihydroxycalciol"/>
+      <clone/>
+      <bbox x="2605.8" y="2477.5" w="60.0" h="40.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met133" compartmentRef="comp1">
+      <label text="25-hydroxy-24-oxocalciol"/>
+      <bbox x="3025.8" y="2477.5" w="60.0" h="40.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met134" compartmentRef="comp1">
+      <label text="H+"/>
+      <clone/>
+      <bbox x="2785.1" y="2459.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met135" compartmentRef="comp1">
+      <label text="NADPH"/>
+      <clone/>
+      <bbox x="2752.8" y="2552.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met136" compartmentRef="comp1">
+      <label text="O2"/>
+      <clone/>
+      <bbox x="2798.8" y="2586.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met137" compartmentRef="comp1">
+      <label text="H2O"/>
+      <clone/>
+      <bbox x="2892.5" y="2459.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met138" compartmentRef="comp1">
+      <label text="NADP+"/>
+      <clone/>
+      <bbox x="2924.8" y="2552.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met139" compartmentRef="comp1">
+      <label text="(23S)-23,25-dihydroxy-24-oxocalciol"/>
+      <bbox x="3445.8" y="2477.5" w="60.0" h="40.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met140" compartmentRef="comp1">
+      <label text="H+"/>
+      <clone/>
+      <bbox x="3205.1" y="2459.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met141" compartmentRef="comp1">
+      <label text="NADPH"/>
+      <clone/>
+      <bbox x="3172.8" y="2552.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met142" compartmentRef="comp1">
+      <label text="O2"/>
+      <clone/>
+      <bbox x="3218.8" y="2586.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met143" compartmentRef="comp1">
+      <label text="H2O"/>
+      <clone/>
+      <bbox x="3312.5" y="2459.5" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met144" compartmentRef="comp1">
+      <label text="NADP+"/>
+      <clone/>
+      <bbox x="3344.8" y="2552.5" w="14.0" h="14.0"/>
     </glyph>
     <glyph class="macromolecule" id="gene1" compartmentRef="comp1">
       <label text="CYP24A1"/>
@@ -711,6 +784,18 @@
     <glyph class="macromolecule" id="gene21" compartmentRef="comp1">
       <label text="CYP24A1"/>
       <bbox x="3754.2" y="1177.2" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene22" compartmentRef="comp1">
+      <label text="CYP24A1"/>
+      <bbox x="3515.8" y="712.5" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene23" compartmentRef="comp1">
+      <label text="CYP24A1"/>
+      <bbox x="2815.8" y="2412.5" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene24" compartmentRef="comp1">
+      <label text="CYP24A1"/>
+      <bbox x="3235.8" y="2412.5" w="60.0" h="30.0"/>
     </glyph>
     <glyph class="process" id="process_MAR07999">
       <label text="MAR07999"/>
@@ -826,12 +911,6 @@
       <port id="process_MAR02118.1" x="1442.2" y="2044.9"/>
       <port id="process_MAR02118.2" x="1436.6" y="2094.5"/>
     </glyph>
-    <glyph class="process" id="process_MAR03435">
-      <label text="MAR03435"/>
-      <bbox x="860.2" y="1003.2" w="30.0" h="30.0"/>
-      <port id="process_MAR03435.1" x="875.2" y="993.2"/>
-      <port id="process_MAR03435.2" x="875.2" y="1043.2"/>
-    </glyph>
     <glyph class="process" id="process_MAR02130">
       <label text="MAR02130"/>
       <bbox x="2813.7" y="1542.8" w="30.0" h="30.0"/>
@@ -867,6 +946,24 @@
       <bbox x="3769.2" y="1102.2" w="30.0" h="30.0"/>
       <port id="process_MAR03436.1" x="3809.2" y="1117.2"/>
       <port id="process_MAR03436.2" x="3759.2" y="1117.2"/>
+    </glyph>
+    <glyph class="process" id="process_MAR02141">
+      <label text="MAR02141"/>
+      <bbox x="3530.8" y="782.5" w="30.0" h="30.0"/>
+      <port id="process_MAR02141.1" x="3520.9" y="800.1"/>
+      <port id="process_MAR02141.2" x="3570.7" y="794.9"/>
+    </glyph>
+    <glyph class="process" id="process_MAR20224">
+      <label text="MAR20224"/>
+      <bbox x="2830.8" y="2482.5" w="30.0" h="30.0"/>
+      <port id="process_MAR20224.1" x="2820.9" y="2500.1"/>
+      <port id="process_MAR20224.2" x="2870.7" y="2494.9"/>
+    </glyph>
+    <glyph class="process" id="process_MAR20225">
+      <label text="MAR20225"/>
+      <bbox x="3250.8" y="2482.5" w="30.0" h="30.0"/>
+      <port id="process_MAR20225.1" x="3240.9" y="2500.1"/>
+      <port id="process_MAR20225.2" x="3290.7" y="2494.9"/>
     </glyph>
     <arc class="consumption" id="process_MAR07999_c0" source="met1" target="process_MAR07999.1">
       <start x="2490.6" y="769.3"/>
@@ -1187,15 +1284,15 @@
       <start x="2193.8" y="1777.8"/>
       <end x="2197.0" y="1701.0"/>
     </arc>
-    <arc class="consumption" id="process_MAR02136_c4" source="met125" target="process_MAR02136.1">
+    <arc class="consumption" id="process_MAR02136_c4" source="met119" target="process_MAR02136.1">
       <start x="2135.9" y="1824.8"/>
       <end x="2200.2" y="1827.4"/>
     </arc>
-    <arc class="production" id="process_MAR02136_p5" source="process_MAR02136.2" target="met126">
+    <arc class="production" id="process_MAR02136_p5" source="process_MAR02136.2" target="met120">
       <start x="2193.8" y="1777.8"/>
       <end x="2135.9" y="1780.4"/>
     </arc>
-    <arc class="consumption" id="process_MAR02136_c6" source="met127" target="process_MAR02136.1">
+    <arc class="consumption" id="process_MAR02136_c6" source="met121" target="process_MAR02136.1">
       <start x="2229.5" y="1858.9"/>
       <end x="2200.2" y="1827.4"/>
     </arc>
@@ -1348,15 +1445,15 @@
       <start x="2334.0" y="2006.2"/>
       <end x="2230.0" y="2011.3"/>
     </arc>
-    <arc class="consumption" id="process_MAR02134_c4" source="met128" target="process_MAR02134.1">
+    <arc class="consumption" id="process_MAR02134_c4" source="met122" target="process_MAR02134.1">
       <start x="2419.6" y="2033.5"/>
       <end x="2383.0" y="2016.4"/>
     </arc>
-    <arc class="production" id="process_MAR02134_p5" source="process_MAR02134.2" target="met129">
+    <arc class="production" id="process_MAR02134_p5" source="process_MAR02134.2" target="met123">
       <start x="2334.0" y="2006.2"/>
       <end x="2419.6" y="1989.1"/>
     </arc>
-    <arc class="consumption" id="process_MAR02134_c6" source="met130" target="process_MAR02134.1">
+    <arc class="consumption" id="process_MAR02134_c6" source="met124" target="process_MAR02134.1">
       <start x="2423.5" y="2123.9"/>
       <end x="2383.0" y="2016.4"/>
     </arc>
@@ -1424,51 +1521,27 @@
       <start x="1349.4" y="2069.7"/>
       <end x="1439.4" y="2069.7"/>
     </arc>
-    <arc class="consumption" id="process_MAR03435_c0" source="met106" target="process_MAR03435.1">
-      <start x="796.0" y="895.0"/>
-      <end x="875.2" y="993.2"/>
-    </arc>
-    <arc class="consumption" id="process_MAR03435_c1" source="met107" target="process_MAR03435.1">
-      <start x="799.4" y="942.3"/>
-      <end x="875.2" y="993.2"/>
-    </arc>
-    <arc class="consumption" id="process_MAR03435_c2" source="met108" target="process_MAR03435.1">
-      <start x="875.2" y="825.5"/>
-      <end x="875.2" y="993.2"/>
-    </arc>
-    <arc class="production" id="process_MAR03435_p3" source="process_MAR03435.2" target="met109">
-      <start x="875.2" y="1043.2"/>
-      <end x="799.4" y="1094.0"/>
-    </arc>
-    <arc class="production" id="process_MAR03435_p4" source="process_MAR03435.2" target="met110">
-      <start x="875.2" y="1043.2"/>
-      <end x="875.2" y="1179.5"/>
-    </arc>
-    <arc class="production" id="process_MAR03435_p5" source="process_MAR03435.2" target="met111">
-      <start x="875.2" y="1043.2"/>
-      <end x="796.0" y="1141.4"/>
-    </arc>
     <arc class="production" id="process_MAR02130_p0" source="process_MAR02130.2" target="met89">
       <start x="2803.8" y="1559.4"/>
       <end x="2699.2" y="1557.8"/>
     </arc>
-    <arc class="production" id="process_MAR02130_p1" source="process_MAR02130.2" target="met112">
+    <arc class="production" id="process_MAR02130_p1" source="process_MAR02130.2" target="met106">
       <start x="2803.8" y="1559.4"/>
       <end x="2752.9" y="1481.9"/>
     </arc>
-    <arc class="production" id="process_MAR02130_p2" source="process_MAR02130.2" target="met113">
+    <arc class="production" id="process_MAR02130_p2" source="process_MAR02130.2" target="met107">
       <start x="2803.8" y="1559.4"/>
       <end x="2676.4" y="1477.1"/>
     </arc>
-    <arc class="consumption" id="process_MAR02130_c3" source="met114" target="process_MAR02130.1">
+    <arc class="consumption" id="process_MAR02130_c3" source="met108" target="process_MAR02130.1">
       <start x="2944.7" y="1479.0"/>
       <end x="2853.6" y="1556.2"/>
     </arc>
-    <arc class="consumption" id="process_MAR02130_c4" source="met115" target="process_MAR02130.1">
+    <arc class="consumption" id="process_MAR02130_c4" source="met109" target="process_MAR02130.1">
       <start x="3022.8" y="1475.6"/>
       <end x="2853.6" y="1556.2"/>
     </arc>
-    <arc class="consumption" id="process_MAR02130_c5" source="met116" target="process_MAR02130.1">
+    <arc class="consumption" id="process_MAR02130_c5" source="met110" target="process_MAR02130.1">
       <start x="2948.1" y="1437.2"/>
       <end x="2853.6" y="1556.2"/>
     </arc>
@@ -1476,16 +1549,16 @@
       <start x="3060.6" y="1557.8"/>
       <end x="2853.6" y="1556.2"/>
     </arc>
-    <arc class="production" id="process_MAR08013_c0" source="process_MAR08013.1" target="met117">
+    <arc class="production" id="process_MAR08013_c0" source="process_MAR08013.1" target="met111">
       <start x="934.7" y="1587.0"/>
       <next x="1096.5" y="1587.0"/>
       <end x="1096.5" y="1436.9"/>
     </arc>
-    <arc class="production" id="process_MAR08013_p1" source="process_MAR08013.2" target="met118">
+    <arc class="production" id="process_MAR08013_p1" source="process_MAR08013.2" target="met112">
       <start x="884.7" y="1587.0"/>
       <end x="769.3" y="1587.0"/>
     </arc>
-    <arc class="production" id="process_MAR08014_c0" source="process_MAR08014.1" target="met117">
+    <arc class="production" id="process_MAR08014_c0" source="process_MAR08014.1" target="met111">
       <start x="1253.7" y="1413.9"/>
       <end x="1129.5" y="1413.9"/>
     </arc>
@@ -1493,7 +1566,7 @@
       <start x="1303.7" y="1413.9"/>
       <end x="1406.4" y="1413.9"/>
     </arc>
-    <arc class="production" id="process_MAR08011_c0" source="process_MAR08011.1" target="met117">
+    <arc class="production" id="process_MAR08011_c0" source="process_MAR08011.1" target="met111">
       <start x="1096.5" y="1278.9"/>
       <end x="1096.5" y="1390.9"/>
     </arc>
@@ -1502,23 +1575,23 @@
       <next x="1096.5" y="1115.7"/>
       <end x="1241.2" y="1115.7"/>
     </arc>
-    <arc class="production" id="process_MAR08012_c0" source="process_MAR08012.1" target="met119">
+    <arc class="production" id="process_MAR08012_c0" source="process_MAR08012.1" target="met113">
       <start x="884.7" y="1413.9"/>
       <end x="769.3" y="1413.9"/>
     </arc>
-    <arc class="production" id="process_MAR08012_p1" source="process_MAR08012.2" target="met117">
+    <arc class="production" id="process_MAR08012_p1" source="process_MAR08012.2" target="met111">
       <start x="934.7" y="1413.9"/>
       <end x="1063.5" y="1413.9"/>
     </arc>
-    <arc class="consumption" id="process_MAR03436_c0" source="met120" target="process_MAR03436.1">
+    <arc class="consumption" id="process_MAR03436_c0" source="met114" target="process_MAR03436.1">
       <start x="3860.1" y="1041.3"/>
       <end x="3809.2" y="1117.2"/>
     </arc>
-    <arc class="consumption" id="process_MAR03436_c1" source="met121" target="process_MAR03436.1">
+    <arc class="consumption" id="process_MAR03436_c1" source="met115" target="process_MAR03436.1">
       <start x="3964.0" y="1117.2"/>
       <end x="3809.2" y="1117.2"/>
     </arc>
-    <arc class="consumption" id="process_MAR03436_c2" source="met122" target="process_MAR03436.1">
+    <arc class="consumption" id="process_MAR03436_c2" source="met116" target="process_MAR03436.1">
       <start x="3936.5" y="1036.5"/>
       <end x="3809.2" y="1117.2"/>
     </arc>
@@ -1526,17 +1599,113 @@
       <start x="3759.2" y="1117.2"/>
       <end x="3595.3" y="1117.2"/>
     </arc>
-    <arc class="production" id="process_MAR03436_p4" source="process_MAR03436.2" target="met123">
+    <arc class="production" id="process_MAR03436_p4" source="process_MAR03436.2" target="met117">
       <start x="3759.2" y="1117.2"/>
       <end x="3708.4" y="1041.3"/>
     </arc>
-    <arc class="production" id="process_MAR03436_p5" source="process_MAR03436.2" target="met124">
+    <arc class="production" id="process_MAR03436_p5" source="process_MAR03436.2" target="met118">
       <start x="3759.2" y="1117.2"/>
       <end x="3631.9" y="1036.5"/>
     </arc>
     <arc class="catalysis" id="process_MAR03436_e0" source="gene21" target="process_MAR03436">
       <start x="3784.2" y="1192.2"/>
       <end x="3784.2" y="1117.2"/>
+    </arc>
+    <arc class="consumption" id="process_MAR02141_c0" source="met125" target="process_MAR02141.1">
+      <start x="3367.8" y="797.5"/>
+      <end x="3520.9" y="800.1"/>
+    </arc>
+    <arc class="production" id="process_MAR02141_p1" source="process_MAR02141.2" target="met126">
+      <start x="3570.7" y="794.9"/>
+      <end x="3723.8" y="797.5"/>
+    </arc>
+    <arc class="consumption" id="process_MAR02141_c2" source="met127" target="process_MAR02141.1">
+      <start x="3500.8" y="771.5"/>
+      <end x="3520.9" y="800.1"/>
+    </arc>
+    <arc class="consumption" id="process_MAR02141_c3" source="met128" target="process_MAR02141.1">
+      <start x="3467.9" y="853.7"/>
+      <end x="3520.9" y="800.1"/>
+    </arc>
+    <arc class="consumption" id="process_MAR02141_c4" source="met129" target="process_MAR02141.1">
+      <start x="3509.6" y="884.3"/>
+      <end x="3520.9" y="800.1"/>
+    </arc>
+    <arc class="production" id="process_MAR02141_p5" source="process_MAR02141.2" target="met130">
+      <start x="3570.7" y="794.9"/>
+      <end x="3590.8" y="771.5"/>
+    </arc>
+    <arc class="production" id="process_MAR02141_p6" source="process_MAR02141.2" target="met131">
+      <start x="3570.7" y="794.9"/>
+      <end x="3623.7" y="853.7"/>
+    </arc>
+    <arc class="catalysis" id="process_MAR02141_e0" source="gene22" target="process_MAR02141">
+      <start x="3545.8" y="742.5"/>
+      <end x="3545.8" y="767.5"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20224_c0" source="met132" target="process_MAR20224.1">
+      <start x="2667.8" y="2497.5"/>
+      <end x="2820.9" y="2500.1"/>
+    </arc>
+    <arc class="production" id="process_MAR20224_p1" source="process_MAR20224.2" target="met133">
+      <start x="2870.7" y="2494.9"/>
+      <end x="3023.8" y="2497.5"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20224_c2" source="met134" target="process_MAR20224.1">
+      <start x="2800.8" y="2471.5"/>
+      <end x="2820.9" y="2500.1"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20224_c3" source="met135" target="process_MAR20224.1">
+      <start x="2767.9" y="2553.7"/>
+      <end x="2820.9" y="2500.1"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20224_c4" source="met136" target="process_MAR20224.1">
+      <start x="2809.6" y="2584.3"/>
+      <end x="2820.9" y="2500.1"/>
+    </arc>
+    <arc class="production" id="process_MAR20224_p5" source="process_MAR20224.2" target="met137">
+      <start x="2870.7" y="2494.9"/>
+      <end x="2890.8" y="2471.5"/>
+    </arc>
+    <arc class="production" id="process_MAR20224_p6" source="process_MAR20224.2" target="met138">
+      <start x="2870.7" y="2494.9"/>
+      <end x="2923.7" y="2553.7"/>
+    </arc>
+    <arc class="catalysis" id="process_MAR20224_e0" source="gene23" target="process_MAR20224">
+      <start x="2845.8" y="2442.5"/>
+      <end x="2845.8" y="2467.5"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20225_c0" source="met133" target="process_MAR20225.1">
+      <start x="3087.8" y="2497.5"/>
+      <end x="3240.9" y="2500.1"/>
+    </arc>
+    <arc class="production" id="process_MAR20225_p1" source="process_MAR20225.2" target="met139">
+      <start x="3290.7" y="2494.9"/>
+      <end x="3443.8" y="2497.5"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20225_c2" source="met140" target="process_MAR20225.1">
+      <start x="3220.8" y="2471.5"/>
+      <end x="3240.9" y="2500.1"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20225_c3" source="met141" target="process_MAR20225.1">
+      <start x="3187.9" y="2553.7"/>
+      <end x="3240.9" y="2500.1"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20225_c4" source="met142" target="process_MAR20225.1">
+      <start x="3229.6" y="2584.3"/>
+      <end x="3240.9" y="2500.1"/>
+    </arc>
+    <arc class="production" id="process_MAR20225_p5" source="process_MAR20225.2" target="met143">
+      <start x="3290.7" y="2494.9"/>
+      <end x="3310.8" y="2471.5"/>
+    </arc>
+    <arc class="production" id="process_MAR20225_p6" source="process_MAR20225.2" target="met144">
+      <start x="3290.7" y="2494.9"/>
+      <end x="3343.7" y="2553.7"/>
+    </arc>
+    <arc class="catalysis" id="process_MAR20225_e0" source="gene24" target="process_MAR20225">
+      <start x="3265.8" y="2442.5"/>
+      <end x="3265.8" y="2467.5"/>
     </arc>
   </map>
 </sbgn>

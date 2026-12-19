@@ -2,7 +2,7 @@
 
 This repository contains the metabolic maps of [Human-GEM](https://github.com/SysBioChalmers/Human-GEM) that [Metabolic Atlas](https://metabolicatlas.org) serves, in three formats.
 
-The maps match **Human-GEM 2.1.1**.
+The maps match **Human-GEM 2.2.0**.
 
 ### Content
 
@@ -16,7 +16,7 @@ Each folder holds the same maps in each format:
 | --- | --- | --- |
 | `svg/` | SVG | The map as Metabolic Atlas shows it. |
 | `sbgn/` | [SBGN-ML](https://sbgn.github.io) 0.3, process description | Metabolites as simple chemicals, reactions as processes, genes as macromolecules catalysing them, and compartments, at the positions of the SVG. Validated against the libsbgn schema. |
-| `escher/` | [Escher](https://escher.github.io) map (JSON, schema 1-0-0) | Metabolites and reactions where the SVG draws them, edges as Bézier curves through the SVG's bends, with stoichiometry, reversibility and gene rules from Human-GEM 2.1.1; the title and compartment headings as text labels (Escher has no compartment boxes or gene boxes). Open it in Escher with *Load map JSON*; loading the model as well (COBRA JSON) shows names and lets you overlay data. Checked with Escher's own consistency checks. |
+| `escher/` | [Escher](https://escher.github.io) map (JSON, schema 1-0-0) | Metabolites and reactions where the SVG draws them, edges as Bézier curves through the SVG's bends, with stoichiometry, reversibility and gene rules from Human-GEM 2.2.0; the title and compartment headings as text labels (Escher has no compartment boxes or gene boxes). Open it in Escher with *Load map JSON*; loading the model as well (COBRA JSON) shows names and lets you overlay data. Checked with Escher's own consistency checks. |
 
 ### How the maps are made
 
