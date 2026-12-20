@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" baseProfile="tiny" width="4817.6" height="3329.4" version="1.2" data-modelname="humanGEM" data-modelversion="2.1.1">
+<svg xmlns="http://www.w3.org/2000/svg" baseProfile="tiny" width="4817.6" height="3329.4" version="1.2" data-modelname="humanGEM" data-modelversion="2.2.0">
   <metadata>
     <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
       <rdf:Description about="license" dc:description="Copyright Department of Biology and Biological Engineering, Chalmers University of Technology. This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. Obtained from https://metabolicatlas.org" cc:license="http://creativecommons.org/licenses/by-sa/4.0/"/>
@@ -135,7 +135,6 @@
     <path class="ee MAR08319" d="M537.8 2648.8L537.8 2573.8"/>
     <path class="ee MAR08316" d="M938.3 948.3L848.3 948.3"/>
     <path class="ee MAR08271" d="M2384.4 2181.3L2294.4 2181.3"/>
-    <path class="ee MAR08277" d="M1182.4 1866.3L1092.4 1866.3"/>
     <path class="ee MAR08278" d="M1093.7 1491.0L1093.7 1566.0"/>
     <path class="ee MAR08275" d="M845.9 2211.3L845.9 2136.3"/>
     <path class="ee MAR08276" d="M1002.4 2353.3L1092.4 2353.3"/>
@@ -164,6 +163,7 @@
     <path class="ee MAR08331" d="M3627.6 1067.3L3627.6 992.3"/>
     <path class="ee MAR08298" d="M2828.3 744.9L2918.3 744.9"/>
     <path class="ee MAR08295" d="M3761.3 1238.7L3851.3 1238.7"/>
+    <path class="ee MAR08277" d="M1106.2 1882.5L1122.4 1976.3"/>
   </g>
   <g id="nodes">
     <g id="MAR08309" class="rea">
@@ -1752,12 +1752,6 @@
         B3GNT2
       </text>
     </g>
-    <g class="enz ENSG00000179913 MAR08306">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,4042.3,2247)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,4042.3,2247)">
-        B3GNT3
-      </text>
-    </g>
     <g class="enz ENSG00000156413 MAR08268">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2994.4,2483.8)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2994.4,2483.8)">
@@ -1860,12 +1854,6 @@
         FUT5
       </text>
     </g>
-    <g class="enz ENSG00000179913 MAR08277">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1152.4,1851.3)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1152.4,1851.3)">
-        B3GNT3
-      </text>
-    </g>
     <g class="enz ENSG00000170340 MAR08278">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1063.7,1476)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1063.7,1476)">
@@ -1962,22 +1950,10 @@
         ABO
       </text>
     </g>
-    <g class="enz ENSG00000179913 MAR08285">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,3109.9,1796.3)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,3109.9,1796.3)">
-        B3GNT3
-      </text>
-    </g>
     <g class="enz ENSG00000064225 MAR08337">
       <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,2904.9,1955.1)"/>
       <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,2904.9,1955.1)">
         ST3GAL6
-      </text>
-    </g>
-    <g class="enz ENSG00000179913 MAR08293">
-      <path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,3131.9,1316)"/>
-      <text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,3131.9,1316)">
-        B3GNT3
       </text>
     </g>
     <g class="enz ENSG00000174951 MAR08294">
@@ -2055,6 +2031,10 @@
     <g class="met MAM03577g MAR08287" transform="matrix(1,0,0,1,2144.4,1883.3)"><ellipse class="shape" rx="30" ry="20" fill="#9df" stroke="#333"/><text class="lbl" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" y="6">
         Ley Glycolipid
       </text></g>
+    <g class="enz ENSG00000086062 MAR08277"><path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1122.4,1976.3)"/><text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1122.4,1976.3)">B4GALT1</text></g>
+    <g class="enz ENSG00000117411 MAR08277"><path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1182.4,1976.3)"/><text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1182.4,1976.3)">B4GALT2</text></g>
+    <g class="enz ENSG00000121578 MAR08277"><path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1242.4,1976.3)"/><text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1242.4,1976.3)">B4GALT4</text></g>
+    <g class="enz ENSG00000158850 MAR08277"><path class="shape" fill="#feb" stroke="#000" d="M0 0h60v30H0z" transform="matrix(1,0,0,1,1122.4,2006.3)"/><text class="lbl" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle" x="30" y="20" transform="matrix(1,0,0,1,1122.4,2006.3)">B4GALT3</text></g>
   </g>
   <g id="license" transform="translate(-710.4,50.4)">
     <path d="M3.408.476l113.354.202c1.584 0 3-.235 3 3.16l-.14 37.33H.547V3.7C.547 2.026.71.476 3.407.476z" fill="#aab2ab" transform="matrix(1.5,0,0,1.5,5333.0,3204.0)"/>

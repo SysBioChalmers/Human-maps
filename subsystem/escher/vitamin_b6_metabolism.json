@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Vitamin B6 metabolism (Human-GEM 2.1.1)",
+  "map_name": "Vitamin B6 metabolism (Human-GEM 2.2.0)",
   "map_id": "vitamin_b6_metabolism",
-  "map_description": "Vitamin B6 metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Vitamin B6 metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -897,7 +897,7 @@
    "159": {
     "name": "pyridoxine:oxygen oxidoreductase (deaminating)",
     "bigg_id": "MAR04071",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 2255.7,
     "label_y": 1324.0,
     "gene_reaction_rule": "ENSG00000108439",
@@ -910,19 +910,19 @@
     "metabolites": [
      {
       "bigg_id": "MAM02041c",
-      "coefficient": -1.0
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM02630c",
-      "coefficient": 1.0
-     },
-     {
-      "bigg_id": "MAM02813c",
       "coefficient": -1.0
      },
      {
-      "bigg_id": "MAM02817c",
+      "bigg_id": "MAM02813c",
       "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02817c",
+      "coefficient": -1.0
      }
     ],
     "segments": {
@@ -939,32 +939,32 @@
       "b2": null
      },
      "155": {
-      "from_node_id": "38",
-      "to_node_id": "151",
+      "from_node_id": "152",
+      "to_node_id": "38",
       "b1": null,
       "b2": null
      },
      "156": {
-      "from_node_id": "9",
-      "to_node_id": "151",
+      "from_node_id": "152",
+      "to_node_id": "9",
       "b1": {
-       "x": 1104.5,
+       "x": 2217.7,
        "y": 542.6
       },
       "b2": {
-       "x": 2217.7,
+       "x": 1104.5,
        "y": 542.6
       }
      },
      "157": {
-      "from_node_id": "152",
-      "to_node_id": "39",
+      "from_node_id": "39",
+      "to_node_id": "151",
       "b1": null,
       "b2": null
      },
      "158": {
-      "from_node_id": "152",
-      "to_node_id": "4",
+      "from_node_id": "4",
+      "to_node_id": "151",
       "b1": null,
       "b2": null
      }
@@ -1520,12 +1520,12 @@
    "151": {
     "node_type": "multimarker",
     "x": 2217.7,
-    "y": 1296.5
+    "y": 1336.5
    },
    "152": {
     "node_type": "multimarker",
     "x": 2217.7,
-    "y": 1336.5
+    "y": 1296.5
    }
   },
   "text_labels": {

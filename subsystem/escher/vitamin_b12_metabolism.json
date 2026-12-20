@@ -1,49 +1,45 @@
 [
  {
-  "map_name": "Vitamin B12 metabolism (Human-GEM 2.1.1)",
+  "map_name": "Vitamin B12 metabolism (Human-GEM 2.2.0)",
   "map_id": "vitamin_b12_metabolism",
-  "map_description": "Vitamin B12 metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Vitamin B12 metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
  {
   "reactions": {
    "26": {
-    "name": "ATP:cob(I)alamin Co-beta-adenosyltransferase",
+    "name": "cob(II)alamin reduction",
     "bigg_id": "MAR08615",
-    "reversibility": true,
-    "label_x": 2216.8,
+    "reversibility": false,
+    "label_x": 2276.8,
     "label_y": 764.3,
-    "gene_reaction_rule": "ENSG00000139428 or ENSG00000151611",
+    "gene_reaction_rule": "ENSG00000139428",
     "genes": [
      {
       "bigg_id": "ENSG00000139428",
       "name": "MMAB"
-     },
-     {
-      "bigg_id": "ENSG00000151611",
-      "name": "MMAA"
      }
     ],
     "metabolites": [
      {
       "bigg_id": "MAM01598m",
-      "coefficient": 1.0
+      "coefficient": 2.0
      },
      {
       "bigg_id": "MAM01599m",
-      "coefficient": -1.0
+      "coefficient": -2.0
      },
      {
       "bigg_id": "MAM02039m",
       "coefficient": 1.0
      },
      {
-      "bigg_id": "MAM02552m",
+      "bigg_id": "MAM02554m",
       "coefficient": 1.0
      },
      {
-      "bigg_id": "MAM02553m",
+      "bigg_id": "MAM02555m",
       "coefficient": -1.0
      }
     ],
@@ -95,18 +91,14 @@
    "37": {
     "name": "ATP:cob(I)alamin Co-beta-adenosyltransferase",
     "bigg_id": "MAR08616",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 1754.5,
     "label_y": 982.3,
-    "gene_reaction_rule": "ENSG00000139428 or ENSG00000151611",
+    "gene_reaction_rule": "ENSG00000139428",
     "genes": [
      {
       "bigg_id": "ENSG00000139428",
       "name": "MMAB"
-     },
-     {
-      "bigg_id": "ENSG00000151611",
-      "name": "MMAA"
      }
     ],
     "metabolites": [
@@ -182,8 +174,13 @@
     "reversibility": false,
     "label_x": 635.2,
     "label_y": 888.6,
-    "gene_reaction_rule": "",
-    "genes": [],
+    "gene_reaction_rule": "ENSG00000124275",
+    "genes": [
+     {
+      "bigg_id": "ENSG00000124275",
+      "name": "MTRR"
+     }
+    ],
     "metabolites": [
      {
       "bigg_id": "MAM01361c",
@@ -202,11 +199,11 @@
       "coefficient": 2.0
      },
      {
-      "bigg_id": "MAM02552c",
+      "bigg_id": "MAM02554c",
       "coefficient": 1.0
      },
      {
-      "bigg_id": "MAM02553c",
+      "bigg_id": "MAM02555c",
       "coefficient": -1.0
      }
     ],
@@ -277,9 +274,9 @@
     "node_type": "metabolite",
     "x": 2366.8,
     "y": 921.8,
-    "bigg_id": "MAM02553m",
-    "name": "NADH",
-    "label_x": 2377.9,
+    "bigg_id": "MAM02555m",
+    "name": "NADPH",
+    "label_x": 2378.8,
     "label_y": 928.5,
     "node_is_primary": false
    },
@@ -307,9 +304,9 @@
     "node_type": "metabolite",
     "x": 2106.8,
     "y": 921.8,
-    "bigg_id": "MAM02552m",
-    "name": "NAD+",
-    "label_x": 2040.6,
+    "bigg_id": "MAM02554m",
+    "name": "NADP+",
+    "label_x": 2026.5,
     "label_y": 928.5,
     "node_is_primary": false
    },
@@ -367,9 +364,9 @@
     "node_type": "metabolite",
     "x": 621.1,
     "y": 738.1,
-    "bigg_id": "MAM02553c",
-    "name": "NADH",
-    "label_x": 552.2,
+    "bigg_id": "MAM02555c",
+    "name": "NADPH",
+    "label_x": 538.0,
     "label_y": 744.8,
     "node_is_primary": false
    },
@@ -397,9 +394,9 @@
     "node_type": "metabolite",
     "x": 798.8,
     "y": 696.0,
-    "bigg_id": "MAM02552c",
-    "name": "NAD+",
-    "label_x": 810.0,
+    "bigg_id": "MAM02554c",
+    "name": "NADP+",
+    "label_x": 810.8,
     "label_y": 702.7,
     "node_is_primary": false
    },

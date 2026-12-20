@@ -1,14 +1,14 @@
 [
  {
-  "map_name": "Omega-3 fatty acid metabolism (Human-GEM 2.1.1)",
+  "map_name": "Omega-3 fatty acid metabolism (Human-GEM 2.2.0)",
   "map_id": "omega_3_fatty_acid_metabolism",
-  "map_description": "Omega-3 fatty acid metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Omega-3 fatty acid metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
  {
   "reactions": {
-   "269": {
+   "286": {
     "name": "arachidonate 5-lipoxygenase (EPA)",
     "bigg_id": "MAR02565",
     "reversibility": false,
@@ -36,40 +36,40 @@
      }
     ],
     "segments": {
-     "264": {
-      "from_node_id": "262",
-      "to_node_id": "261",
+     "281": {
+      "from_node_id": "279",
+      "to_node_id": "278",
       "b1": null,
       "b2": null
      },
-     "265": {
-      "from_node_id": "261",
-      "to_node_id": "263",
+     "282": {
+      "from_node_id": "278",
+      "to_node_id": "280",
       "b1": null,
       "b2": null
      },
-     "266": {
+     "283": {
       "from_node_id": "1",
-      "to_node_id": "262",
+      "to_node_id": "279",
       "b1": null,
       "b2": null
      },
-     "267": {
+     "284": {
       "from_node_id": "2",
-      "to_node_id": "262",
+      "to_node_id": "279",
       "b1": null,
       "b2": null
      },
-     "268": {
-      "from_node_id": "263",
+     "285": {
+      "from_node_id": "280",
       "to_node_id": "3",
       "b1": null,
       "b2": null
      }
     }
    },
-   "278": {
-    "name": "prostaglandin-endoperoxide synthase (EPA)",
+   "295": {
+    "name": "prostaglandin-endoperoxide synthase (EPA to 15(R)-HpEPE)",
     "bigg_id": "MAR02566",
     "reversibility": false,
     "label_x": 5134.4,
@@ -100,44 +100,44 @@
      }
     ],
     "segments": {
-     "273": {
-      "from_node_id": "271",
-      "to_node_id": "270",
+     "290": {
+      "from_node_id": "288",
+      "to_node_id": "287",
       "b1": null,
       "b2": null
      },
-     "274": {
-      "from_node_id": "270",
-      "to_node_id": "272",
+     "291": {
+      "from_node_id": "287",
+      "to_node_id": "289",
       "b1": null,
       "b2": null
      },
-     "275": {
+     "292": {
       "from_node_id": "1",
-      "to_node_id": "271",
+      "to_node_id": "288",
       "b1": null,
       "b2": null
      },
-     "276": {
+     "293": {
       "from_node_id": "4",
-      "to_node_id": "271",
+      "to_node_id": "288",
       "b1": null,
       "b2": null
      },
-     "277": {
-      "from_node_id": "272",
+     "294": {
+      "from_node_id": "289",
       "to_node_id": "5",
       "b1": null,
       "b2": null
      }
     }
    },
-   "289": {
-    "name": "hydroxysteroid 17-beta dehydrogenase",
+   "306": {
+    "name": "hydroxysteroid 17-beta dehydrogenase (3-oxo-docosa-7,10,13,16,19-all-cis-pentaenoyl-CoA)",
     "bigg_id": "MAR02489",
     "reversibility": false,
-    "label_x": 1731.8,
-    "label_y": 806.0,
+    "label_x": 1685.9,
+    "label_y": 595.4,
     "gene_reaction_rule": "ENSG00000149084",
     "genes": [
      {
@@ -168,51 +168,51 @@
      }
     ],
     "segments": {
-     "282": {
-      "from_node_id": "280",
-      "to_node_id": "279",
+     "299": {
+      "from_node_id": "297",
+      "to_node_id": "296",
       "b1": null,
       "b2": null
      },
-     "283": {
-      "from_node_id": "279",
-      "to_node_id": "281",
+     "300": {
+      "from_node_id": "296",
+      "to_node_id": "298",
       "b1": null,
       "b2": null
      },
-     "284": {
+     "301": {
       "from_node_id": "6",
-      "to_node_id": "280",
+      "to_node_id": "297",
       "b1": null,
       "b2": null
      },
-     "285": {
+     "302": {
       "from_node_id": "7",
-      "to_node_id": "280",
+      "to_node_id": "297",
       "b1": null,
       "b2": null
      },
-     "286": {
+     "303": {
       "from_node_id": "8",
-      "to_node_id": "280",
+      "to_node_id": "297",
       "b1": null,
       "b2": null
      },
-     "287": {
-      "from_node_id": "281",
+     "304": {
+      "from_node_id": "298",
       "to_node_id": "9",
       "b1": null,
       "b2": null
      },
-     "288": {
-      "from_node_id": "281",
+     "305": {
+      "from_node_id": "298",
       "to_node_id": "10",
       "b1": null,
       "b2": null
      }
     }
    },
-   "301": {
+   "318": {
     "name": "very-long-chain 3-oxoacyl-CoA synthase (10,13,16,19-docosatetraenoyl-CoA)",
     "bigg_id": "MAR02522",
     "reversibility": false,
@@ -276,27 +276,27 @@
      }
     ],
     "segments": {
-     "293": {
-      "from_node_id": "291",
-      "to_node_id": "290",
+     "310": {
+      "from_node_id": "308",
+      "to_node_id": "307",
       "b1": null,
       "b2": null
      },
-     "294": {
-      "from_node_id": "290",
-      "to_node_id": "292",
+     "311": {
+      "from_node_id": "307",
+      "to_node_id": "309",
       "b1": null,
       "b2": null
      },
-     "295": {
+     "312": {
       "from_node_id": "11",
-      "to_node_id": "291",
+      "to_node_id": "308",
       "b1": null,
       "b2": null
      },
-     "296": {
+     "313": {
       "from_node_id": "12",
-      "to_node_id": "291",
+      "to_node_id": "308",
       "b1": {
        "x": 1946.6,
        "y": 958.6
@@ -306,33 +306,33 @@
        "y": 958.6
       }
      },
-     "297": {
+     "314": {
       "from_node_id": "13",
-      "to_node_id": "291",
+      "to_node_id": "308",
       "b1": null,
       "b2": null
      },
-     "298": {
-      "from_node_id": "292",
+     "315": {
+      "from_node_id": "309",
       "to_node_id": "14",
       "b1": null,
       "b2": null
      },
-     "299": {
-      "from_node_id": "292",
+     "316": {
+      "from_node_id": "309",
       "to_node_id": "15",
       "b1": null,
       "b2": null
      },
-     "300": {
-      "from_node_id": "292",
+     "317": {
+      "from_node_id": "309",
       "to_node_id": "16",
       "b1": null,
       "b2": null
      }
     }
    },
-   "311": {
+   "328": {
     "name": "15(R)-HEPE hydrolysis",
     "bigg_id": "MAR02567",
     "reversibility": true,
@@ -359,45 +359,45 @@
      }
     ],
     "segments": {
-     "305": {
-      "from_node_id": "303",
-      "to_node_id": "302",
+     "322": {
+      "from_node_id": "320",
+      "to_node_id": "319",
       "b1": null,
       "b2": null
      },
-     "306": {
-      "from_node_id": "302",
-      "to_node_id": "304",
+     "323": {
+      "from_node_id": "319",
+      "to_node_id": "321",
       "b1": null,
       "b2": null
      },
-     "307": {
+     "324": {
       "from_node_id": "17",
-      "to_node_id": "303",
+      "to_node_id": "320",
       "b1": null,
       "b2": null
      },
-     "308": {
+     "325": {
       "from_node_id": "18",
-      "to_node_id": "303",
+      "to_node_id": "320",
       "b1": null,
       "b2": null
      },
-     "309": {
-      "from_node_id": "304",
+     "326": {
+      "from_node_id": "321",
       "to_node_id": "5",
       "b1": null,
       "b2": null
      },
-     "310": {
-      "from_node_id": "304",
+     "327": {
+      "from_node_id": "321",
       "to_node_id": "19",
       "b1": null,
       "b2": null
      }
     }
    },
-   "321": {
+   "338": {
     "name": "arachidonate 5-lipoxygenase (15(R)-HEPE)",
     "bigg_id": "MAR02568",
     "reversibility": false,
@@ -429,50 +429,50 @@
      }
     ],
     "segments": {
-     "315": {
-      "from_node_id": "313",
-      "to_node_id": "312",
+     "332": {
+      "from_node_id": "330",
+      "to_node_id": "329",
       "b1": null,
       "b2": null
      },
-     "316": {
-      "from_node_id": "312",
-      "to_node_id": "314",
+     "333": {
+      "from_node_id": "329",
+      "to_node_id": "331",
       "b1": null,
       "b2": null
      },
-     "317": {
+     "334": {
       "from_node_id": "17",
-      "to_node_id": "313",
+      "to_node_id": "330",
       "b1": null,
       "b2": null
      },
-     "318": {
+     "335": {
       "from_node_id": "20",
-      "to_node_id": "313",
+      "to_node_id": "330",
       "b1": null,
       "b2": null
      },
-     "319": {
-      "from_node_id": "314",
+     "336": {
+      "from_node_id": "331",
       "to_node_id": "21",
       "b1": null,
       "b2": null
      },
-     "320": {
-      "from_node_id": "314",
+     "337": {
+      "from_node_id": "331",
       "to_node_id": "22",
       "b1": null,
       "b2": null
      }
     }
    },
-   "332": {
-    "name": "hydroxysteroid 17-beta dehydrogenase",
+   "349": {
+    "name": "hydroxysteroid 17-beta dehydrogenase (3-oxo-tetracosa-12,15,18,21-all-cis-tetraenoyl-CoA)",
     "bigg_id": "MAR02524",
     "reversibility": false,
     "label_x": 1870.7,
-    "label_y": 1619.1,
+    "label_y": 1709.1,
     "gene_reaction_rule": "ENSG00000149084",
     "genes": [
      {
@@ -503,44 +503,44 @@
      }
     ],
     "segments": {
-     "325": {
-      "from_node_id": "323",
-      "to_node_id": "322",
+     "342": {
+      "from_node_id": "340",
+      "to_node_id": "339",
       "b1": null,
       "b2": null
      },
-     "326": {
-      "from_node_id": "322",
-      "to_node_id": "324",
+     "343": {
+      "from_node_id": "339",
+      "to_node_id": "341",
       "b1": null,
       "b2": null
      },
-     "327": {
+     "344": {
       "from_node_id": "23",
-      "to_node_id": "323",
+      "to_node_id": "340",
       "b1": null,
       "b2": null
      },
-     "328": {
+     "345": {
       "from_node_id": "16",
-      "to_node_id": "323",
+      "to_node_id": "340",
       "b1": null,
       "b2": null
      },
-     "329": {
+     "346": {
       "from_node_id": "24",
-      "to_node_id": "323",
+      "to_node_id": "340",
       "b1": null,
       "b2": null
      },
-     "330": {
-      "from_node_id": "324",
+     "347": {
+      "from_node_id": "341",
       "to_node_id": "25",
       "b1": null,
       "b2": null
      },
-     "331": {
-      "from_node_id": "324",
+     "348": {
+      "from_node_id": "341",
       "to_node_id": "26",
       "b1": {
        "x": 1946.6,
@@ -553,25 +553,17 @@
      }
     }
    },
-   "345": {
+   "362": {
     "name": "fatty acid desaturase ((8Z,11Z,14Z,17Z)-eicosatetraenoyl-CoA)",
     "bigg_id": "MAR02484",
     "reversibility": false,
     "label_x": 2562.6,
-    "label_y": 595.4,
-    "gene_reaction_rule": "ENSG00000134824 or ENSG00000149485 or ENSG00000221968",
+    "label_y": 838.9,
+    "gene_reaction_rule": "ENSG00000149485",
     "genes": [
-     {
-      "bigg_id": "ENSG00000134824",
-      "name": "FADS2"
-     },
      {
       "bigg_id": "ENSG00000149485",
       "name": "FADS1"
-     },
-     {
-      "bigg_id": "ENSG00000221968",
-      "name": "FADS3"
      }
     ],
     "metabolites": [
@@ -605,33 +597,33 @@
      }
     ],
     "segments": {
-     "336": {
-      "from_node_id": "334",
-      "to_node_id": "333",
+     "353": {
+      "from_node_id": "351",
+      "to_node_id": "350",
       "b1": null,
       "b2": null
      },
-     "337": {
-      "from_node_id": "333",
-      "to_node_id": "335",
+     "354": {
+      "from_node_id": "350",
+      "to_node_id": "352",
       "b1": null,
       "b2": null
      },
-     "338": {
+     "355": {
       "from_node_id": "27",
-      "to_node_id": "334",
+      "to_node_id": "351",
       "b1": null,
       "b2": null
      },
-     "339": {
+     "356": {
       "from_node_id": "28",
-      "to_node_id": "334",
+      "to_node_id": "351",
       "b1": null,
       "b2": null
      },
-     "340": {
+     "357": {
       "from_node_id": "29",
-      "to_node_id": "334",
+      "to_node_id": "351",
       "b1": {
        "x": 2933.9,
        "y": 723.4
@@ -641,33 +633,33 @@
        "y": 723.4
       }
      },
-     "341": {
+     "358": {
       "from_node_id": "30",
-      "to_node_id": "334",
+      "to_node_id": "351",
       "b1": null,
       "b2": null
      },
-     "342": {
-      "from_node_id": "335",
+     "359": {
+      "from_node_id": "352",
       "to_node_id": "31",
       "b1": null,
       "b2": null
      },
-     "343": {
-      "from_node_id": "335",
+     "360": {
+      "from_node_id": "352",
       "to_node_id": "32",
       "b1": null,
       "b2": null
      },
-     "344": {
-      "from_node_id": "335",
+     "361": {
+      "from_node_id": "352",
       "to_node_id": "33",
       "b1": null,
       "b2": null
      }
     }
    },
-   "355": {
+   "372": {
     "name": "arachidonate 5-lipoxygenase (15(R)-HEPE)",
     "bigg_id": "MAR02561",
     "reversibility": false,
@@ -699,46 +691,46 @@
      }
     ],
     "segments": {
-     "349": {
-      "from_node_id": "347",
-      "to_node_id": "346",
+     "366": {
+      "from_node_id": "364",
+      "to_node_id": "363",
       "b1": null,
       "b2": null
      },
-     "350": {
-      "from_node_id": "346",
-      "to_node_id": "348",
+     "367": {
+      "from_node_id": "363",
+      "to_node_id": "365",
       "b1": null,
       "b2": null
      },
-     "351": {
+     "368": {
       "from_node_id": "34",
-      "to_node_id": "347",
+      "to_node_id": "364",
       "b1": null,
       "b2": null
      },
-     "352": {
+     "369": {
       "from_node_id": "35",
-      "to_node_id": "347",
+      "to_node_id": "364",
       "b1": null,
       "b2": null
      },
-     "353": {
-      "from_node_id": "348",
+     "370": {
+      "from_node_id": "365",
       "to_node_id": "36",
       "b1": null,
       "b2": null
      },
-     "354": {
-      "from_node_id": "348",
+     "371": {
+      "from_node_id": "365",
       "to_node_id": "37",
       "b1": null,
       "b2": null
      }
     }
    },
-   "364": {
-    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE)",
+   "381": {
+    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE to 15-epi-lipoxin B5)",
     "bigg_id": "MAR02562",
     "reversibility": false,
     "label_x": 1443.0,
@@ -769,27 +761,27 @@
      }
     ],
     "segments": {
-     "359": {
-      "from_node_id": "357",
-      "to_node_id": "356",
+     "376": {
+      "from_node_id": "374",
+      "to_node_id": "373",
       "b1": null,
       "b2": null
      },
-     "360": {
-      "from_node_id": "356",
-      "to_node_id": "358",
+     "377": {
+      "from_node_id": "373",
+      "to_node_id": "375",
       "b1": null,
       "b2": null
      },
-     "361": {
+     "378": {
       "from_node_id": "38",
-      "to_node_id": "357",
+      "to_node_id": "374",
       "b1": null,
       "b2": null
      },
-     "362": {
+     "379": {
       "from_node_id": "37",
-      "to_node_id": "357",
+      "to_node_id": "374",
       "b1": {
        "x": 1405.0,
        "y": 2413.0
@@ -799,20 +791,20 @@
        "y": 2413.0
       }
      },
-     "363": {
-      "from_node_id": "358",
+     "380": {
+      "from_node_id": "375",
       "to_node_id": "39",
       "b1": null,
       "b2": null
      }
     }
    },
-   "376": {
-    "name": "ELOVL fatty acid elongase",
+   "393": {
+    "name": "ELOVL fatty acid elongase ((5Z,8Z,11Z,14Z,17Z)-eicosapentaenoyl-CoA)",
     "bigg_id": "MAR02486",
     "reversibility": false,
     "label_x": 2090.2,
-    "label_y": 838.9,
+    "label_y": 873.9,
     "gene_reaction_rule": "ENSG00000012660 or ENSG00000066322 or ENSG00000118402 or ENSG00000119915 or ENSG00000164181 or ENSG00000170522 or ENSG00000197977",
     "genes": [
      {
@@ -871,58 +863,58 @@
      }
     ],
     "segments": {
-     "368": {
-      "from_node_id": "366",
-      "to_node_id": "365",
+     "385": {
+      "from_node_id": "383",
+      "to_node_id": "382",
       "b1": null,
       "b2": null
      },
-     "369": {
-      "from_node_id": "365",
-      "to_node_id": "367",
+     "386": {
+      "from_node_id": "382",
+      "to_node_id": "384",
       "b1": null,
       "b2": null
      },
-     "370": {
+     "387": {
       "from_node_id": "40",
-      "to_node_id": "366",
+      "to_node_id": "383",
       "b1": null,
       "b2": null
      },
-     "371": {
+     "388": {
       "from_node_id": "33",
-      "to_node_id": "366",
+      "to_node_id": "383",
       "b1": null,
       "b2": null
      },
-     "372": {
+     "389": {
       "from_node_id": "41",
-      "to_node_id": "366",
+      "to_node_id": "383",
       "b1": null,
       "b2": null
      },
-     "373": {
-      "from_node_id": "367",
+     "390": {
+      "from_node_id": "384",
       "to_node_id": "42",
       "b1": null,
       "b2": null
      },
-     "374": {
-      "from_node_id": "367",
+     "391": {
+      "from_node_id": "384",
       "to_node_id": "6",
       "b1": null,
       "b2": null
      },
-     "375": {
-      "from_node_id": "367",
+     "392": {
+      "from_node_id": "384",
       "to_node_id": "43",
       "b1": null,
       "b2": null
      }
     }
    },
-   "385": {
-    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE)",
+   "402": {
+    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE to 15-epi-lipoxin A5)",
     "bigg_id": "MAR02563",
     "reversibility": false,
     "label_x": 1091.9,
@@ -953,40 +945,40 @@
      }
     ],
     "segments": {
-     "380": {
-      "from_node_id": "378",
-      "to_node_id": "377",
+     "397": {
+      "from_node_id": "395",
+      "to_node_id": "394",
       "b1": null,
       "b2": null
      },
-     "381": {
-      "from_node_id": "377",
-      "to_node_id": "379",
+     "398": {
+      "from_node_id": "394",
+      "to_node_id": "396",
       "b1": null,
       "b2": null
      },
-     "382": {
+     "399": {
       "from_node_id": "44",
-      "to_node_id": "378",
+      "to_node_id": "395",
       "b1": null,
       "b2": null
      },
-     "383": {
+     "400": {
       "from_node_id": "37",
-      "to_node_id": "378",
+      "to_node_id": "395",
       "b1": null,
       "b2": null
      },
-     "384": {
-      "from_node_id": "379",
+     "401": {
+      "from_node_id": "396",
       "to_node_id": "45",
       "b1": null,
       "b2": null
      }
     }
    },
-   "396": {
-    "name": "very-long-chain enoyl-CoA reductase (trans,cis,cis,cis,cis...)",
+   "413": {
+    "name": "very-long-chain enoyl-CoA reductase (trans,cis,cis,cis,cis-2,10,13,16,19-docosapentaenoyl-CoA)",
     "bigg_id": "MAR02520",
     "reversibility": false,
     "label_x": 2258.0,
@@ -1025,44 +1017,44 @@
      }
     ],
     "segments": {
-     "389": {
-      "from_node_id": "387",
-      "to_node_id": "386",
+     "406": {
+      "from_node_id": "404",
+      "to_node_id": "403",
       "b1": null,
       "b2": null
      },
-     "390": {
-      "from_node_id": "386",
-      "to_node_id": "388",
+     "407": {
+      "from_node_id": "403",
+      "to_node_id": "405",
       "b1": null,
       "b2": null
      },
-     "391": {
+     "408": {
       "from_node_id": "46",
-      "to_node_id": "387",
+      "to_node_id": "404",
       "b1": null,
       "b2": null
      },
-     "392": {
+     "409": {
       "from_node_id": "47",
-      "to_node_id": "387",
+      "to_node_id": "404",
       "b1": null,
       "b2": null
      },
-     "393": {
+     "410": {
       "from_node_id": "48",
-      "to_node_id": "387",
+      "to_node_id": "404",
       "b1": null,
       "b2": null
      },
-     "394": {
-      "from_node_id": "388",
+     "411": {
+      "from_node_id": "405",
       "to_node_id": "49",
       "b1": null,
       "b2": null
      },
-     "395": {
-      "from_node_id": "388",
+     "412": {
+      "from_node_id": "405",
       "to_node_id": "12",
       "b1": {
        "x": 2333.9,
@@ -1075,21 +1067,17 @@
      }
     }
    },
-   "405": {
-    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase",
+   "422": {
+    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase (3(S)-hydroxy-tetracosa-12,15,18,21-all-cis-tetraenoyl-CoA)",
     "bigg_id": "MAR02526",
     "reversibility": false,
     "label_x": 1453.3,
-    "label_y": 1714.3,
-    "gene_reaction_rule": "ENSG00000074696 or ENSG00000146066 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
+    "label_y": 1624.3,
+    "gene_reaction_rule": "ENSG00000074696 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
     "genes": [
      {
       "bigg_id": "ENSG00000074696",
       "name": "HACD3"
-     },
-     {
-      "bigg_id": "ENSG00000146066",
-      "name": "HIGD2A"
      },
      {
       "bigg_id": "ENSG00000165996",
@@ -1119,21 +1107,21 @@
      }
     ],
     "segments": {
-     "400": {
-      "from_node_id": "398",
-      "to_node_id": "397",
+     "417": {
+      "from_node_id": "415",
+      "to_node_id": "414",
       "b1": null,
       "b2": null
      },
-     "401": {
-      "from_node_id": "397",
-      "to_node_id": "399",
+     "418": {
+      "from_node_id": "414",
+      "to_node_id": "416",
       "b1": null,
       "b2": null
      },
-     "402": {
+     "419": {
       "from_node_id": "26",
-      "to_node_id": "398",
+      "to_node_id": "415",
       "b1": {
        "x": 1529.2,
        "y": 1758.6
@@ -1143,26 +1131,26 @@
        "y": 1758.6
       }
      },
-     "403": {
-      "from_node_id": "399",
+     "420": {
+      "from_node_id": "416",
       "to_node_id": "50",
       "b1": null,
       "b2": null
      },
-     "404": {
-      "from_node_id": "399",
+     "421": {
+      "from_node_id": "416",
       "to_node_id": "51",
       "b1": null,
       "b2": null
      }
     }
    },
-   "416": {
-    "name": "very-long-chain enoyl-CoA reductase (trans,cis,cis,cis,cis...)",
+   "433": {
+    "name": "very-long-chain enoyl-CoA reductase (trans,cis,cis,cis,cis-2,12,15,18,21-tetracosapentaenoyl-CoA)",
     "bigg_id": "MAR02528",
     "reversibility": false,
     "label_x": 1453.3,
-    "label_y": 1222.7,
+    "label_y": 1124.2,
     "gene_reaction_rule": "ENSG00000099797 or ENSG00000205678",
     "genes": [
      {
@@ -1197,65 +1185,61 @@
      }
     ],
     "segments": {
-     "409": {
-      "from_node_id": "407",
-      "to_node_id": "406",
+     "426": {
+      "from_node_id": "424",
+      "to_node_id": "423",
       "b1": null,
       "b2": null
      },
-     "410": {
-      "from_node_id": "406",
-      "to_node_id": "408",
+     "427": {
+      "from_node_id": "423",
+      "to_node_id": "425",
       "b1": null,
       "b2": null
      },
-     "411": {
+     "428": {
       "from_node_id": "50",
-      "to_node_id": "407",
+      "to_node_id": "424",
       "b1": null,
       "b2": null
      },
-     "412": {
+     "429": {
       "from_node_id": "52",
-      "to_node_id": "407",
+      "to_node_id": "424",
       "b1": null,
       "b2": null
      },
-     "413": {
+     "430": {
       "from_node_id": "53",
-      "to_node_id": "407",
+      "to_node_id": "424",
       "b1": null,
       "b2": null
      },
-     "414": {
-      "from_node_id": "408",
+     "431": {
+      "from_node_id": "425",
       "to_node_id": "54",
       "b1": null,
       "b2": null
      },
-     "415": {
-      "from_node_id": "408",
+     "432": {
+      "from_node_id": "425",
       "to_node_id": "55",
       "b1": null,
       "b2": null
      }
     }
    },
-   "425": {
-    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase",
+   "442": {
+    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase (3(S)-hydroxy-all-cis-8,11,14,17-eicosatetraenoyl-CoA)",
     "bigg_id": "MAR02480",
     "reversibility": false,
-    "label_x": 3171.9,
-    "label_y": 1566.1,
-    "gene_reaction_rule": "ENSG00000074696 or ENSG00000146066 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
+    "label_x": 3058.0,
+    "label_y": 1430.6,
+    "gene_reaction_rule": "ENSG00000074696 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
     "genes": [
      {
       "bigg_id": "ENSG00000074696",
       "name": "HACD3"
-     },
-     {
-      "bigg_id": "ENSG00000146066",
-      "name": "HIGD2A"
      },
      {
       "bigg_id": "ENSG00000165996",
@@ -1285,39 +1269,39 @@
      }
     ],
     "segments": {
-     "420": {
-      "from_node_id": "418",
-      "to_node_id": "417",
+     "437": {
+      "from_node_id": "435",
+      "to_node_id": "434",
       "b1": null,
       "b2": null
      },
-     "421": {
-      "from_node_id": "417",
-      "to_node_id": "419",
+     "438": {
+      "from_node_id": "434",
+      "to_node_id": "436",
       "b1": null,
       "b2": null
      },
-     "422": {
+     "439": {
       "from_node_id": "56",
-      "to_node_id": "418",
+      "to_node_id": "435",
       "b1": null,
       "b2": null
      },
-     "423": {
-      "from_node_id": "419",
+     "440": {
+      "from_node_id": "436",
       "to_node_id": "57",
       "b1": null,
       "b2": null
      },
-     "424": {
-      "from_node_id": "419",
+     "441": {
+      "from_node_id": "436",
       "to_node_id": "58",
       "b1": null,
       "b2": null
      }
     }
    },
-   "436": {
+   "453": {
     "name": "very-long-chain enoyl-CoA reductase (eicosa-(2E,8Z,11Z,14Z,17Z)-pentaenoyl-CoA)",
     "bigg_id": "MAR02482",
     "reversibility": false,
@@ -1357,44 +1341,44 @@
      }
     ],
     "segments": {
-     "429": {
-      "from_node_id": "427",
-      "to_node_id": "426",
+     "446": {
+      "from_node_id": "444",
+      "to_node_id": "443",
       "b1": null,
       "b2": null
      },
-     "430": {
-      "from_node_id": "426",
-      "to_node_id": "428",
+     "447": {
+      "from_node_id": "443",
+      "to_node_id": "445",
       "b1": null,
       "b2": null
      },
-     "431": {
+     "448": {
       "from_node_id": "58",
-      "to_node_id": "427",
+      "to_node_id": "444",
       "b1": null,
       "b2": null
      },
-     "432": {
+     "449": {
       "from_node_id": "59",
-      "to_node_id": "427",
+      "to_node_id": "444",
       "b1": null,
       "b2": null
      },
-     "433": {
+     "450": {
       "from_node_id": "60",
-      "to_node_id": "427",
+      "to_node_id": "444",
       "b1": null,
       "b2": null
      },
-     "434": {
-      "from_node_id": "428",
+     "451": {
+      "from_node_id": "445",
       "to_node_id": "61",
       "b1": null,
       "b2": null
      },
-     "435": {
-      "from_node_id": "428",
+     "452": {
+      "from_node_id": "445",
       "to_node_id": "29",
       "b1": {
        "x": 3133.9,
@@ -1407,7 +1391,7 @@
      }
     }
    },
-   "446": {
+   "463": {
     "name": "15(R)-HEPE hydrolysis",
     "bigg_id": "MAR02560",
     "reversibility": true,
@@ -1434,46 +1418,46 @@
      }
     ],
     "segments": {
-     "440": {
-      "from_node_id": "438",
-      "to_node_id": "437",
+     "457": {
+      "from_node_id": "455",
+      "to_node_id": "454",
       "b1": null,
       "b2": null
      },
-     "441": {
-      "from_node_id": "437",
-      "to_node_id": "439",
+     "458": {
+      "from_node_id": "454",
+      "to_node_id": "456",
       "b1": null,
       "b2": null
      },
-     "442": {
+     "459": {
       "from_node_id": "34",
-      "to_node_id": "438",
+      "to_node_id": "455",
       "b1": null,
       "b2": null
      },
-     "443": {
+     "460": {
       "from_node_id": "62",
-      "to_node_id": "438",
+      "to_node_id": "455",
       "b1": null,
       "b2": null
      },
-     "444": {
-      "from_node_id": "439",
+     "461": {
+      "from_node_id": "456",
       "to_node_id": "63",
       "b1": null,
       "b2": null
      },
-     "445": {
-      "from_node_id": "439",
+     "462": {
+      "from_node_id": "456",
       "to_node_id": "64",
       "b1": null,
       "b2": null
      }
     }
    },
-   "455": {
-    "name": "prostaglandin-endoperoxide synthase (EPA)",
+   "472": {
+    "name": "prostaglandin-endoperoxide synthase (EPA to 15(R)-HpEPE)",
     "bigg_id": "MAR02576",
     "reversibility": false,
     "label_x": 5198.5,
@@ -1504,44 +1488,44 @@
      }
     ],
     "segments": {
-     "450": {
-      "from_node_id": "448",
-      "to_node_id": "447",
+     "467": {
+      "from_node_id": "465",
+      "to_node_id": "464",
       "b1": null,
       "b2": null
      },
-     "451": {
-      "from_node_id": "447",
-      "to_node_id": "449",
+     "468": {
+      "from_node_id": "464",
+      "to_node_id": "466",
       "b1": null,
       "b2": null
      },
-     "452": {
+     "469": {
       "from_node_id": "65",
-      "to_node_id": "448",
+      "to_node_id": "465",
       "b1": null,
       "b2": null
      },
-     "453": {
+     "470": {
       "from_node_id": "66",
-      "to_node_id": "448",
+      "to_node_id": "465",
       "b1": null,
       "b2": null
      },
-     "454": {
-      "from_node_id": "449",
+     "471": {
+      "from_node_id": "466",
       "to_node_id": "67",
       "b1": null,
       "b2": null
      }
     }
    },
-   "466": {
-    "name": "hydroxysteroid 17-beta dehydrogenase",
+   "483": {
+    "name": "hydroxysteroid 17-beta dehydrogenase (3-oxo-tetracosa-9,12,15,18,21-all-cis-pentaenoyl-CoA)",
     "bigg_id": "MAR02499",
     "reversibility": false,
-    "label_x": 958.9,
-    "label_y": 1139.3,
+    "label_x": 1072.7,
+    "label_y": 1282.3,
     "gene_reaction_rule": "ENSG00000149084",
     "genes": [
      {
@@ -1555,7 +1539,7 @@
       "coefficient": 1.0
      },
      {
-      "bigg_id": "MAM00853c",
+      "bigg_id": "MAM00902c",
       "coefficient": -1.0
      },
      {
@@ -1572,27 +1556,27 @@
      }
     ],
     "segments": {
-     "459": {
-      "from_node_id": "457",
-      "to_node_id": "456",
+     "476": {
+      "from_node_id": "474",
+      "to_node_id": "473",
       "b1": null,
       "b2": null
      },
-     "460": {
-      "from_node_id": "456",
-      "to_node_id": "458",
+     "477": {
+      "from_node_id": "473",
+      "to_node_id": "475",
       "b1": null,
       "b2": null
      },
-     "461": {
+     "478": {
       "from_node_id": "68",
-      "to_node_id": "457",
+      "to_node_id": "474",
       "b1": null,
       "b2": null
      },
-     "462": {
+     "479": {
       "from_node_id": "69",
-      "to_node_id": "457",
+      "to_node_id": "474",
       "b1": {
        "x": 1148.6,
        "y": 1024.0
@@ -1602,27 +1586,27 @@
        "y": 1024.0
       }
      },
-     "463": {
+     "480": {
       "from_node_id": "70",
-      "to_node_id": "457",
+      "to_node_id": "474",
       "b1": null,
       "b2": null
      },
-     "464": {
-      "from_node_id": "458",
+     "481": {
+      "from_node_id": "475",
       "to_node_id": "71",
       "b1": null,
       "b2": null
      },
-     "465": {
-      "from_node_id": "458",
+     "482": {
+      "from_node_id": "475",
       "to_node_id": "72",
       "b1": null,
       "b2": null
      }
     }
    },
-   "476": {
+   "493": {
     "name": "15(R)-HEPE hydrolysis",
     "bigg_id": "MAR02577",
     "reversibility": true,
@@ -1649,21 +1633,21 @@
      }
     ],
     "segments": {
-     "470": {
-      "from_node_id": "468",
-      "to_node_id": "467",
+     "487": {
+      "from_node_id": "485",
+      "to_node_id": "484",
       "b1": null,
       "b2": null
      },
-     "471": {
-      "from_node_id": "467",
-      "to_node_id": "469",
+     "488": {
+      "from_node_id": "484",
+      "to_node_id": "486",
       "b1": null,
       "b2": null
      },
-     "472": {
+     "489": {
       "from_node_id": "73",
-      "to_node_id": "468",
+      "to_node_id": "485",
       "b1": {
        "x": 4581.2,
        "y": 2954.7
@@ -1673,28 +1657,28 @@
        "y": 2954.7
       }
      },
-     "473": {
+     "490": {
       "from_node_id": "74",
-      "to_node_id": "468",
+      "to_node_id": "485",
       "b1": null,
       "b2": null
      },
-     "474": {
-      "from_node_id": "469",
+     "491": {
+      "from_node_id": "486",
       "to_node_id": "67",
       "b1": null,
       "b2": null
      },
-     "475": {
-      "from_node_id": "469",
+     "492": {
+      "from_node_id": "486",
       "to_node_id": "75",
       "b1": null,
       "b2": null
      }
     }
    },
-   "487": {
-    "name": "hydroxysteroid 17-beta dehydrogenase",
+   "504": {
+    "name": "hydroxysteroid 17-beta dehydrogenase (3-oxoeicosa-cis,cis,cis-11,14,17-trienoyl-CoA)",
     "bigg_id": "MAR02533",
     "reversibility": false,
     "label_x": 3295.8,
@@ -1729,38 +1713,38 @@
      }
     ],
     "segments": {
-     "480": {
-      "from_node_id": "478",
-      "to_node_id": "477",
+     "497": {
+      "from_node_id": "495",
+      "to_node_id": "494",
       "b1": null,
       "b2": null
      },
-     "481": {
-      "from_node_id": "477",
-      "to_node_id": "479",
+     "498": {
+      "from_node_id": "494",
+      "to_node_id": "496",
       "b1": null,
       "b2": null
      },
-     "482": {
+     "499": {
       "from_node_id": "76",
-      "to_node_id": "478",
+      "to_node_id": "495",
       "b1": null,
       "b2": null
      },
-     "483": {
+     "500": {
       "from_node_id": "77",
-      "to_node_id": "478",
+      "to_node_id": "495",
       "b1": null,
       "b2": null
      },
-     "484": {
+     "501": {
       "from_node_id": "78",
-      "to_node_id": "478",
+      "to_node_id": "495",
       "b1": null,
       "b2": null
      },
-     "485": {
-      "from_node_id": "479",
+     "502": {
+      "from_node_id": "496",
       "to_node_id": "79",
       "b1": {
        "x": 3194.0,
@@ -1771,15 +1755,15 @@
        "y": 2230.4
       }
      },
-     "486": {
-      "from_node_id": "479",
+     "503": {
+      "from_node_id": "496",
       "to_node_id": "80",
       "b1": null,
       "b2": null
      }
     }
    },
-   "497": {
+   "514": {
     "name": "arachidonate 5-lipoxygenase (15(R)-HEPE)",
     "bigg_id": "MAR02578",
     "reversibility": false,
@@ -1811,21 +1795,21 @@
      }
     ],
     "segments": {
-     "491": {
-      "from_node_id": "489",
-      "to_node_id": "488",
+     "508": {
+      "from_node_id": "506",
+      "to_node_id": "505",
       "b1": null,
       "b2": null
      },
-     "492": {
-      "from_node_id": "488",
-      "to_node_id": "490",
+     "509": {
+      "from_node_id": "505",
+      "to_node_id": "507",
       "b1": null,
       "b2": null
      },
-     "493": {
+     "510": {
       "from_node_id": "73",
-      "to_node_id": "489",
+      "to_node_id": "506",
       "b1": {
        "x": 4581.2,
        "y": 3177.8
@@ -1835,28 +1819,28 @@
        "y": 3177.8
       }
      },
-     "494": {
+     "511": {
       "from_node_id": "81",
-      "to_node_id": "489",
+      "to_node_id": "506",
       "b1": null,
       "b2": null
      },
-     "495": {
-      "from_node_id": "490",
+     "512": {
+      "from_node_id": "507",
       "to_node_id": "82",
       "b1": null,
       "b2": null
      },
-     "496": {
-      "from_node_id": "490",
+     "513": {
+      "from_node_id": "507",
       "to_node_id": "83",
       "b1": null,
       "b2": null
      }
     }
    },
-   "506": {
-    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE)",
+   "523": {
+    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE to 15-epi-lipoxin A5)",
     "bigg_id": "MAR02579",
     "reversibility": false,
     "label_x": 4950.4,
@@ -1887,53 +1871,49 @@
      }
     ],
     "segments": {
-     "501": {
-      "from_node_id": "499",
-      "to_node_id": "498",
+     "518": {
+      "from_node_id": "516",
+      "to_node_id": "515",
       "b1": null,
       "b2": null
      },
-     "502": {
-      "from_node_id": "498",
-      "to_node_id": "500",
+     "519": {
+      "from_node_id": "515",
+      "to_node_id": "517",
       "b1": null,
       "b2": null
      },
-     "503": {
+     "520": {
       "from_node_id": "82",
-      "to_node_id": "499",
+      "to_node_id": "516",
       "b1": null,
       "b2": null
      },
-     "504": {
+     "521": {
       "from_node_id": "84",
-      "to_node_id": "499",
+      "to_node_id": "516",
       "b1": null,
       "b2": null
      },
-     "505": {
-      "from_node_id": "500",
+     "522": {
+      "from_node_id": "517",
       "to_node_id": "85",
       "b1": null,
       "b2": null
      }
     }
    },
-   "515": {
-    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase",
+   "532": {
+    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase ((3S)-hydroxy-eicosa-cis,cis,cis-11,14,17-trienoyl-CoA)",
     "bigg_id": "MAR02535",
     "reversibility": false,
-    "label_x": 3244.1,
-    "label_y": 2630.4,
-    "gene_reaction_rule": "ENSG00000074696 or ENSG00000146066 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
+    "label_x": 3318.1,
+    "label_y": 2663.4,
+    "gene_reaction_rule": "ENSG00000074696 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
     "genes": [
      {
       "bigg_id": "ENSG00000074696",
       "name": "HACD3"
-     },
-     {
-      "bigg_id": "ENSG00000146066",
-      "name": "HIGD2A"
      },
      {
       "bigg_id": "ENSG00000165996",
@@ -1963,21 +1943,21 @@
      }
     ],
     "segments": {
-     "510": {
-      "from_node_id": "508",
-      "to_node_id": "507",
+     "527": {
+      "from_node_id": "525",
+      "to_node_id": "524",
       "b1": null,
       "b2": null
      },
-     "511": {
-      "from_node_id": "507",
-      "to_node_id": "509",
+     "528": {
+      "from_node_id": "524",
+      "to_node_id": "526",
       "b1": null,
       "b2": null
      },
-     "512": {
+     "529": {
       "from_node_id": "79",
-      "to_node_id": "508",
+      "to_node_id": "525",
       "b1": {
        "x": 3194.0,
        "y": 2547.9
@@ -1987,21 +1967,21 @@
        "y": 2547.9
       }
      },
-     "513": {
-      "from_node_id": "509",
+     "530": {
+      "from_node_id": "526",
       "to_node_id": "86",
       "b1": null,
       "b2": null
      },
-     "514": {
-      "from_node_id": "509",
+     "531": {
+      "from_node_id": "526",
       "to_node_id": "87",
       "b1": null,
       "b2": null
      }
     }
    },
-   "525": {
+   "542": {
     "name": "arachidonate 5-lipoxygenase (15(R)-HEPE)",
     "bigg_id": "MAR02572",
     "reversibility": false,
@@ -2033,50 +2013,50 @@
      }
     ],
     "segments": {
-     "519": {
-      "from_node_id": "517",
-      "to_node_id": "516",
+     "536": {
+      "from_node_id": "534",
+      "to_node_id": "533",
       "b1": null,
       "b2": null
      },
-     "520": {
-      "from_node_id": "516",
-      "to_node_id": "518",
+     "537": {
+      "from_node_id": "533",
+      "to_node_id": "535",
       "b1": null,
       "b2": null
      },
-     "521": {
+     "538": {
       "from_node_id": "88",
-      "to_node_id": "517",
+      "to_node_id": "534",
       "b1": null,
       "b2": null
      },
-     "522": {
+     "539": {
       "from_node_id": "89",
-      "to_node_id": "517",
+      "to_node_id": "534",
       "b1": null,
       "b2": null
      },
-     "523": {
-      "from_node_id": "518",
+     "540": {
+      "from_node_id": "535",
       "to_node_id": "90",
       "b1": null,
       "b2": null
      },
-     "524": {
-      "from_node_id": "518",
+     "541": {
+      "from_node_id": "535",
       "to_node_id": "91",
       "b1": null,
       "b2": null
      }
     }
    },
-   "538": {
-    "name": "(7Z,10Z,13Z,16Z,19Z)-docosapentaenoyl-CoA hydroxylation",
+   "555": {
+    "name": "(7Z,10Z,13Z,16Z,19Z)-docosapentaenoyl-CoA desaturation",
     "bigg_id": "MAR02495",
     "reversibility": false,
-    "label_x": 501.7,
-    "label_y": 1287.8,
+    "label_x": 387.8,
+    "label_y": 1430.8,
     "gene_reaction_rule": "",
     "genes": [],
     "metabolites": [
@@ -2110,68 +2090,68 @@
      }
     ],
     "segments": {
-     "529": {
-      "from_node_id": "527",
-      "to_node_id": "526",
+     "546": {
+      "from_node_id": "544",
+      "to_node_id": "543",
       "b1": null,
       "b2": null
      },
-     "530": {
-      "from_node_id": "526",
-      "to_node_id": "528",
+     "547": {
+      "from_node_id": "543",
+      "to_node_id": "545",
       "b1": null,
       "b2": null
      },
-     "531": {
+     "548": {
       "from_node_id": "92",
-      "to_node_id": "527",
+      "to_node_id": "544",
       "b1": null,
       "b2": null
      },
-     "532": {
+     "549": {
       "from_node_id": "93",
-      "to_node_id": "527",
+      "to_node_id": "544",
       "b1": null,
       "b2": null
      },
-     "533": {
+     "550": {
       "from_node_id": "94",
-      "to_node_id": "527",
+      "to_node_id": "544",
       "b1": null,
       "b2": null
      },
-     "534": {
+     "551": {
       "from_node_id": "95",
-      "to_node_id": "527",
+      "to_node_id": "544",
       "b1": null,
       "b2": null
      },
-     "535": {
-      "from_node_id": "528",
+     "552": {
+      "from_node_id": "545",
       "to_node_id": "96",
       "b1": null,
       "b2": null
      },
-     "536": {
-      "from_node_id": "528",
+     "553": {
+      "from_node_id": "545",
       "to_node_id": "97",
       "b1": null,
       "b2": null
      },
-     "537": {
-      "from_node_id": "528",
+     "554": {
+      "from_node_id": "545",
       "to_node_id": "98",
       "b1": null,
       "b2": null
      }
     }
    },
-   "547": {
-    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE)",
+   "564": {
+    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE to 15-epi-lipoxin A5)",
     "bigg_id": "MAR02573",
     "reversibility": false,
     "label_x": 4910.6,
-    "label_y": 834.1,
+    "label_y": 809.1,
     "gene_reaction_rule": "ENSG00000120915 or ENSG00000143819",
     "genes": [
      {
@@ -2198,40 +2178,40 @@
      }
     ],
     "segments": {
-     "542": {
-      "from_node_id": "540",
-      "to_node_id": "539",
+     "559": {
+      "from_node_id": "557",
+      "to_node_id": "556",
       "b1": null,
       "b2": null
      },
-     "543": {
-      "from_node_id": "539",
-      "to_node_id": "541",
+     "560": {
+      "from_node_id": "556",
+      "to_node_id": "558",
       "b1": null,
       "b2": null
      },
-     "544": {
+     "561": {
       "from_node_id": "90",
-      "to_node_id": "540",
+      "to_node_id": "557",
       "b1": null,
       "b2": null
      },
-     "545": {
+     "562": {
       "from_node_id": "99",
-      "to_node_id": "540",
+      "to_node_id": "557",
       "b1": null,
       "b2": null
      },
-     "546": {
-      "from_node_id": "541",
+     "563": {
+      "from_node_id": "558",
       "to_node_id": "100",
       "b1": null,
       "b2": null
      }
     }
    },
-   "556": {
-    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE)",
+   "573": {
+    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE to 15-epi-lipoxin B5)",
     "bigg_id": "MAR02574",
     "reversibility": false,
     "label_x": 4706.2,
@@ -2262,44 +2242,44 @@
      }
     ],
     "segments": {
-     "551": {
-      "from_node_id": "549",
-      "to_node_id": "548",
+     "568": {
+      "from_node_id": "566",
+      "to_node_id": "565",
       "b1": null,
       "b2": null
      },
-     "552": {
-      "from_node_id": "548",
-      "to_node_id": "550",
+     "569": {
+      "from_node_id": "565",
+      "to_node_id": "567",
       "b1": null,
       "b2": null
      },
-     "553": {
+     "570": {
       "from_node_id": "90",
-      "to_node_id": "549",
+      "to_node_id": "566",
       "b1": null,
       "b2": null
      },
-     "554": {
+     "571": {
       "from_node_id": "101",
-      "to_node_id": "549",
+      "to_node_id": "566",
       "b1": null,
       "b2": null
      },
-     "555": {
-      "from_node_id": "550",
+     "572": {
+      "from_node_id": "567",
       "to_node_id": "102",
       "b1": null,
       "b2": null
      }
     }
    },
-   "568": {
-    "name": "ELOVL fatty acid elongase",
+   "585": {
+    "name": "ELOVL fatty acid elongase ((7Z,10Z,13Z,16Z,19Z)-docosapentaenoyl-CoA)",
     "bigg_id": "MAR02497",
     "reversibility": false,
     "label_x": 655.2,
-    "label_y": 1084.5,
+    "label_y": 896.0,
     "gene_reaction_rule": "ENSG00000012660 or ENSG00000066322 or ENSG00000118402 or ENSG00000119915 or ENSG00000164181 or ENSG00000170522 or ENSG00000197977",
     "genes": [
      {
@@ -2337,7 +2317,7 @@
       "coefficient": -1.0
      },
      {
-      "bigg_id": "MAM00853c",
+      "bigg_id": "MAM00902c",
       "coefficient": 1.0
      },
      {
@@ -2358,57 +2338,57 @@
      }
     ],
     "segments": {
-     "560": {
-      "from_node_id": "558",
-      "to_node_id": "557",
+     "577": {
+      "from_node_id": "575",
+      "to_node_id": "574",
       "b1": null,
       "b2": null
      },
-     "561": {
-      "from_node_id": "557",
-      "to_node_id": "559",
+     "578": {
+      "from_node_id": "574",
+      "to_node_id": "576",
       "b1": null,
       "b2": null
      },
-     "562": {
+     "579": {
       "from_node_id": "103",
-      "to_node_id": "558",
+      "to_node_id": "575",
       "b1": null,
       "b2": null
      },
-     "563": {
+     "580": {
       "from_node_id": "92",
-      "to_node_id": "558",
+      "to_node_id": "575",
       "b1": null,
       "b2": null
      },
-     "564": {
+     "581": {
       "from_node_id": "104",
-      "to_node_id": "558",
+      "to_node_id": "575",
       "b1": null,
       "b2": null
      },
-     "565": {
-      "from_node_id": "559",
+     "582": {
+      "from_node_id": "576",
       "to_node_id": "105",
       "b1": null,
       "b2": null
      },
-     "566": {
-      "from_node_id": "559",
+     "583": {
+      "from_node_id": "576",
       "to_node_id": "106",
       "b1": null,
       "b2": null
      },
-     "567": {
-      "from_node_id": "559",
+     "584": {
+      "from_node_id": "576",
       "to_node_id": "69",
       "b1": null,
       "b2": null
      }
     }
    },
-   "580": {
+   "597": {
     "name": "very-long-chain 3-oxoacyl-CoA synthase (linolenoyl-CoA)",
     "bigg_id": "MAR02530",
     "reversibility": false,
@@ -2472,62 +2452,62 @@
      }
     ],
     "segments": {
-     "572": {
-      "from_node_id": "570",
-      "to_node_id": "569",
+     "589": {
+      "from_node_id": "587",
+      "to_node_id": "586",
       "b1": null,
       "b2": null
      },
-     "573": {
-      "from_node_id": "569",
-      "to_node_id": "571",
+     "590": {
+      "from_node_id": "586",
+      "to_node_id": "588",
       "b1": null,
       "b2": null
      },
-     "574": {
+     "591": {
       "from_node_id": "107",
-      "to_node_id": "570",
+      "to_node_id": "587",
       "b1": null,
       "b2": null
      },
-     "575": {
+     "592": {
       "from_node_id": "108",
-      "to_node_id": "570",
+      "to_node_id": "587",
       "b1": null,
       "b2": null
      },
-     "576": {
+     "593": {
       "from_node_id": "109",
-      "to_node_id": "570",
+      "to_node_id": "587",
       "b1": null,
       "b2": null
      },
-     "577": {
-      "from_node_id": "571",
+     "594": {
+      "from_node_id": "588",
       "to_node_id": "110",
       "b1": null,
       "b2": null
      },
-     "578": {
-      "from_node_id": "571",
+     "595": {
+      "from_node_id": "588",
       "to_node_id": "111",
       "b1": null,
       "b2": null
      },
-     "579": {
-      "from_node_id": "571",
+     "596": {
+      "from_node_id": "588",
       "to_node_id": "77",
       "b1": null,
       "b2": null
      }
     }
    },
-   "591": {
-    "name": "very-long-chain enoyl-CoA reductase",
+   "608": {
+    "name": "very-long-chain enoyl-CoA reductase (trans,cis,cis,cis-2,11,14,17-eicosatetraenoyl-CoA)",
     "bigg_id": "MAR02537",
     "reversibility": false,
-    "label_x": 3718.1,
-    "label_y": 2419.9,
+    "label_x": 3922.0,
+    "label_y": 2555.4,
     "gene_reaction_rule": "ENSG00000099797 or ENSG00000205678",
     "genes": [
      {
@@ -2562,44 +2542,44 @@
      }
     ],
     "segments": {
-     "584": {
-      "from_node_id": "582",
-      "to_node_id": "581",
+     "601": {
+      "from_node_id": "599",
+      "to_node_id": "598",
       "b1": null,
       "b2": null
      },
-     "585": {
-      "from_node_id": "581",
-      "to_node_id": "583",
+     "602": {
+      "from_node_id": "598",
+      "to_node_id": "600",
       "b1": null,
       "b2": null
      },
-     "586": {
+     "603": {
       "from_node_id": "87",
-      "to_node_id": "582",
+      "to_node_id": "599",
       "b1": null,
       "b2": null
      },
-     "587": {
+     "604": {
       "from_node_id": "112",
-      "to_node_id": "582",
+      "to_node_id": "599",
       "b1": null,
       "b2": null
      },
-     "588": {
+     "605": {
       "from_node_id": "113",
-      "to_node_id": "582",
+      "to_node_id": "599",
       "b1": null,
       "b2": null
      },
-     "589": {
-      "from_node_id": "583",
+     "606": {
+      "from_node_id": "600",
       "to_node_id": "114",
       "b1": null,
       "b2": null
      },
-     "590": {
-      "from_node_id": "583",
+     "607": {
+      "from_node_id": "600",
       "to_node_id": "115",
       "b1": {
        "x": 3994.0,
@@ -2612,21 +2592,17 @@
      }
     }
    },
-   "600": {
-    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase",
+   "617": {
+    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase (3(S)-hydroxy-docosa-7,10,13,16,19-all-cis-pentaenoyl-CoA)",
     "bigg_id": "MAR02491",
     "reversibility": false,
-    "label_x": 1157.7,
-    "label_y": 838.9,
-    "gene_reaction_rule": "ENSG00000074696 or ENSG00000146066 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
+    "label_x": 1143.7,
+    "label_y": 806.0,
+    "gene_reaction_rule": "ENSG00000074696 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
     "genes": [
      {
       "bigg_id": "ENSG00000074696",
       "name": "HACD3"
-     },
-     {
-      "bigg_id": "ENSG00000146066",
-      "name": "HIGD2A"
      },
      {
       "bigg_id": "ENSG00000165996",
@@ -2656,44 +2632,44 @@
      }
     ],
     "segments": {
-     "595": {
-      "from_node_id": "593",
-      "to_node_id": "592",
+     "612": {
+      "from_node_id": "610",
+      "to_node_id": "609",
       "b1": null,
       "b2": null
      },
-     "596": {
-      "from_node_id": "592",
-      "to_node_id": "594",
+     "613": {
+      "from_node_id": "609",
+      "to_node_id": "611",
       "b1": null,
       "b2": null
      },
-     "597": {
+     "614": {
       "from_node_id": "10",
-      "to_node_id": "593",
+      "to_node_id": "610",
       "b1": null,
       "b2": null
      },
-     "598": {
-      "from_node_id": "594",
+     "615": {
+      "from_node_id": "611",
       "to_node_id": "116",
       "b1": null,
       "b2": null
      },
-     "599": {
-      "from_node_id": "594",
+     "616": {
+      "from_node_id": "611",
       "to_node_id": "117",
       "b1": null,
       "b2": null
      }
     }
    },
-   "609": {
-    "name": "prostaglandin-endoperoxide synthase (EPA)",
+   "626": {
+    "name": "prostaglandin-endoperoxide synthase (EPA to 15(R)-HpEPE)",
     "bigg_id": "MAR02570",
     "reversibility": false,
-    "label_x": 5871.3,
-    "label_y": 932.7,
+    "label_x": 5757.4,
+    "label_y": 1010.7,
     "gene_reaction_rule": "ENSG00000073756 or ENSG00000095303",
     "genes": [
      {
@@ -2720,44 +2696,44 @@
      }
     ],
     "segments": {
-     "604": {
-      "from_node_id": "602",
-      "to_node_id": "601",
+     "621": {
+      "from_node_id": "619",
+      "to_node_id": "618",
       "b1": null,
       "b2": null
      },
-     "605": {
-      "from_node_id": "601",
-      "to_node_id": "603",
+     "622": {
+      "from_node_id": "618",
+      "to_node_id": "620",
       "b1": null,
       "b2": null
      },
-     "606": {
+     "623": {
       "from_node_id": "118",
-      "to_node_id": "602",
+      "to_node_id": "619",
       "b1": null,
       "b2": null
      },
-     "607": {
+     "624": {
       "from_node_id": "119",
-      "to_node_id": "602",
+      "to_node_id": "619",
       "b1": null,
       "b2": null
      },
-     "608": {
-      "from_node_id": "603",
+     "625": {
+      "from_node_id": "620",
       "to_node_id": "120",
       "b1": null,
       "b2": null
      }
     }
    },
-   "620": {
-    "name": "very-long-chain enoyl-CoA reductase",
+   "637": {
+    "name": "very-long-chain enoyl-CoA reductase (2-trans-7,10,13,16,19-all-cis-docosahexaenoyl-CoA)",
     "bigg_id": "MAR02493",
     "reversibility": false,
-    "label_x": 596.0,
-    "label_y": 806.0,
+    "label_x": 592.7,
+    "label_y": 838.9,
     "gene_reaction_rule": "ENSG00000099797 or ENSG00000205678",
     "genes": [
      {
@@ -2792,44 +2768,44 @@
      }
     ],
     "segments": {
-     "613": {
-      "from_node_id": "611",
-      "to_node_id": "610",
+     "630": {
+      "from_node_id": "628",
+      "to_node_id": "627",
       "b1": null,
       "b2": null
      },
-     "614": {
-      "from_node_id": "610",
-      "to_node_id": "612",
+     "631": {
+      "from_node_id": "627",
+      "to_node_id": "629",
       "b1": null,
       "b2": null
      },
-     "615": {
+     "632": {
       "from_node_id": "121",
-      "to_node_id": "611",
+      "to_node_id": "628",
       "b1": null,
       "b2": null
      },
-     "616": {
+     "633": {
       "from_node_id": "117",
-      "to_node_id": "611",
+      "to_node_id": "628",
       "b1": null,
       "b2": null
      },
-     "617": {
+     "634": {
       "from_node_id": "122",
-      "to_node_id": "611",
+      "to_node_id": "628",
       "b1": null,
       "b2": null
      },
-     "618": {
-      "from_node_id": "612",
+     "635": {
+      "from_node_id": "629",
       "to_node_id": "123",
       "b1": null,
       "b2": null
      },
-     "619": {
-      "from_node_id": "612",
+     "636": {
+      "from_node_id": "629",
       "to_node_id": "92",
       "b1": {
        "x": 463.7,
@@ -2842,7 +2818,7 @@
      }
     }
    },
-   "630": {
+   "647": {
     "name": "15(R)-HEPE hydrolysis",
     "bigg_id": "MAR02571",
     "reversibility": true,
@@ -2869,45 +2845,45 @@
      }
     ],
     "segments": {
-     "624": {
-      "from_node_id": "622",
-      "to_node_id": "621",
+     "641": {
+      "from_node_id": "639",
+      "to_node_id": "638",
       "b1": null,
       "b2": null
      },
-     "625": {
-      "from_node_id": "621",
-      "to_node_id": "623",
+     "642": {
+      "from_node_id": "638",
+      "to_node_id": "640",
       "b1": null,
       "b2": null
      },
-     "626": {
+     "643": {
       "from_node_id": "88",
-      "to_node_id": "622",
+      "to_node_id": "639",
       "b1": null,
       "b2": null
      },
-     "627": {
+     "644": {
       "from_node_id": "124",
-      "to_node_id": "622",
+      "to_node_id": "639",
       "b1": null,
       "b2": null
      },
-     "628": {
-      "from_node_id": "623",
+     "645": {
+      "from_node_id": "640",
       "to_node_id": "120",
       "b1": null,
       "b2": null
      },
-     "629": {
-      "from_node_id": "623",
+     "646": {
+      "from_node_id": "640",
       "to_node_id": "125",
       "b1": null,
       "b2": null
      }
     }
    },
-   "639": {
+   "656": {
     "name": "5,12,18R-TriHEPE to 5,6-epoxy,(18R)-HEPE conversion",
     "bigg_id": "MAR02587",
     "reversibility": true,
@@ -2930,40 +2906,40 @@
      }
     ],
     "segments": {
-     "634": {
-      "from_node_id": "632",
-      "to_node_id": "631",
+     "651": {
+      "from_node_id": "649",
+      "to_node_id": "648",
       "b1": null,
       "b2": null
      },
-     "635": {
-      "from_node_id": "631",
-      "to_node_id": "633",
+     "652": {
+      "from_node_id": "648",
+      "to_node_id": "650",
       "b1": null,
       "b2": null
      },
-     "636": {
+     "653": {
       "from_node_id": "126",
-      "to_node_id": "632",
+      "to_node_id": "649",
       "b1": null,
       "b2": null
      },
-     "637": {
-      "from_node_id": "633",
+     "654": {
+      "from_node_id": "650",
       "to_node_id": "127",
       "b1": null,
       "b2": null
      },
-     "638": {
-      "from_node_id": "633",
+     "655": {
+      "from_node_id": "650",
       "to_node_id": "128",
       "b1": null,
       "b2": null
      }
     }
    },
-   "650": {
-    "name": "very-long-chain enoyl-CoA reductase",
+   "667": {
+    "name": "very-long-chain enoyl-CoA reductase (trans,cis,cis,cis-2,13,16,19-docosatetraenoyl-CoA)",
     "bigg_id": "MAR02543",
     "reversibility": false,
     "label_x": 3734.0,
@@ -3002,51 +2978,51 @@
      }
     ],
     "segments": {
-     "643": {
-      "from_node_id": "641",
-      "to_node_id": "640",
+     "660": {
+      "from_node_id": "658",
+      "to_node_id": "657",
       "b1": null,
       "b2": null
      },
-     "644": {
-      "from_node_id": "640",
-      "to_node_id": "642",
+     "661": {
+      "from_node_id": "657",
+      "to_node_id": "659",
       "b1": null,
       "b2": null
      },
-     "645": {
+     "662": {
       "from_node_id": "129",
-      "to_node_id": "641",
+      "to_node_id": "658",
       "b1": null,
       "b2": null
      },
-     "646": {
+     "663": {
       "from_node_id": "130",
-      "to_node_id": "641",
+      "to_node_id": "658",
       "b1": null,
       "b2": null
      },
-     "647": {
+     "664": {
       "from_node_id": "131",
-      "to_node_id": "641",
+      "to_node_id": "658",
       "b1": null,
       "b2": null
      },
-     "648": {
-      "from_node_id": "642",
+     "665": {
+      "from_node_id": "659",
       "to_node_id": "132",
       "b1": null,
       "b2": null
      },
-     "649": {
-      "from_node_id": "642",
+     "666": {
+      "from_node_id": "659",
       "to_node_id": "133",
       "b1": null,
       "b2": null
      }
     }
    },
-   "659": {
+   "676": {
     "name": "arachidonate 5-lipoxygenase (EPA)",
     "bigg_id": "MAR02544",
     "reversibility": false,
@@ -3074,39 +3050,39 @@
      }
     ],
     "segments": {
-     "654": {
-      "from_node_id": "652",
-      "to_node_id": "651",
+     "671": {
+      "from_node_id": "669",
+      "to_node_id": "668",
       "b1": null,
       "b2": null
      },
-     "655": {
-      "from_node_id": "651",
-      "to_node_id": "653",
+     "672": {
+      "from_node_id": "668",
+      "to_node_id": "670",
       "b1": null,
       "b2": null
      },
-     "656": {
+     "673": {
       "from_node_id": "134",
-      "to_node_id": "652",
+      "to_node_id": "669",
       "b1": null,
       "b2": null
      },
-     "657": {
+     "674": {
       "from_node_id": "135",
-      "to_node_id": "652",
+      "to_node_id": "669",
       "b1": null,
       "b2": null
      },
-     "658": {
-      "from_node_id": "653",
+     "675": {
+      "from_node_id": "670",
       "to_node_id": "136",
       "b1": null,
       "b2": null
      }
     }
    },
-   "669": {
+   "686": {
     "name": "5(S)-HEPE hydrolysis",
     "bigg_id": "MAR02545",
     "reversibility": true,
@@ -3133,59 +3109,55 @@
      }
     ],
     "segments": {
-     "663": {
-      "from_node_id": "661",
-      "to_node_id": "660",
+     "680": {
+      "from_node_id": "678",
+      "to_node_id": "677",
       "b1": null,
       "b2": null
      },
-     "664": {
-      "from_node_id": "660",
-      "to_node_id": "662",
+     "681": {
+      "from_node_id": "677",
+      "to_node_id": "679",
       "b1": null,
       "b2": null
      },
-     "665": {
+     "682": {
       "from_node_id": "137",
-      "to_node_id": "661",
+      "to_node_id": "678",
       "b1": null,
       "b2": null
      },
-     "666": {
+     "683": {
       "from_node_id": "138",
-      "to_node_id": "661",
+      "to_node_id": "678",
       "b1": null,
       "b2": null
      },
-     "667": {
-      "from_node_id": "662",
+     "684": {
+      "from_node_id": "679",
       "to_node_id": "136",
       "b1": null,
       "b2": null
      },
-     "668": {
-      "from_node_id": "662",
+     "685": {
+      "from_node_id": "679",
       "to_node_id": "139",
       "b1": null,
       "b2": null
      }
     }
    },
-   "678": {
-    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase",
+   "695": {
+    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase (3(S)-hydroxy-tetracosa-9,12,15,18,21-all-cis-pentaenoyl-CoA)",
     "bigg_id": "MAR02501",
     "reversibility": false,
     "label_x": 1072.7,
-    "label_y": 1513.9,
-    "gene_reaction_rule": "ENSG00000074696 or ENSG00000146066 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
+    "label_y": 1612.4,
+    "gene_reaction_rule": "ENSG00000074696 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
     "genes": [
      {
       "bigg_id": "ENSG00000074696",
       "name": "HACD3"
-     },
-     {
-      "bigg_id": "ENSG00000146066",
-      "name": "HIGD2A"
      },
      {
       "bigg_id": "ENSG00000165996",
@@ -3215,32 +3187,32 @@
      }
     ],
     "segments": {
-     "673": {
-      "from_node_id": "671",
-      "to_node_id": "670",
+     "690": {
+      "from_node_id": "688",
+      "to_node_id": "687",
       "b1": null,
       "b2": null
      },
-     "674": {
-      "from_node_id": "670",
-      "to_node_id": "672",
+     "691": {
+      "from_node_id": "687",
+      "to_node_id": "689",
       "b1": null,
       "b2": null
      },
-     "675": {
+     "692": {
       "from_node_id": "72",
-      "to_node_id": "671",
+      "to_node_id": "688",
       "b1": null,
       "b2": null
      },
-     "676": {
-      "from_node_id": "672",
+     "693": {
+      "from_node_id": "689",
       "to_node_id": "140",
       "b1": null,
       "b2": null
      },
-     "677": {
-      "from_node_id": "672",
+     "694": {
+      "from_node_id": "689",
       "to_node_id": "141",
       "b1": {
        "x": 1148.6,
@@ -3253,7 +3225,7 @@
      }
     }
    },
-   "689": {
+   "706": {
     "name": "carbonyl reductase (NADPH) (5(S)-HEPE)",
     "bigg_id": "MAR02546",
     "reversibility": true,
@@ -3297,51 +3269,51 @@
      }
     ],
     "segments": {
-     "682": {
-      "from_node_id": "680",
-      "to_node_id": "679",
+     "699": {
+      "from_node_id": "697",
+      "to_node_id": "696",
       "b1": null,
       "b2": null
      },
-     "683": {
-      "from_node_id": "679",
-      "to_node_id": "681",
+     "700": {
+      "from_node_id": "696",
+      "to_node_id": "698",
       "b1": null,
       "b2": null
      },
-     "684": {
+     "701": {
       "from_node_id": "137",
-      "to_node_id": "680",
+      "to_node_id": "697",
       "b1": null,
       "b2": null
      },
-     "685": {
+     "702": {
       "from_node_id": "142",
-      "to_node_id": "680",
+      "to_node_id": "697",
       "b1": null,
       "b2": null
      },
-     "686": {
-      "from_node_id": "681",
+     "703": {
+      "from_node_id": "698",
       "to_node_id": "143",
       "b1": null,
       "b2": null
      },
-     "687": {
-      "from_node_id": "681",
+     "704": {
+      "from_node_id": "698",
       "to_node_id": "144",
       "b1": null,
       "b2": null
      },
-     "688": {
-      "from_node_id": "681",
+     "705": {
+      "from_node_id": "698",
       "to_node_id": "145",
       "b1": null,
       "b2": null
      }
     }
    },
-   "697": {
+   "714": {
     "name": "prostaglandin-E synthase (PGH3)",
     "bigg_id": "MAR02583",
     "reversibility": true,
@@ -3373,33 +3345,33 @@
      }
     ],
     "segments": {
-     "693": {
-      "from_node_id": "691",
-      "to_node_id": "690",
+     "710": {
+      "from_node_id": "708",
+      "to_node_id": "707",
       "b1": null,
       "b2": null
      },
-     "694": {
-      "from_node_id": "690",
-      "to_node_id": "692",
+     "711": {
+      "from_node_id": "707",
+      "to_node_id": "709",
       "b1": null,
       "b2": null
      },
-     "695": {
+     "712": {
       "from_node_id": "146",
-      "to_node_id": "691",
+      "to_node_id": "708",
       "b1": null,
       "b2": null
      },
-     "696": {
-      "from_node_id": "692",
+     "713": {
+      "from_node_id": "709",
       "to_node_id": "147",
       "b1": null,
       "b2": null
      }
     }
    },
-   "705": {
+   "722": {
     "name": "prostaglandin-E synthase (PGH3)",
     "bigg_id": "MAR02584",
     "reversibility": true,
@@ -3431,33 +3403,33 @@
      }
     ],
     "segments": {
-     "701": {
-      "from_node_id": "699",
-      "to_node_id": "698",
+     "718": {
+      "from_node_id": "716",
+      "to_node_id": "715",
       "b1": null,
       "b2": null
      },
-     "702": {
-      "from_node_id": "698",
-      "to_node_id": "700",
+     "719": {
+      "from_node_id": "715",
+      "to_node_id": "717",
       "b1": null,
       "b2": null
      },
-     "703": {
+     "720": {
       "from_node_id": "148",
-      "to_node_id": "699",
+      "to_node_id": "716",
       "b1": null,
       "b2": null
      },
-     "704": {
-      "from_node_id": "700",
+     "721": {
+      "from_node_id": "717",
       "to_node_id": "149",
       "b1": null,
       "b2": null
      }
     }
    },
-   "717": {
+   "734": {
     "name": "very-long-chain 3-oxoacyl-CoA synthase ((11Z,14Z,17Z)-eicosatrienoyl-CoA)",
     "bigg_id": "MAR02540",
     "reversibility": false,
@@ -3521,27 +3493,27 @@
      }
     ],
     "segments": {
-     "709": {
-      "from_node_id": "707",
-      "to_node_id": "706",
+     "726": {
+      "from_node_id": "724",
+      "to_node_id": "723",
       "b1": null,
       "b2": null
      },
-     "710": {
-      "from_node_id": "706",
-      "to_node_id": "708",
+     "727": {
+      "from_node_id": "723",
+      "to_node_id": "725",
       "b1": null,
       "b2": null
      },
-     "711": {
+     "728": {
       "from_node_id": "150",
-      "to_node_id": "707",
+      "to_node_id": "724",
       "b1": null,
       "b2": null
      },
-     "712": {
+     "729": {
       "from_node_id": "115",
-      "to_node_id": "707",
+      "to_node_id": "724",
       "b1": {
        "x": 3994.0,
        "y": 2874.9
@@ -3551,34 +3523,34 @@
        "y": 2874.9
       }
      },
-     "713": {
+     "730": {
       "from_node_id": "151",
-      "to_node_id": "707",
+      "to_node_id": "724",
       "b1": null,
       "b2": null
      },
-     "714": {
-      "from_node_id": "708",
+     "731": {
+      "from_node_id": "725",
       "to_node_id": "152",
       "b1": null,
       "b2": null
      },
-     "715": {
-      "from_node_id": "708",
+     "732": {
+      "from_node_id": "725",
       "to_node_id": "153",
       "b1": null,
       "b2": null
      },
-     "716": {
-      "from_node_id": "708",
+     "733": {
+      "from_node_id": "725",
       "to_node_id": "154",
       "b1": null,
       "b2": null
      }
     }
    },
-   "728": {
-    "name": "hydroxysteroid 17-beta dehydrogenase",
+   "745": {
+    "name": "hydroxysteroid 17-beta dehydrogenase (3-oxo-docosa-13,16,19-all-cis-trienoyl-CoA)",
     "bigg_id": "MAR02541",
     "reversibility": false,
     "label_x": 3318.1,
@@ -3613,44 +3585,44 @@
      }
     ],
     "segments": {
-     "721": {
-      "from_node_id": "719",
-      "to_node_id": "718",
+     "738": {
+      "from_node_id": "736",
+      "to_node_id": "735",
       "b1": null,
       "b2": null
      },
-     "722": {
-      "from_node_id": "718",
-      "to_node_id": "720",
+     "739": {
+      "from_node_id": "735",
+      "to_node_id": "737",
       "b1": null,
       "b2": null
      },
-     "723": {
+     "740": {
       "from_node_id": "153",
-      "to_node_id": "719",
+      "to_node_id": "736",
       "b1": null,
       "b2": null
      },
-     "724": {
+     "741": {
       "from_node_id": "155",
-      "to_node_id": "719",
+      "to_node_id": "736",
       "b1": null,
       "b2": null
      },
-     "725": {
+     "742": {
       "from_node_id": "156",
-      "to_node_id": "719",
+      "to_node_id": "736",
       "b1": null,
       "b2": null
      },
-     "726": {
-      "from_node_id": "720",
+     "743": {
+      "from_node_id": "737",
       "to_node_id": "157",
       "b1": null,
       "b2": null
      },
-     "727": {
-      "from_node_id": "720",
+     "744": {
+      "from_node_id": "737",
       "to_node_id": "158",
       "b1": {
        "x": 3194.0,
@@ -3663,7 +3635,7 @@
      }
     }
    },
-   "738": {
+   "755": {
     "name": "arachidonate 5-lipoxygenase ((18R)-HEPE)",
     "bigg_id": "MAR02586",
     "reversibility": false,
@@ -3695,59 +3667,55 @@
      }
     ],
     "segments": {
-     "732": {
-      "from_node_id": "730",
-      "to_node_id": "729",
+     "749": {
+      "from_node_id": "747",
+      "to_node_id": "746",
       "b1": null,
       "b2": null
      },
-     "733": {
-      "from_node_id": "729",
-      "to_node_id": "731",
+     "750": {
+      "from_node_id": "746",
+      "to_node_id": "748",
       "b1": null,
       "b2": null
      },
-     "734": {
+     "751": {
       "from_node_id": "159",
-      "to_node_id": "730",
+      "to_node_id": "747",
       "b1": null,
       "b2": null
      },
-     "735": {
+     "752": {
       "from_node_id": "160",
-      "to_node_id": "730",
+      "to_node_id": "747",
       "b1": null,
       "b2": null
      },
-     "736": {
-      "from_node_id": "731",
+     "753": {
+      "from_node_id": "748",
       "to_node_id": "161",
       "b1": null,
       "b2": null
      },
-     "737": {
-      "from_node_id": "731",
+     "754": {
+      "from_node_id": "748",
       "to_node_id": "128",
       "b1": null,
       "b2": null
      }
     }
    },
-   "747": {
-    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase",
+   "764": {
+    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase (3(S)-hydroxy-docosa-13,16,19-all-cis-trienoyl-CoA)",
     "bigg_id": "MAR02542",
     "reversibility": false,
     "label_x": 3318.1,
     "label_y": 3330.4,
-    "gene_reaction_rule": "ENSG00000074696 or ENSG00000146066 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
+    "gene_reaction_rule": "ENSG00000074696 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
     "genes": [
      {
       "bigg_id": "ENSG00000074696",
       "name": "HACD3"
-     },
-     {
-      "bigg_id": "ENSG00000146066",
-      "name": "HIGD2A"
      },
      {
       "bigg_id": "ENSG00000165996",
@@ -3777,21 +3745,21 @@
      }
     ],
     "segments": {
-     "742": {
-      "from_node_id": "740",
-      "to_node_id": "739",
+     "759": {
+      "from_node_id": "757",
+      "to_node_id": "756",
       "b1": null,
       "b2": null
      },
-     "743": {
-      "from_node_id": "739",
-      "to_node_id": "741",
+     "760": {
+      "from_node_id": "756",
+      "to_node_id": "758",
       "b1": null,
       "b2": null
      },
-     "744": {
+     "761": {
       "from_node_id": "158",
-      "to_node_id": "740",
+      "to_node_id": "757",
       "b1": {
        "x": 3194.0,
        "y": 3214.9
@@ -3801,26 +3769,26 @@
        "y": 3214.9
       }
      },
-     "745": {
-      "from_node_id": "741",
+     "762": {
+      "from_node_id": "758",
       "to_node_id": "162",
       "b1": null,
       "b2": null
      },
-     "746": {
-      "from_node_id": "741",
+     "763": {
+      "from_node_id": "758",
       "to_node_id": "129",
       "b1": null,
       "b2": null
      }
     }
    },
-   "758": {
-    "name": "very-long-chain enoyl-CoA reductase",
+   "775": {
+    "name": "very-long-chain enoyl-CoA reductase (2-trans-9,12,15,18,21-all-cis-tetracosahexaenoyl-CoA)",
     "bigg_id": "MAR02503",
     "reversibility": false,
-    "label_x": 608.6,
-    "label_y": 1771.3,
+    "label_x": 592.7,
+    "label_y": 1839.2,
     "gene_reaction_rule": "ENSG00000099797 or ENSG00000205678",
     "genes": [
      {
@@ -3855,51 +3823,51 @@
      }
     ],
     "segments": {
-     "751": {
-      "from_node_id": "749",
-      "to_node_id": "748",
+     "768": {
+      "from_node_id": "766",
+      "to_node_id": "765",
       "b1": null,
       "b2": null
      },
-     "752": {
-      "from_node_id": "748",
-      "to_node_id": "750",
+     "769": {
+      "from_node_id": "765",
+      "to_node_id": "767",
       "b1": null,
       "b2": null
      },
-     "753": {
+     "770": {
       "from_node_id": "141",
-      "to_node_id": "749",
+      "to_node_id": "766",
       "b1": null,
       "b2": null
      },
-     "754": {
+     "771": {
       "from_node_id": "163",
-      "to_node_id": "749",
+      "to_node_id": "766",
       "b1": null,
       "b2": null
      },
-     "755": {
+     "772": {
       "from_node_id": "164",
-      "to_node_id": "749",
+      "to_node_id": "766",
       "b1": null,
       "b2": null
      },
-     "756": {
-      "from_node_id": "750",
+     "773": {
+      "from_node_id": "767",
       "to_node_id": "165",
       "b1": null,
       "b2": null
      },
-     "757": {
-      "from_node_id": "750",
+     "774": {
+      "from_node_id": "767",
       "to_node_id": "166",
       "b1": null,
       "b2": null
      }
     }
    },
-   "769": {
+   "786": {
     "name": "carbonyl reductase (NADPH) (5(S)-HEPE)",
     "bigg_id": "MAR02548",
     "reversibility": true,
@@ -3943,51 +3911,51 @@
      }
     ],
     "segments": {
-     "762": {
-      "from_node_id": "760",
-      "to_node_id": "759",
+     "779": {
+      "from_node_id": "777",
+      "to_node_id": "776",
       "b1": null,
       "b2": null
      },
-     "763": {
-      "from_node_id": "759",
-      "to_node_id": "761",
+     "780": {
+      "from_node_id": "776",
+      "to_node_id": "778",
       "b1": null,
       "b2": null
      },
-     "764": {
+     "781": {
       "from_node_id": "167",
-      "to_node_id": "760",
+      "to_node_id": "777",
       "b1": null,
       "b2": null
      },
-     "765": {
+     "782": {
       "from_node_id": "168",
-      "to_node_id": "760",
+      "to_node_id": "777",
       "b1": null,
       "b2": null
      },
-     "766": {
-      "from_node_id": "761",
+     "783": {
+      "from_node_id": "778",
       "to_node_id": "169",
       "b1": null,
       "b2": null
      },
-     "767": {
-      "from_node_id": "761",
+     "784": {
+      "from_node_id": "778",
       "to_node_id": "170",
       "b1": null,
       "b2": null
      },
-     "768": {
-      "from_node_id": "761",
+     "785": {
+      "from_node_id": "778",
       "to_node_id": "171",
       "b1": null,
       "b2": null
      }
     }
    },
-   "778": {
+   "795": {
     "name": "5(S)-HpEPE to leukotriene A5 conversion",
     "bigg_id": "MAR02549",
     "reversibility": true,
@@ -4010,57 +3978,49 @@
      }
     ],
     "segments": {
-     "773": {
-      "from_node_id": "771",
-      "to_node_id": "770",
+     "790": {
+      "from_node_id": "788",
+      "to_node_id": "787",
       "b1": null,
       "b2": null
      },
-     "774": {
-      "from_node_id": "770",
-      "to_node_id": "772",
+     "791": {
+      "from_node_id": "787",
+      "to_node_id": "789",
       "b1": null,
       "b2": null
      },
-     "775": {
+     "792": {
       "from_node_id": "136",
-      "to_node_id": "771",
+      "to_node_id": "788",
       "b1": null,
       "b2": null
      },
-     "776": {
-      "from_node_id": "772",
+     "793": {
+      "from_node_id": "789",
       "to_node_id": "172",
       "b1": null,
       "b2": null
      },
-     "777": {
-      "from_node_id": "772",
+     "794": {
+      "from_node_id": "789",
       "to_node_id": "173",
       "b1": null,
       "b2": null
      }
     }
    },
-   "791": {
+   "808": {
     "name": "acyl-CoA 6-desaturase ((9Z,12Z,15Z,18Z,21Z)-tetracosapentaenoyl-CoA)",
     "bigg_id": "MAR02505",
     "reversibility": false,
     "label_x": 523.7,
-    "label_y": 1924.9,
-    "gene_reaction_rule": "ENSG00000134824 or ENSG00000149485 or ENSG00000221968",
+    "label_y": 1954.9,
+    "gene_reaction_rule": "ENSG00000134824",
     "genes": [
      {
       "bigg_id": "ENSG00000134824",
       "name": "FADS2"
-     },
-     {
-      "bigg_id": "ENSG00000149485",
-      "name": "FADS1"
-     },
-     {
-      "bigg_id": "ENSG00000221968",
-      "name": "FADS3"
      }
     ],
     "metabolites": [
@@ -4094,64 +4054,64 @@
      }
     ],
     "segments": {
-     "782": {
-      "from_node_id": "780",
-      "to_node_id": "779",
+     "799": {
+      "from_node_id": "797",
+      "to_node_id": "796",
       "b1": null,
       "b2": null
      },
-     "783": {
-      "from_node_id": "779",
-      "to_node_id": "781",
+     "800": {
+      "from_node_id": "796",
+      "to_node_id": "798",
       "b1": null,
       "b2": null
      },
-     "784": {
+     "801": {
       "from_node_id": "174",
-      "to_node_id": "780",
+      "to_node_id": "797",
       "b1": null,
       "b2": null
      },
-     "785": {
+     "802": {
       "from_node_id": "166",
-      "to_node_id": "780",
+      "to_node_id": "797",
       "b1": null,
       "b2": null
      },
-     "786": {
+     "803": {
       "from_node_id": "175",
-      "to_node_id": "780",
+      "to_node_id": "797",
       "b1": null,
       "b2": null
      },
-     "787": {
+     "804": {
       "from_node_id": "176",
-      "to_node_id": "780",
+      "to_node_id": "797",
       "b1": null,
       "b2": null
      },
-     "788": {
-      "from_node_id": "781",
+     "805": {
+      "from_node_id": "798",
       "to_node_id": "177",
       "b1": null,
       "b2": null
      },
-     "789": {
-      "from_node_id": "781",
+     "806": {
+      "from_node_id": "798",
       "to_node_id": "178",
       "b1": null,
       "b2": null
      },
-     "790": {
-      "from_node_id": "781",
+     "807": {
+      "from_node_id": "798",
       "to_node_id": "179",
       "b1": null,
       "b2": null
      }
     }
    },
-   "800": {
-    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE)",
+   "817": {
+    "name": "microsomal epoxide hydrolase (5(S),6(S)-epoxy-15(R)-HEPE to 15-epi-lipoxin B5)",
     "bigg_id": "MAR02580",
     "reversibility": false,
     "label_x": 5182.6,
@@ -4182,43 +4142,43 @@
      }
     ],
     "segments": {
-     "795": {
-      "from_node_id": "793",
-      "to_node_id": "792",
+     "812": {
+      "from_node_id": "810",
+      "to_node_id": "809",
       "b1": null,
       "b2": null
      },
-     "796": {
-      "from_node_id": "792",
-      "to_node_id": "794",
+     "813": {
+      "from_node_id": "809",
+      "to_node_id": "811",
       "b1": null,
       "b2": null
      },
-     "797": {
+     "814": {
       "from_node_id": "82",
-      "to_node_id": "793",
+      "to_node_id": "810",
       "b1": null,
       "b2": null
      },
-     "798": {
+     "815": {
       "from_node_id": "180",
-      "to_node_id": "793",
+      "to_node_id": "810",
       "b1": null,
       "b2": null
      },
-     "799": {
-      "from_node_id": "794",
+     "816": {
+      "from_node_id": "811",
       "to_node_id": "181",
       "b1": null,
       "b2": null
      }
     }
    },
-   "813": {
-    "name": "prostaglandin-endoperoxide synthase (EPA)",
+   "830": {
+    "name": "prostaglandin-endoperoxide synthase (EPA to PGH3)",
     "bigg_id": "MAR02581",
     "reversibility": false,
-    "label_x": 1695.8,
+    "label_x": 1605.8,
     "label_y": 2973.0,
     "gene_reaction_rule": "ENSG00000073756 or ENSG00000095303 or ENSG00000105254",
     "genes": [
@@ -4266,64 +4226,64 @@
      }
     ],
     "segments": {
-     "804": {
-      "from_node_id": "802",
-      "to_node_id": "801",
+     "821": {
+      "from_node_id": "819",
+      "to_node_id": "818",
       "b1": null,
       "b2": null
      },
-     "805": {
-      "from_node_id": "801",
-      "to_node_id": "803",
+     "822": {
+      "from_node_id": "818",
+      "to_node_id": "820",
       "b1": null,
       "b2": null
      },
-     "806": {
+     "823": {
       "from_node_id": "182",
-      "to_node_id": "802",
+      "to_node_id": "819",
       "b1": null,
       "b2": null
      },
-     "807": {
+     "824": {
       "from_node_id": "135",
-      "to_node_id": "802",
+      "to_node_id": "819",
       "b1": null,
       "b2": null
      },
-     "808": {
+     "825": {
       "from_node_id": "183",
-      "to_node_id": "802",
+      "to_node_id": "819",
       "b1": null,
       "b2": null
      },
-     "809": {
+     "826": {
       "from_node_id": "184",
-      "to_node_id": "802",
+      "to_node_id": "819",
       "b1": null,
       "b2": null
      },
-     "810": {
-      "from_node_id": "803",
+     "827": {
+      "from_node_id": "820",
       "to_node_id": "185",
       "b1": null,
       "b2": null
      },
-     "811": {
-      "from_node_id": "803",
+     "828": {
+      "from_node_id": "820",
       "to_node_id": "186",
       "b1": null,
       "b2": null
      },
-     "812": {
-      "from_node_id": "803",
+     "829": {
+      "from_node_id": "820",
       "to_node_id": "146",
       "b1": null,
       "b2": null
      }
     }
    },
-   "826": {
-    "name": "prostaglandin-endoperoxide synthase (EPA)",
+   "843": {
+    "name": "prostaglandin-endoperoxide synthase (EPA to PGH3)",
     "bigg_id": "MAR02582",
     "reversibility": false,
     "label_x": 5521.7,
@@ -4374,63 +4334,63 @@
      }
     ],
     "segments": {
-     "817": {
-      "from_node_id": "815",
-      "to_node_id": "814",
+     "834": {
+      "from_node_id": "832",
+      "to_node_id": "831",
       "b1": null,
       "b2": null
      },
-     "818": {
-      "from_node_id": "814",
-      "to_node_id": "816",
+     "835": {
+      "from_node_id": "831",
+      "to_node_id": "833",
       "b1": null,
       "b2": null
      },
-     "819": {
+     "836": {
       "from_node_id": "1",
-      "to_node_id": "815",
+      "to_node_id": "832",
       "b1": null,
       "b2": null
      },
-     "820": {
+     "837": {
       "from_node_id": "187",
-      "to_node_id": "815",
+      "to_node_id": "832",
       "b1": null,
       "b2": null
      },
-     "821": {
+     "838": {
       "from_node_id": "188",
-      "to_node_id": "815",
+      "to_node_id": "832",
       "b1": null,
       "b2": null
      },
-     "822": {
+     "839": {
       "from_node_id": "189",
-      "to_node_id": "815",
+      "to_node_id": "832",
       "b1": null,
       "b2": null
      },
-     "823": {
-      "from_node_id": "816",
+     "840": {
+      "from_node_id": "833",
       "to_node_id": "190",
       "b1": null,
       "b2": null
      },
-     "824": {
-      "from_node_id": "816",
+     "841": {
+      "from_node_id": "833",
       "to_node_id": "191",
       "b1": null,
       "b2": null
      },
-     "825": {
-      "from_node_id": "816",
+     "842": {
+      "from_node_id": "833",
       "to_node_id": "148",
       "b1": null,
       "b2": null
      }
     }
    },
-   "836": {
+   "853": {
     "name": "acyl-CoA oxidase ((6Z,9Z,12Z,15Z,18Z,21Z)-tetracosahexaenoyl-CoA)",
     "bigg_id": "MAR02510",
     "reversibility": false,
@@ -4466,67 +4426,55 @@
      }
     ],
     "segments": {
-     "830": {
-      "from_node_id": "828",
-      "to_node_id": "827",
+     "847": {
+      "from_node_id": "845",
+      "to_node_id": "844",
       "b1": null,
       "b2": null
      },
-     "831": {
-      "from_node_id": "827",
-      "to_node_id": "829",
+     "848": {
+      "from_node_id": "844",
+      "to_node_id": "846",
       "b1": null,
       "b2": null
      },
-     "832": {
+     "849": {
       "from_node_id": "192",
-      "to_node_id": "828",
+      "to_node_id": "845",
       "b1": null,
       "b2": null
      },
-     "833": {
+     "850": {
       "from_node_id": "193",
-      "to_node_id": "828",
+      "to_node_id": "845",
       "b1": null,
       "b2": null
      },
-     "834": {
-      "from_node_id": "829",
+     "851": {
+      "from_node_id": "846",
       "to_node_id": "194",
       "b1": null,
       "b2": null
      },
-     "835": {
-      "from_node_id": "829",
+     "852": {
+      "from_node_id": "846",
       "to_node_id": "195",
       "b1": null,
       "b2": null
      }
     }
    },
-   "845": {
+   "862": {
     "name": "enoyl-CoA hydratase (delta2-THA-CoA)",
     "bigg_id": "MAR02511",
     "reversibility": false,
     "label_x": 4721.8,
     "label_y": 2827.3,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000113790 and ENSG00000167969 and ENSG00000198721",
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
      {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
-     {
-      "bigg_id": "ENSG00000167969",
-      "name": "ECI1"
-     },
-     {
-      "bigg_id": "ENSG00000198721",
-      "name": "ECI2"
+      "bigg_id": "ENSG00000133835",
+      "name": "HSD17B4"
      }
     ],
     "metabolites": [
@@ -4544,32 +4492,32 @@
      }
     ],
     "segments": {
-     "840": {
-      "from_node_id": "838",
-      "to_node_id": "837",
+     "857": {
+      "from_node_id": "855",
+      "to_node_id": "854",
       "b1": null,
       "b2": null
      },
-     "841": {
-      "from_node_id": "837",
-      "to_node_id": "839",
+     "858": {
+      "from_node_id": "854",
+      "to_node_id": "856",
       "b1": null,
       "b2": null
      },
-     "842": {
+     "859": {
       "from_node_id": "194",
-      "to_node_id": "838",
+      "to_node_id": "855",
       "b1": null,
       "b2": null
      },
-     "843": {
+     "860": {
       "from_node_id": "196",
-      "to_node_id": "838",
+      "to_node_id": "855",
       "b1": null,
       "b2": null
      },
-     "844": {
-      "from_node_id": "839",
+     "861": {
+      "from_node_id": "856",
       "to_node_id": "197",
       "b1": {
        "x": 4569.2,
@@ -4582,7 +4530,7 @@
      }
     }
    },
-   "858": {
+   "875": {
     "name": "leukotriene-B4 20-monooxygenase (leukotriene B5)",
     "bigg_id": "MAR02555",
     "reversibility": false,
@@ -4642,68 +4590,68 @@
      }
     ],
     "segments": {
-     "849": {
-      "from_node_id": "847",
-      "to_node_id": "846",
+     "866": {
+      "from_node_id": "864",
+      "to_node_id": "863",
       "b1": null,
       "b2": null
      },
-     "850": {
-      "from_node_id": "846",
-      "to_node_id": "848",
+     "867": {
+      "from_node_id": "863",
+      "to_node_id": "865",
       "b1": null,
       "b2": null
      },
-     "851": {
+     "868": {
       "from_node_id": "198",
-      "to_node_id": "847",
+      "to_node_id": "864",
       "b1": null,
       "b2": null
      },
-     "852": {
+     "869": {
       "from_node_id": "199",
-      "to_node_id": "847",
+      "to_node_id": "864",
       "b1": null,
       "b2": null
      },
-     "853": {
+     "870": {
       "from_node_id": "200",
-      "to_node_id": "847",
+      "to_node_id": "864",
       "b1": null,
       "b2": null
      },
-     "854": {
+     "871": {
       "from_node_id": "201",
-      "to_node_id": "847",
+      "to_node_id": "864",
       "b1": null,
       "b2": null
      },
-     "855": {
-      "from_node_id": "848",
+     "872": {
+      "from_node_id": "865",
       "to_node_id": "202",
       "b1": null,
       "b2": null
      },
-     "856": {
-      "from_node_id": "848",
+     "873": {
+      "from_node_id": "865",
       "to_node_id": "203",
       "b1": null,
       "b2": null
      },
-     "857": {
-      "from_node_id": "848",
+     "874": {
+      "from_node_id": "865",
       "to_node_id": "204",
       "b1": null,
       "b2": null
      }
     }
    },
-   "869": {
-    "name": "hydroxysteroid 17-beta dehydrogenase",
+   "886": {
+    "name": "hydroxysteroid 17-beta dehydrogenase (3-keto-eicosa-8,11,14,17-all-cis-tetraenoyl-CoA)",
     "bigg_id": "MAR02478",
     "reversibility": false,
-    "label_x": 3364.1,
-    "label_y": 1820.4,
+    "label_x": 3318.1,
+    "label_y": 1823.4,
     "gene_reaction_rule": "ENSG00000149084",
     "genes": [
      {
@@ -4734,66 +4682,58 @@
      }
     ],
     "segments": {
-     "862": {
-      "from_node_id": "860",
-      "to_node_id": "859",
+     "879": {
+      "from_node_id": "877",
+      "to_node_id": "876",
       "b1": null,
       "b2": null
      },
-     "863": {
-      "from_node_id": "859",
-      "to_node_id": "861",
+     "880": {
+      "from_node_id": "876",
+      "to_node_id": "878",
       "b1": null,
       "b2": null
      },
-     "864": {
+     "881": {
       "from_node_id": "205",
-      "to_node_id": "860",
+      "to_node_id": "877",
       "b1": null,
       "b2": null
      },
-     "865": {
+     "882": {
       "from_node_id": "206",
-      "to_node_id": "860",
+      "to_node_id": "877",
       "b1": null,
       "b2": null
      },
-     "866": {
+     "883": {
       "from_node_id": "207",
-      "to_node_id": "860",
+      "to_node_id": "877",
       "b1": null,
       "b2": null
      },
-     "867": {
-      "from_node_id": "861",
+     "884": {
+      "from_node_id": "878",
       "to_node_id": "208",
       "b1": null,
       "b2": null
      },
-     "868": {
-      "from_node_id": "861",
+     "885": {
+      "from_node_id": "878",
       "to_node_id": "56",
       "b1": null,
       "b2": null
      }
     }
    },
-   "880": {
+   "897": {
     "name": "3-hydroxyacyl-CoA dehydrogenase (3-hydroxy-THA-CoA)",
     "bigg_id": "MAR02512",
     "reversibility": false,
-    "label_x": 4707.8,
-    "label_y": 2562.1,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000113790 and ENSG00000133835",
+    "label_x": 4721.8,
+    "label_y": 2351.6,
+    "gene_reaction_rule": "ENSG00000133835",
     "genes": [
-     {
-      "bigg_id": "ENSG00000060971",
-      "name": "ACAA1"
-     },
-     {
-      "bigg_id": "ENSG00000113790",
-      "name": "EHHADH"
-     },
      {
       "bigg_id": "ENSG00000133835",
       "name": "HSD17B4"
@@ -4822,27 +4762,27 @@
      }
     ],
     "segments": {
-     "873": {
-      "from_node_id": "871",
-      "to_node_id": "870",
+     "890": {
+      "from_node_id": "888",
+      "to_node_id": "887",
       "b1": null,
       "b2": null
      },
-     "874": {
-      "from_node_id": "870",
-      "to_node_id": "872",
+     "891": {
+      "from_node_id": "887",
+      "to_node_id": "889",
       "b1": null,
       "b2": null
      },
-     "875": {
+     "892": {
       "from_node_id": "209",
-      "to_node_id": "871",
+      "to_node_id": "888",
       "b1": null,
       "b2": null
      },
-     "876": {
+     "893": {
       "from_node_id": "197",
-      "to_node_id": "871",
+      "to_node_id": "888",
       "b1": {
        "x": 4569.2,
        "y": 2479.6
@@ -4852,27 +4792,27 @@
        "y": 2479.6
       }
      },
-     "877": {
-      "from_node_id": "872",
+     "894": {
+      "from_node_id": "889",
       "to_node_id": "210",
       "b1": null,
       "b2": null
      },
-     "878": {
-      "from_node_id": "872",
+     "895": {
+      "from_node_id": "889",
       "to_node_id": "211",
       "b1": null,
       "b2": null
      },
-     "879": {
-      "from_node_id": "872",
+     "896": {
+      "from_node_id": "889",
       "to_node_id": "212",
       "b1": null,
       "b2": null
      }
     }
    },
-   "890": {
+   "907": {
     "name": "gamma-glutamyltransferase (leukotriene C5)",
     "bigg_id": "MAR02556",
     "reversibility": true,
@@ -4924,59 +4864,59 @@
      }
     ],
     "segments": {
-     "884": {
-      "from_node_id": "882",
-      "to_node_id": "881",
+     "901": {
+      "from_node_id": "899",
+      "to_node_id": "898",
       "b1": null,
       "b2": null
      },
-     "885": {
-      "from_node_id": "881",
-      "to_node_id": "883",
+     "902": {
+      "from_node_id": "898",
+      "to_node_id": "900",
       "b1": null,
       "b2": null
      },
-     "886": {
+     "903": {
       "from_node_id": "213",
-      "to_node_id": "882",
+      "to_node_id": "899",
       "b1": null,
       "b2": null
      },
-     "887": {
+     "904": {
       "from_node_id": "214",
-      "to_node_id": "882",
+      "to_node_id": "899",
       "b1": null,
       "b2": null
      },
-     "888": {
-      "from_node_id": "883",
+     "905": {
+      "from_node_id": "900",
       "to_node_id": "215",
       "b1": null,
       "b2": null
      },
-     "889": {
-      "from_node_id": "883",
+     "906": {
+      "from_node_id": "900",
       "to_node_id": "216",
       "b1": null,
       "b2": null
      }
     }
    },
-   "900": {
+   "917": {
     "name": "(4Z,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl-CoA:acetyl-CoA C-acyltransferase",
     "bigg_id": "MAR02513",
     "reversibility": false,
     "label_x": 5182.6,
-    "label_y": 2595.1,
-    "gene_reaction_rule": "ENSG00000060971 and ENSG00000167306",
+    "label_y": 2565.1,
+    "gene_reaction_rule": "ENSG00000060971 or ENSG00000116171",
     "genes": [
      {
       "bigg_id": "ENSG00000060971",
       "name": "ACAA1"
      },
      {
-      "bigg_id": "ENSG00000167306",
-      "name": "MYO5B"
+      "bigg_id": "ENSG00000116171",
+      "name": "SCP2"
      }
     ],
     "metabolites": [
@@ -4998,46 +4938,46 @@
      }
     ],
     "segments": {
-     "894": {
-      "from_node_id": "892",
-      "to_node_id": "891",
+     "911": {
+      "from_node_id": "909",
+      "to_node_id": "908",
       "b1": null,
       "b2": null
      },
-     "895": {
-      "from_node_id": "891",
-      "to_node_id": "893",
+     "912": {
+      "from_node_id": "908",
+      "to_node_id": "910",
       "b1": null,
       "b2": null
      },
-     "896": {
+     "913": {
       "from_node_id": "217",
-      "to_node_id": "892",
+      "to_node_id": "909",
       "b1": null,
       "b2": null
      },
-     "897": {
+     "914": {
       "from_node_id": "211",
-      "to_node_id": "892",
+      "to_node_id": "909",
       "b1": null,
       "b2": null
      },
-     "898": {
-      "from_node_id": "893",
+     "915": {
+      "from_node_id": "910",
       "to_node_id": "218",
       "b1": null,
       "b2": null
      },
-     "899": {
-      "from_node_id": "893",
+     "916": {
+      "from_node_id": "910",
       "to_node_id": "219",
       "b1": null,
       "b2": null
      }
     }
    },
-   "909": {
-    "name": "prostaglandin-endoperoxide synthase (EPA)",
+   "926": {
+    "name": "prostaglandin-endoperoxide synthase (EPA to 15(R)-HpEPE)",
     "bigg_id": "MAR02557",
     "reversibility": false,
     "label_x": 1291.9,
@@ -5068,39 +5008,39 @@
      }
     ],
     "segments": {
-     "904": {
-      "from_node_id": "902",
-      "to_node_id": "901",
+     "921": {
+      "from_node_id": "919",
+      "to_node_id": "918",
       "b1": null,
       "b2": null
      },
-     "905": {
-      "from_node_id": "901",
-      "to_node_id": "903",
+     "922": {
+      "from_node_id": "918",
+      "to_node_id": "920",
       "b1": null,
       "b2": null
      },
-     "906": {
+     "923": {
       "from_node_id": "220",
-      "to_node_id": "902",
+      "to_node_id": "919",
       "b1": null,
       "b2": null
      },
-     "907": {
+     "924": {
       "from_node_id": "135",
-      "to_node_id": "902",
+      "to_node_id": "919",
       "b1": null,
       "b2": null
      },
-     "908": {
-      "from_node_id": "903",
+     "925": {
+      "from_node_id": "920",
       "to_node_id": "63",
       "b1": null,
       "b2": null
      }
     }
    },
-   "918": {
+   "935": {
     "name": "leukotriene A5 hydrolysis",
     "bigg_id": "MAR02550",
     "reversibility": false,
@@ -5123,27 +5063,27 @@
      }
     ],
     "segments": {
-     "913": {
-      "from_node_id": "911",
-      "to_node_id": "910",
+     "930": {
+      "from_node_id": "928",
+      "to_node_id": "927",
       "b1": null,
       "b2": null
      },
-     "914": {
-      "from_node_id": "910",
-      "to_node_id": "912",
+     "931": {
+      "from_node_id": "927",
+      "to_node_id": "929",
       "b1": null,
       "b2": null
      },
-     "915": {
+     "932": {
       "from_node_id": "221",
-      "to_node_id": "911",
+      "to_node_id": "928",
       "b1": null,
       "b2": null
      },
-     "916": {
+     "933": {
       "from_node_id": "173",
-      "to_node_id": "911",
+      "to_node_id": "928",
       "b1": {
        "x": 2367.8,
        "y": 3413.8
@@ -5153,15 +5093,15 @@
        "y": 3413.8
       }
      },
-     "917": {
-      "from_node_id": "912",
+     "934": {
+      "from_node_id": "929",
       "to_node_id": "222",
       "b1": null,
       "b2": null
      }
     }
    },
-   "927": {
+   "944": {
     "name": "leukotriene A4 hydrolase (leukotriene A5)",
     "bigg_id": "MAR02551",
     "reversibility": true,
@@ -5189,39 +5129,39 @@
      }
     ],
     "segments": {
-     "922": {
-      "from_node_id": "920",
-      "to_node_id": "919",
+     "939": {
+      "from_node_id": "937",
+      "to_node_id": "936",
       "b1": null,
       "b2": null
      },
-     "923": {
-      "from_node_id": "919",
-      "to_node_id": "921",
+     "940": {
+      "from_node_id": "936",
+      "to_node_id": "938",
       "b1": null,
       "b2": null
      },
-     "924": {
+     "941": {
       "from_node_id": "223",
-      "to_node_id": "920",
+      "to_node_id": "937",
       "b1": null,
       "b2": null
      },
-     "925": {
+     "942": {
       "from_node_id": "173",
-      "to_node_id": "920",
+      "to_node_id": "937",
       "b1": null,
       "b2": null
      },
-     "926": {
-      "from_node_id": "921",
+     "943": {
+      "from_node_id": "938",
       "to_node_id": "224",
       "b1": null,
       "b2": null
      }
     }
    },
-   "939": {
+   "956": {
     "name": "very-long-chain 3-oxoacyl-CoA synthase ((6Z,9Z,12Z,15Z)-octadecatetraenoyl-CoA)",
     "bigg_id": "MAR02475",
     "reversibility": false,
@@ -5285,57 +5225,57 @@
      }
     ],
     "segments": {
-     "931": {
-      "from_node_id": "929",
-      "to_node_id": "928",
+     "948": {
+      "from_node_id": "946",
+      "to_node_id": "945",
       "b1": null,
       "b2": null
      },
-     "932": {
-      "from_node_id": "928",
-      "to_node_id": "930",
+     "949": {
+      "from_node_id": "945",
+      "to_node_id": "947",
       "b1": null,
       "b2": null
      },
-     "933": {
+     "950": {
       "from_node_id": "225",
-      "to_node_id": "929",
+      "to_node_id": "946",
       "b1": null,
       "b2": null
      },
-     "934": {
+     "951": {
       "from_node_id": "226",
-      "to_node_id": "929",
+      "to_node_id": "946",
       "b1": null,
       "b2": null
      },
-     "935": {
+     "952": {
       "from_node_id": "227",
-      "to_node_id": "929",
+      "to_node_id": "946",
       "b1": null,
       "b2": null
      },
-     "936": {
-      "from_node_id": "930",
+     "953": {
+      "from_node_id": "947",
       "to_node_id": "228",
       "b1": null,
       "b2": null
      },
-     "937": {
-      "from_node_id": "930",
+     "954": {
+      "from_node_id": "947",
       "to_node_id": "205",
       "b1": null,
       "b2": null
      },
-     "938": {
-      "from_node_id": "930",
+     "955": {
+      "from_node_id": "947",
       "to_node_id": "229",
       "b1": null,
       "b2": null
      }
     }
    },
-   "948": {
+   "965": {
     "name": "leukotriene C4 synthase (GSH)",
     "bigg_id": "MAR02552",
     "reversibility": true,
@@ -5363,39 +5303,39 @@
      }
     ],
     "segments": {
-     "943": {
-      "from_node_id": "941",
-      "to_node_id": "940",
+     "960": {
+      "from_node_id": "958",
+      "to_node_id": "957",
       "b1": null,
       "b2": null
      },
-     "944": {
-      "from_node_id": "940",
-      "to_node_id": "942",
+     "961": {
+      "from_node_id": "957",
+      "to_node_id": "959",
       "b1": null,
       "b2": null
      },
-     "945": {
+     "962": {
       "from_node_id": "173",
-      "to_node_id": "941",
+      "to_node_id": "958",
       "b1": null,
       "b2": null
      },
-     "946": {
+     "963": {
       "from_node_id": "230",
-      "to_node_id": "941",
+      "to_node_id": "958",
       "b1": null,
       "b2": null
      },
-     "947": {
-      "from_node_id": "942",
+     "964": {
+      "from_node_id": "959",
       "to_node_id": "214",
       "b1": null,
       "b2": null
      }
     }
    },
-   "961": {
+   "978": {
     "name": "leukotriene-B4 20-monooxygenase (leukotriene B5)",
     "bigg_id": "MAR02553",
     "reversibility": false,
@@ -5455,77 +5395,73 @@
      }
     ],
     "segments": {
-     "952": {
-      "from_node_id": "950",
-      "to_node_id": "949",
+     "969": {
+      "from_node_id": "967",
+      "to_node_id": "966",
       "b1": null,
       "b2": null
      },
-     "953": {
-      "from_node_id": "949",
-      "to_node_id": "951",
+     "970": {
+      "from_node_id": "966",
+      "to_node_id": "968",
       "b1": null,
       "b2": null
      },
-     "954": {
+     "971": {
       "from_node_id": "231",
-      "to_node_id": "950",
+      "to_node_id": "967",
       "b1": null,
       "b2": null
      },
-     "955": {
+     "972": {
       "from_node_id": "232",
-      "to_node_id": "950",
+      "to_node_id": "967",
       "b1": null,
       "b2": null
      },
-     "956": {
+     "973": {
       "from_node_id": "224",
-      "to_node_id": "950",
+      "to_node_id": "967",
       "b1": null,
       "b2": null
      },
-     "957": {
+     "974": {
       "from_node_id": "233",
-      "to_node_id": "950",
+      "to_node_id": "967",
       "b1": null,
       "b2": null
      },
-     "958": {
-      "from_node_id": "951",
+     "975": {
+      "from_node_id": "968",
       "to_node_id": "234",
       "b1": null,
       "b2": null
      },
-     "959": {
-      "from_node_id": "951",
+     "976": {
+      "from_node_id": "968",
       "to_node_id": "235",
       "b1": null,
       "b2": null
      },
-     "960": {
-      "from_node_id": "951",
+     "977": {
+      "from_node_id": "968",
       "to_node_id": "236",
       "b1": null,
       "b2": null
      }
     }
    },
-   "970": {
-    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase",
+   "987": {
+    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase (3(S)-hydroxy-docosa-10,13,16,19-all-cis-tetraenoyl-CoA)",
     "bigg_id": "MAR02518",
     "reversibility": false,
     "label_x": 2258.0,
-    "label_y": 1709.1,
-    "gene_reaction_rule": "ENSG00000074696 or ENSG00000146066 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
+    "label_y": 1520.6,
+    "gene_reaction_rule": "ENSG00000074696 or ENSG00000165996 or ENSG00000188921 or ENSG00000206527",
     "genes": [
      {
       "bigg_id": "ENSG00000074696",
       "name": "HACD3"
-     },
-     {
-      "bigg_id": "ENSG00000146066",
-      "name": "HIGD2A"
      },
      {
       "bigg_id": "ENSG00000165996",
@@ -5555,21 +5491,21 @@
      }
     ],
     "segments": {
-     "965": {
-      "from_node_id": "963",
-      "to_node_id": "962",
+     "982": {
+      "from_node_id": "980",
+      "to_node_id": "979",
       "b1": null,
       "b2": null
      },
-     "966": {
-      "from_node_id": "962",
-      "to_node_id": "964",
+     "983": {
+      "from_node_id": "979",
+      "to_node_id": "981",
       "b1": null,
       "b2": null
      },
-     "967": {
+     "984": {
       "from_node_id": "237",
-      "to_node_id": "963",
+      "to_node_id": "980",
       "b1": {
        "x": 2333.9,
        "y": 1758.6
@@ -5579,21 +5515,21 @@
        "y": 1758.6
       }
      },
-     "968": {
-      "from_node_id": "964",
+     "985": {
+      "from_node_id": "981",
       "to_node_id": "238",
       "b1": null,
       "b2": null
      },
-     "969": {
-      "from_node_id": "964",
+     "986": {
+      "from_node_id": "981",
       "to_node_id": "46",
       "b1": null,
       "b2": null
      }
     }
    },
-   "978": {
+   "995": {
     "name": "15(R)-HpEPE to 15(S)-HpEPE conversion",
     "bigg_id": "MAR02558",
     "reversibility": false,
@@ -5612,98 +5548,145 @@
      }
     ],
     "segments": {
-     "974": {
-      "from_node_id": "972",
-      "to_node_id": "971",
+     "991": {
+      "from_node_id": "989",
+      "to_node_id": "988",
       "b1": null,
       "b2": null
      },
-     "975": {
-      "from_node_id": "971",
-      "to_node_id": "973",
+     "992": {
+      "from_node_id": "988",
+      "to_node_id": "990",
       "b1": null,
       "b2": null
      },
-     "976": {
+     "993": {
       "from_node_id": "63",
-      "to_node_id": "972",
+      "to_node_id": "989",
       "b1": null,
       "b2": null
      },
-     "977": {
-      "from_node_id": "973",
+     "994": {
+      "from_node_id": "990",
       "to_node_id": "239",
       "b1": null,
       "b2": null
      }
     }
    },
-   "988": {
-    "name": "15(S)-HEPE hydrolysis",
+   "1006": {
+    "name": "glutathione peroxidase (15(S)-HpEPE)",
     "bigg_id": "MAR02559",
-    "reversibility": true,
-    "label_x": 805.6,
-    "label_y": 2992.4,
-    "gene_reaction_rule": "",
-    "genes": [],
+    "reversibility": false,
+    "label_x": 691.7,
+    "label_y": 2856.9,
+    "gene_reaction_rule": "ENSG00000116157 or ENSG00000117592 or ENSG00000164294 or ENSG00000167468 or ENSG00000176153 or ENSG00000198704 or ENSG00000211445 or ENSG00000224586 or ENSG00000233276",
+    "genes": [
+     {
+      "bigg_id": "ENSG00000116157",
+      "name": "GPX7"
+     },
+     {
+      "bigg_id": "ENSG00000117592",
+      "name": "PRDX6"
+     },
+     {
+      "bigg_id": "ENSG00000164294",
+      "name": "GPX8"
+     },
+     {
+      "bigg_id": "ENSG00000167468",
+      "name": "GPX4"
+     },
+     {
+      "bigg_id": "ENSG00000176153",
+      "name": "GPX2"
+     },
+     {
+      "bigg_id": "ENSG00000198704",
+      "name": "GPX6"
+     },
+     {
+      "bigg_id": "ENSG00000211445",
+      "name": "GPX3"
+     },
+     {
+      "bigg_id": "ENSG00000224586",
+      "name": "GPX5"
+     },
+     {
+      "bigg_id": "ENSG00000233276",
+      "name": "GPX1"
+     }
+    ],
     "metabolites": [
      {
       "bigg_id": "MAM00376c",
-      "coefficient": -1.0
-     },
-     {
-      "bigg_id": "MAM00379c",
       "coefficient": 1.0
      },
      {
-      "bigg_id": "MAM02039c",
-      "coefficient": 2.0
+      "bigg_id": "MAM00379c",
+      "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02026c",
+      "coefficient": -2.0
+     },
+     {
+      "bigg_id": "MAM02027c",
+      "coefficient": 1.0
      },
      {
       "bigg_id": "MAM02040c",
-      "coefficient": -1.0
+      "coefficient": 1.0
      }
     ],
     "segments": {
-     "982": {
-      "from_node_id": "980",
-      "to_node_id": "979",
+     "999": {
+      "from_node_id": "997",
+      "to_node_id": "996",
       "b1": null,
       "b2": null
      },
-     "983": {
-      "from_node_id": "979",
-      "to_node_id": "981",
+     "1000": {
+      "from_node_id": "996",
+      "to_node_id": "998",
       "b1": null,
       "b2": null
      },
-     "984": {
-      "from_node_id": "240",
-      "to_node_id": "980",
+     "1001": {
+      "from_node_id": "998",
+      "to_node_id": "240",
       "b1": null,
       "b2": null
      },
-     "985": {
-      "from_node_id": "241",
-      "to_node_id": "980",
+     "1002": {
+      "from_node_id": "998",
+      "to_node_id": "241",
       "b1": null,
       "b2": null
      },
-     "986": {
-      "from_node_id": "981",
-      "to_node_id": "239",
+     "1003": {
+      "from_node_id": "239",
+      "to_node_id": "997",
       "b1": null,
       "b2": null
      },
-     "987": {
-      "from_node_id": "981",
+     "1004": {
+      "from_node_id": "998",
       "to_node_id": "242",
+      "b1": null,
+      "b2": null
+     },
+     "1005": {
+      "from_node_id": "261",
+      "to_node_id": "997",
       "b1": null,
       "b2": null
      }
     }
    },
-   "1000": {
+   "1018": {
     "name": "very-long-chain 3-oxoacyl-CoA synthase ((8Z,11Z,14Z,17Z)-eicosatetraenoyl-CoA)",
     "bigg_id": "MAR02515",
     "reversibility": false,
@@ -5767,27 +5750,27 @@
      }
     ],
     "segments": {
-     "992": {
-      "from_node_id": "990",
-      "to_node_id": "989",
+     "1010": {
+      "from_node_id": "1008",
+      "to_node_id": "1007",
       "b1": null,
       "b2": null
      },
-     "993": {
-      "from_node_id": "989",
-      "to_node_id": "991",
+     "1011": {
+      "from_node_id": "1007",
+      "to_node_id": "1009",
       "b1": null,
       "b2": null
      },
-     "994": {
+     "1012": {
       "from_node_id": "243",
-      "to_node_id": "990",
+      "to_node_id": "1008",
       "b1": null,
       "b2": null
      },
-     "995": {
+     "1013": {
       "from_node_id": "29",
-      "to_node_id": "990",
+      "to_node_id": "1008",
       "b1": {
        "x": 2733.9,
        "y": 958.6
@@ -5797,37 +5780,37 @@
        "y": 958.6
       }
      },
-     "996": {
+     "1014": {
       "from_node_id": "244",
-      "to_node_id": "990",
+      "to_node_id": "1008",
       "b1": null,
       "b2": null
      },
-     "997": {
-      "from_node_id": "991",
+     "1015": {
+      "from_node_id": "1009",
       "to_node_id": "245",
       "b1": null,
       "b2": null
      },
-     "998": {
-      "from_node_id": "991",
+     "1016": {
+      "from_node_id": "1009",
       "to_node_id": "246",
       "b1": null,
       "b2": null
      },
-     "999": {
-      "from_node_id": "991",
+     "1017": {
+      "from_node_id": "1009",
       "to_node_id": "247",
       "b1": null,
       "b2": null
      }
     }
    },
-   "1011": {
-    "name": "hydroxysteroid 17-beta dehydrogenase",
+   "1029": {
+    "name": "hydroxysteroid 17-beta dehydrogenase (3-oxo-docosa-10,13,16,19-all-cis-tetraenoyl-CoA)",
     "bigg_id": "MAR02516",
     "reversibility": false,
-    "label_x": 2544.2,
+    "label_x": 2771.9,
     "label_y": 1566.1,
     "gene_reaction_rule": "ENSG00000149084",
     "genes": [
@@ -5859,44 +5842,44 @@
      }
     ],
     "segments": {
-     "1004": {
-      "from_node_id": "1002",
-      "to_node_id": "1001",
+     "1022": {
+      "from_node_id": "1020",
+      "to_node_id": "1019",
       "b1": null,
       "b2": null
      },
-     "1005": {
-      "from_node_id": "1001",
-      "to_node_id": "1003",
+     "1023": {
+      "from_node_id": "1019",
+      "to_node_id": "1021",
       "b1": null,
       "b2": null
      },
-     "1006": {
+     "1024": {
       "from_node_id": "247",
-      "to_node_id": "1002",
+      "to_node_id": "1020",
       "b1": null,
       "b2": null
      },
-     "1007": {
+     "1025": {
       "from_node_id": "248",
-      "to_node_id": "1002",
+      "to_node_id": "1020",
       "b1": null,
       "b2": null
      },
-     "1008": {
+     "1026": {
       "from_node_id": "249",
-      "to_node_id": "1002",
+      "to_node_id": "1020",
       "b1": null,
       "b2": null
      },
-     "1009": {
-      "from_node_id": "1003",
+     "1027": {
+      "from_node_id": "1021",
       "to_node_id": "250",
       "b1": null,
       "b2": null
      },
-     "1010": {
-      "from_node_id": "1003",
+     "1028": {
+      "from_node_id": "1021",
       "to_node_id": "237",
       "b1": {
        "x": 2733.9,
@@ -5909,25 +5892,17 @@
      }
     }
    },
-   "1024": {
+   "1042": {
     "name": "fatty acid desaturase (linolenoyl-CoA)",
     "bigg_id": "MAR02472",
     "reversibility": false,
     "label_x": 4028.4,
     "label_y": 1997.4,
-    "gene_reaction_rule": "ENSG00000134824 or ENSG00000149485 or ENSG00000221968",
+    "gene_reaction_rule": "ENSG00000134824",
     "genes": [
      {
       "bigg_id": "ENSG00000134824",
       "name": "FADS2"
-     },
-     {
-      "bigg_id": "ENSG00000149485",
-      "name": "FADS1"
-     },
-     {
-      "bigg_id": "ENSG00000221968",
-      "name": "FADS3"
      }
     ],
     "metabolites": [
@@ -5961,64 +5936,64 @@
      }
     ],
     "segments": {
-     "1015": {
-      "from_node_id": "1013",
-      "to_node_id": "1012",
+     "1033": {
+      "from_node_id": "1031",
+      "to_node_id": "1030",
       "b1": null,
       "b2": null
      },
-     "1016": {
-      "from_node_id": "1012",
-      "to_node_id": "1014",
+     "1034": {
+      "from_node_id": "1030",
+      "to_node_id": "1032",
       "b1": null,
       "b2": null
      },
-     "1017": {
+     "1035": {
       "from_node_id": "107",
-      "to_node_id": "1013",
+      "to_node_id": "1031",
       "b1": null,
       "b2": null
      },
-     "1018": {
+     "1036": {
       "from_node_id": "251",
-      "to_node_id": "1013",
+      "to_node_id": "1031",
       "b1": null,
       "b2": null
      },
-     "1019": {
+     "1037": {
       "from_node_id": "252",
-      "to_node_id": "1013",
+      "to_node_id": "1031",
       "b1": null,
       "b2": null
      },
-     "1020": {
+     "1038": {
       "from_node_id": "253",
-      "to_node_id": "1013",
+      "to_node_id": "1031",
       "b1": null,
       "b2": null
      },
-     "1021": {
-      "from_node_id": "1014",
+     "1039": {
+      "from_node_id": "1032",
       "to_node_id": "254",
       "b1": null,
       "b2": null
      },
-     "1022": {
-      "from_node_id": "1014",
+     "1040": {
+      "from_node_id": "1032",
       "to_node_id": "255",
       "b1": null,
       "b2": null
      },
-     "1023": {
-      "from_node_id": "1014",
+     "1041": {
+      "from_node_id": "1032",
       "to_node_id": "226",
       "b1": null,
       "b2": null
      }
     }
    },
-   "1037": {
-    "name": "prostaglandin-endoperoxide synthase (EPA)",
+   "1055": {
+    "name": "prostaglandin-endoperoxide synthase (EPA to (18R)-HEPE)",
     "bigg_id": "MAR02585",
     "reversibility": false,
     "label_x": 2240.9,
@@ -6065,21 +6040,21 @@
      }
     ],
     "segments": {
-     "1028": {
-      "from_node_id": "1026",
-      "to_node_id": "1025",
+     "1046": {
+      "from_node_id": "1044",
+      "to_node_id": "1043",
       "b1": null,
       "b2": null
      },
-     "1029": {
-      "from_node_id": "1025",
-      "to_node_id": "1027",
+     "1047": {
+      "from_node_id": "1043",
+      "to_node_id": "1045",
       "b1": null,
       "b2": null
      },
-     "1030": {
+     "1048": {
       "from_node_id": "135",
-      "to_node_id": "1026",
+      "to_node_id": "1044",
       "b1": {
        "x": 1429.4,
        "y": 3213.0
@@ -6089,8 +6064,8 @@
        "y": 2898.6
       }
      },
-     "1031": {
-      "from_node_id": "1027",
+     "1049": {
+      "from_node_id": "1045",
       "to_node_id": "160",
       "b1": {
        "x": 2647.4,
@@ -6101,33 +6076,361 @@
        "y": 2341.0
       }
      },
-     "1032": {
+     "1050": {
       "from_node_id": "256",
-      "to_node_id": "1026",
+      "to_node_id": "1044",
       "b1": null,
       "b2": null
      },
-     "1033": {
+     "1051": {
       "from_node_id": "257",
-      "to_node_id": "1026",
+      "to_node_id": "1044",
       "b1": null,
       "b2": null
      },
-     "1034": {
+     "1052": {
       "from_node_id": "258",
-      "to_node_id": "1026",
+      "to_node_id": "1044",
       "b1": null,
       "b2": null
      },
-     "1035": {
-      "from_node_id": "1027",
+     "1053": {
+      "from_node_id": "1045",
       "to_node_id": "259",
       "b1": null,
       "b2": null
      },
-     "1036": {
-      "from_node_id": "1027",
+     "1054": {
+      "from_node_id": "1045",
       "to_node_id": "260",
+      "b1": null,
+      "b2": null
+     }
+    }
+   },
+   "1067": {
+    "name": "very-long-chain 3-oxoacyl-CoA synthase ((7Z,10Z,13Z,16Z,19Z)-docosapentaenoyl-CoA)",
+    "bigg_id": "MAR03415",
+    "reversibility": false,
+    "label_x": 6372.7,
+    "label_y": 780.4,
+    "gene_reaction_rule": "ENSG00000197977",
+    "genes": [
+     {
+      "bigg_id": "ENSG00000197977",
+      "name": "ELOVL2"
+     }
+    ],
+    "metabolites": [
+     {
+      "bigg_id": "MAM00121r",
+      "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM00902r",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM01596r",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM01597r",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02039r",
+      "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02444r",
+      "coefficient": -1.0
+     }
+    ],
+    "segments": {
+     "1059": {
+      "from_node_id": "1057",
+      "to_node_id": "1056",
+      "b1": null,
+      "b2": null
+     },
+     "1060": {
+      "from_node_id": "1056",
+      "to_node_id": "1058",
+      "b1": null,
+      "b2": null
+     },
+     "1061": {
+      "from_node_id": "262",
+      "to_node_id": "1057",
+      "b1": null,
+      "b2": null
+     },
+     "1062": {
+      "from_node_id": "263",
+      "to_node_id": "1057",
+      "b1": {
+       "x": 6192.7,
+       "y": 842.9
+      },
+      "b2": {
+       "x": 6192.7,
+       "y": 842.9
+      }
+     },
+     "1063": {
+      "from_node_id": "1058",
+      "to_node_id": "264",
+      "b1": null,
+      "b2": null
+     },
+     "1064": {
+      "from_node_id": "265",
+      "to_node_id": "1057",
+      "b1": null,
+      "b2": null
+     },
+     "1065": {
+      "from_node_id": "1058",
+      "to_node_id": "266",
+      "b1": null,
+      "b2": null
+     },
+     "1066": {
+      "from_node_id": "1058",
+      "to_node_id": "267",
+      "b1": null,
+      "b2": null
+     }
+    }
+   },
+   "1078": {
+    "name": "very-long-chain 3-oxoacyl-CoA reductase (3-oxo-tetracosa-9,12,15,18,21-all-cis-pentaenoyl-CoA)",
+    "bigg_id": "MAR03417",
+    "reversibility": false,
+    "label_x": 6746.8,
+    "label_y": 749.9,
+    "gene_reaction_rule": "ENSG00000149084",
+    "genes": [
+     {
+      "bigg_id": "ENSG00000149084",
+      "name": "HSD17B12"
+     }
+    ],
+    "metabolites": [
+     {
+      "bigg_id": "MAM00718r",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM00902r",
+      "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02039r",
+      "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02554r",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02555r",
+      "coefficient": -1.0
+     }
+    ],
+    "segments": {
+     "1071": {
+      "from_node_id": "1069",
+      "to_node_id": "1068",
+      "b1": null,
+      "b2": null
+     },
+     "1072": {
+      "from_node_id": "1068",
+      "to_node_id": "1070",
+      "b1": null,
+      "b2": null
+     },
+     "1073": {
+      "from_node_id": "264",
+      "to_node_id": "1069",
+      "b1": null,
+      "b2": null
+     },
+     "1074": {
+      "from_node_id": "1070",
+      "to_node_id": "268",
+      "b1": null,
+      "b2": null
+     },
+     "1075": {
+      "from_node_id": "269",
+      "to_node_id": "1069",
+      "b1": null,
+      "b2": null
+     },
+     "1076": {
+      "from_node_id": "270",
+      "to_node_id": "1069",
+      "b1": null,
+      "b2": null
+     },
+     "1077": {
+      "from_node_id": "1070",
+      "to_node_id": "271",
+      "b1": null,
+      "b2": null
+     }
+    }
+   },
+   "1087": {
+    "name": "very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase (3(S)-hydroxy-tetracosa-9,12,15,18,21-all-cis-pentaenoyl-CoA)",
+    "bigg_id": "MAR03418",
+    "reversibility": false,
+    "label_x": 7166.8,
+    "label_y": 714.9,
+    "gene_reaction_rule": "ENSG00000165996 or ENSG00000206527 or ENSG00000074696 or ENSG00000188921",
+    "genes": [
+     {
+      "bigg_id": "ENSG00000074696",
+      "name": "HACD3"
+     },
+     {
+      "bigg_id": "ENSG00000165996",
+      "name": "HACD1"
+     },
+     {
+      "bigg_id": "ENSG00000188921",
+      "name": "HACD4"
+     },
+     {
+      "bigg_id": "ENSG00000206527",
+      "name": "HACD2"
+     }
+    ],
+    "metabolites": [
+     {
+      "bigg_id": "MAM00680r",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM00718r",
+      "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02040r",
+      "coefficient": 1.0
+     }
+    ],
+    "segments": {
+     "1082": {
+      "from_node_id": "1080",
+      "to_node_id": "1079",
+      "b1": null,
+      "b2": null
+     },
+     "1083": {
+      "from_node_id": "1079",
+      "to_node_id": "1081",
+      "b1": null,
+      "b2": null
+     },
+     "1084": {
+      "from_node_id": "268",
+      "to_node_id": "1080",
+      "b1": null,
+      "b2": null
+     },
+     "1085": {
+      "from_node_id": "1081",
+      "to_node_id": "272",
+      "b1": null,
+      "b2": null
+     },
+     "1086": {
+      "from_node_id": "1081",
+      "to_node_id": "273",
+      "b1": null,
+      "b2": null
+     }
+    }
+   },
+   "1098": {
+    "name": "very-long-chain enoyl-CoA reductase (2-trans-9,12,15,18,21-all-cis-tetracosahexaenoyl-CoA)",
+    "bigg_id": "MAR03412",
+    "reversibility": false,
+    "label_x": 7632.7,
+    "label_y": 780.4,
+    "gene_reaction_rule": "ENSG00000099797",
+    "genes": [
+     {
+      "bigg_id": "ENSG00000099797",
+      "name": "TECR"
+     }
+    ],
+    "metabolites": [
+     {
+      "bigg_id": "MAM00134r",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM00680r",
+      "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02039r",
+      "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02554r",
+      "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM02555r",
+      "coefficient": -1.0
+     }
+    ],
+    "segments": {
+     "1091": {
+      "from_node_id": "1089",
+      "to_node_id": "1088",
+      "b1": null,
+      "b2": null
+     },
+     "1092": {
+      "from_node_id": "1088",
+      "to_node_id": "1090",
+      "b1": null,
+      "b2": null
+     },
+     "1093": {
+      "from_node_id": "272",
+      "to_node_id": "1089",
+      "b1": null,
+      "b2": null
+     },
+     "1094": {
+      "from_node_id": "1090",
+      "to_node_id": "274",
+      "b1": null,
+      "b2": null
+     },
+     "1095": {
+      "from_node_id": "275",
+      "to_node_id": "1089",
+      "b1": null,
+      "b2": null
+     },
+     "1096": {
+      "from_node_id": "276",
+      "to_node_id": "1089",
+      "b1": null,
+      "b2": null
+     },
+     "1097": {
+      "from_node_id": "1090",
+      "to_node_id": "277",
       "b1": null,
       "b2": null
      }
@@ -6819,9 +7122,9 @@
     "node_type": "metabolite",
     "x": 945.8,
     "y": 1024.0,
-    "bigg_id": "MAM00853c",
-    "name": "3-oxo-all-cis-6,9,12,15,18-tetracosapentaenoyl-CoA",
-    "label_x": 704.1,
+    "bigg_id": "MAM00902c",
+    "name": "3-oxo-tetracosa-9,12,15,18,21-all-cis-pentaenoyl-CoA",
+    "label_x": 695.2,
     "label_y": 996.0,
     "node_is_primary": true
    },
@@ -8549,9 +8852,9 @@
     "node_type": "metabolite",
     "x": 857.6,
     "y": 3074.9,
-    "bigg_id": "MAM02039c",
-    "name": "H+",
-    "label_x": 870.2,
+    "bigg_id": "MAM02027c",
+    "name": "GSSG",
+    "label_x": 869.6,
     "label_y": 3081.6,
     "node_is_primary": false
    },
@@ -8736,1162 +9039,1397 @@
     "node_is_primary": false
    },
    "261": {
+    "node_type": "metabolite",
+    "x": 917.6,
+    "y": 2984.9,
+    "bigg_id": "MAM02026c",
+    "name": "GSH",
+    "label_x": 895.9,
+    "label_y": 2956.9,
+    "node_is_primary": true
+   },
+   "262": {
+    "node_type": "metabolite",
+    "x": 6192.7,
+    "y": 842.9,
+    "bigg_id": "MAM00121r",
+    "name": "(7Z,10Z,13Z,16Z,19Z)-docosapentaenoyl-CoA",
+    "label_x": 5979.3,
+    "label_y": 814.9,
+    "node_is_primary": true
+   },
+   "263": {
+    "node_type": "metabolite",
+    "x": 6192.7,
+    "y": 932.9,
+    "bigg_id": "MAM02444r",
+    "name": "malonyl-CoA",
+    "label_x": 6131.0,
+    "label_y": 973.9,
+    "node_is_primary": true
+   },
+   "264": {
+    "node_type": "metabolite",
+    "x": 6612.7,
+    "y": 842.9,
+    "bigg_id": "MAM00902r",
+    "name": "3-oxo-tetracosa-9,12,15,18,21-all-cis-pentaenoyl-CoA",
+    "label_x": 6362.1,
+    "label_y": 883.9,
+    "node_is_primary": true
+   },
+   "265": {
+    "node_type": "metabolite",
+    "x": 6362.7,
+    "y": 904.9,
+    "bigg_id": "MAM02039r",
+    "name": "H+",
+    "label_x": 6324.6,
+    "label_y": 911.6,
+    "node_is_primary": false
+   },
+   "266": {
+    "node_type": "metabolite",
+    "x": 6402.7,
+    "y": 904.9,
+    "bigg_id": "MAM01596r",
+    "name": "CO2",
+    "label_x": 6414.7,
+    "label_y": 911.6,
+    "node_is_primary": false
+   },
+   "267": {
+    "node_type": "metabolite",
+    "x": 6488.7,
+    "y": 904.9,
+    "bigg_id": "MAM01597r",
+    "name": "CoA",
+    "label_x": 6500.7,
+    "label_y": 911.6,
+    "node_is_primary": false
+   },
+   "268": {
+    "node_type": "metabolite",
+    "x": 7032.7,
+    "y": 842.9,
+    "bigg_id": "MAM00718r",
+    "name": "3(S)-hydroxy-tetracosa-9,12,15,18,21-all-cis-pentaenoyl-CoA",
+    "label_x": 6747.6,
+    "label_y": 883.9,
+    "node_is_primary": true
+   },
+   "269": {
+    "node_type": "metabolite",
+    "x": 6778.9,
+    "y": 799.1,
+    "bigg_id": "MAM02039r",
+    "name": "H+",
+    "label_x": 6740.8,
+    "label_y": 805.8,
+    "node_is_primary": false
+   },
+   "270": {
+    "node_type": "metabolite",
+    "x": 6736.7,
+    "y": 904.9,
+    "bigg_id": "MAM02555r",
+    "name": "NADPH",
+    "label_x": 6653.6,
+    "label_y": 911.6,
+    "node_is_primary": false
+   },
+   "271": {
+    "node_type": "metabolite",
+    "x": 6862.7,
+    "y": 904.9,
+    "bigg_id": "MAM02554r",
+    "name": "NADP+",
+    "label_x": 6874.7,
+    "label_y": 911.6,
+    "node_is_primary": false
+   },
+   "272": {
+    "node_type": "metabolite",
+    "x": 7452.7,
+    "y": 842.9,
+    "bigg_id": "MAM00680r",
+    "name": "2-trans-9,12,15,18,21-all-cis-tetracosahexaenoyl-CoA",
+    "label_x": 7202.6,
+    "label_y": 883.9,
+    "node_is_primary": true
+   },
+   "273": {
+    "node_type": "metabolite",
+    "x": 7282.7,
+    "y": 904.9,
+    "bigg_id": "MAM02040r",
+    "name": "H2O",
+    "label_x": 7294.7,
+    "label_y": 911.6,
+    "node_is_primary": false
+   },
+   "274": {
+    "node_type": "metabolite",
+    "x": 7872.7,
+    "y": 842.9,
+    "bigg_id": "MAM00134r",
+    "name": "(9Z,12Z,15Z,18Z,21Z)-tetracosapentaenoyl-CoA",
+    "label_x": 7649.9,
+    "label_y": 814.9,
+    "node_is_primary": true
+   },
+   "275": {
+    "node_type": "metabolite",
+    "x": 7618.9,
+    "y": 799.1,
+    "bigg_id": "MAM02039r",
+    "name": "H+",
+    "label_x": 7580.8,
+    "label_y": 805.8,
+    "node_is_primary": false
+   },
+   "276": {
+    "node_type": "metabolite",
+    "x": 7576.7,
+    "y": 904.9,
+    "bigg_id": "MAM02555r",
+    "name": "NADPH",
+    "label_x": 7493.6,
+    "label_y": 911.6,
+    "node_is_primary": false
+   },
+   "277": {
+    "node_type": "metabolite",
+    "x": 7702.7,
+    "y": 904.9,
+    "bigg_id": "MAM02554r",
+    "name": "NADP+",
+    "label_x": 7714.7,
+    "label_y": 911.6,
+    "node_is_primary": false
+   },
+   "278": {
     "node_type": "midmarker",
     "x": 5408.5,
     "y": 1684.3
    },
-   "262": {
+   "279": {
     "node_type": "multimarker",
     "x": 5411.9,
     "y": 1704.0
    },
-   "263": {
+   "280": {
     "node_type": "multimarker",
     "x": 5405.1,
     "y": 1664.6
    },
-   "270": {
+   "287": {
     "node_type": "midmarker",
     "x": 5210.3,
     "y": 1908.7
    },
-   "271": {
+   "288": {
     "node_type": "multimarker",
     "x": 5230.1,
     "y": 1906.1
    },
-   "272": {
+   "289": {
     "node_type": "multimarker",
     "x": 5190.5,
     "y": 1911.3
    },
-   "279": {
+   "296": {
     "node_type": "midmarker",
     "x": 1761.8,
     "y": 723.4
    },
-   "280": {
+   "297": {
     "node_type": "multimarker",
     "x": 1781.8,
     "y": 722.4
    },
-   "281": {
+   "298": {
     "node_type": "multimarker",
     "x": 1741.8,
     "y": 724.4
    },
-   "290": {
+   "307": {
     "node_type": "midmarker",
     "x": 1946.6,
     "y": 1158.6
    },
-   "291": {
+   "308": {
     "node_type": "multimarker",
     "x": 1946.6,
     "y": 1138.6
    },
-   "292": {
+   "309": {
     "node_type": "multimarker",
     "x": 1946.6,
     "y": 1178.6
    },
-   "302": {
+   "319": {
     "node_type": "midmarker",
     "x": 4782.6,
     "y": 1908.7
    },
-   "303": {
+   "320": {
     "node_type": "multimarker",
     "x": 4762.6,
     "y": 1908.7
    },
-   "304": {
+   "321": {
     "node_type": "multimarker",
     "x": 4802.6,
     "y": 1908.7
    },
-   "312": {
+   "329": {
     "node_type": "midmarker",
     "x": 4583.7,
     "y": 1724.3
    },
-   "313": {
+   "330": {
     "node_type": "multimarker",
     "x": 4583.7,
     "y": 1744.3
    },
-   "314": {
+   "331": {
     "node_type": "multimarker",
     "x": 4583.7,
     "y": 1704.3
    },
-   "322": {
+   "339": {
     "node_type": "midmarker",
     "x": 1946.6,
     "y": 1558.6
    },
-   "323": {
+   "340": {
     "node_type": "multimarker",
     "x": 1947.6,
     "y": 1538.6
    },
-   "324": {
+   "341": {
     "node_type": "multimarker",
     "x": 1945.6,
     "y": 1578.6
    },
-   "333": {
+   "350": {
     "node_type": "midmarker",
     "x": 2638.5,
     "y": 723.4
    },
-   "334": {
+   "351": {
     "node_type": "multimarker",
     "x": 2658.5,
     "y": 722.9
    },
-   "335": {
+   "352": {
     "node_type": "multimarker",
     "x": 2618.5,
     "y": 723.9
    },
-   "346": {
+   "363": {
     "node_type": "midmarker",
     "x": 1167.8,
     "y": 2613.0
    },
-   "347": {
+   "364": {
     "node_type": "multimarker",
     "x": 1167.8,
     "y": 2633.0
    },
-   "348": {
+   "365": {
     "node_type": "multimarker",
     "x": 1167.8,
     "y": 2593.0
    },
-   "356": {
+   "373": {
     "node_type": "midmarker",
     "x": 1405.0,
     "y": 2218.0
    },
-   "357": {
+   "374": {
     "node_type": "multimarker",
     "x": 1407.4,
     "y": 2237.9
    },
-   "358": {
+   "375": {
     "node_type": "multimarker",
     "x": 1402.6,
     "y": 2198.1
    },
-   "365": {
+   "382": {
     "node_type": "midmarker",
     "x": 2166.1,
     "y": 723.4
    },
-   "366": {
+   "383": {
     "node_type": "multimarker",
     "x": 2186.1,
     "y": 723.4
    },
-   "367": {
+   "384": {
     "node_type": "multimarker",
     "x": 2146.1,
     "y": 723.4
    },
-   "377": {
+   "394": {
     "node_type": "midmarker",
     "x": 1167.8,
     "y": 2213.0
    },
-   "378": {
+   "395": {
     "node_type": "multimarker",
     "x": 1170.3,
     "y": 2232.8
    },
-   "379": {
+   "396": {
     "node_type": "multimarker",
     "x": 1165.3,
     "y": 2193.2
    },
-   "386": {
+   "403": {
     "node_type": "midmarker",
     "x": 2333.9,
     "y": 1158.6
    },
-   "387": {
+   "404": {
     "node_type": "multimarker",
     "x": 2334.9,
     "y": 1178.6
    },
-   "388": {
+   "405": {
     "node_type": "multimarker",
     "x": 2332.9,
     "y": 1138.6
    },
-   "397": {
+   "414": {
     "node_type": "midmarker",
     "x": 1529.2,
     "y": 1563.8
    },
-   "398": {
+   "415": {
     "node_type": "multimarker",
     "x": 1526.9,
     "y": 1583.7
    },
-   "399": {
+   "416": {
     "node_type": "multimarker",
     "x": 1531.5,
     "y": 1543.9
    },
-   "406": {
+   "423": {
     "node_type": "midmarker",
     "x": 1529.2,
     "y": 1162.2
    },
-   "407": {
+   "424": {
     "node_type": "multimarker",
     "x": 1530.3,
     "y": 1182.2
    },
-   "408": {
+   "425": {
     "node_type": "multimarker",
     "x": 1528.1,
     "y": 1142.2
    },
-   "417": {
+   "434": {
     "node_type": "midmarker",
     "x": 3133.9,
     "y": 1558.6
    },
-   "418": {
+   "435": {
     "node_type": "multimarker",
     "x": 3131.2,
     "y": 1578.4
    },
-   "419": {
+   "436": {
     "node_type": "multimarker",
     "x": 3136.6,
     "y": 1538.8
    },
-   "426": {
+   "443": {
     "node_type": "midmarker",
     "x": 3133.9,
     "y": 1158.6
    },
-   "427": {
+   "444": {
     "node_type": "multimarker",
     "x": 3134.9,
     "y": 1178.6
    },
-   "428": {
+   "445": {
     "node_type": "multimarker",
     "x": 3132.9,
     "y": 1138.6
    },
-   "437": {
+   "454": {
     "node_type": "midmarker",
     "x": 1167.8,
     "y": 3013.0
    },
-   "438": {
+   "455": {
     "node_type": "multimarker",
     "x": 1167.8,
     "y": 2993.0
    },
-   "439": {
+   "456": {
     "node_type": "multimarker",
     "x": 1167.8,
     "y": 3033.0
    },
-   "447": {
+   "464": {
     "node_type": "midmarker",
     "x": 5258.5,
     "y": 2954.7
    },
-   "448": {
+   "465": {
     "node_type": "multimarker",
     "x": 5278.4,
     "y": 2952.4
    },
-   "449": {
+   "466": {
     "node_type": "multimarker",
     "x": 5238.6,
     "y": 2957.0
    },
-   "456": {
+   "473": {
     "node_type": "midmarker",
     "x": 1148.6,
     "y": 1131.8
    },
-   "457": {
+   "474": {
     "node_type": "multimarker",
     "x": 1149.8,
     "y": 1111.8
    },
-   "458": {
+   "475": {
     "node_type": "multimarker",
     "x": 1147.4,
     "y": 1151.8
    },
-   "467": {
+   "484": {
     "node_type": "midmarker",
     "x": 4803.7,
     "y": 2954.7
    },
-   "468": {
+   "485": {
     "node_type": "multimarker",
     "x": 4783.7,
     "y": 2954.7
    },
-   "469": {
+   "486": {
     "node_type": "multimarker",
     "x": 4823.7,
     "y": 2954.7
    },
-   "477": {
+   "494": {
     "node_type": "midmarker",
     "x": 3325.8,
     "y": 2230.4
    },
-   "478": {
+   "495": {
     "node_type": "multimarker",
     "x": 3345.7,
     "y": 2228.1
    },
-   "479": {
+   "496": {
     "node_type": "multimarker",
     "x": 3305.9,
     "y": 2232.7
    },
-   "488": {
+   "505": {
     "node_type": "midmarker",
     "x": 4803.7,
     "y": 3177.8
    },
-   "489": {
+   "506": {
     "node_type": "multimarker",
     "x": 4783.7,
     "y": 3177.8
    },
-   "490": {
+   "507": {
     "node_type": "multimarker",
     "x": 4823.7,
     "y": 3177.8
    },
-   "498": {
+   "515": {
     "node_type": "midmarker",
     "x": 5026.3,
     "y": 3348.7
    },
-   "499": {
+   "516": {
     "node_type": "multimarker",
     "x": 5030.4,
     "y": 3329.1
    },
-   "500": {
+   "517": {
     "node_type": "multimarker",
     "x": 5022.2,
     "y": 3368.3
    },
-   "507": {
+   "524": {
     "node_type": "midmarker",
     "x": 3394.0,
     "y": 2547.9
    },
-   "508": {
+   "525": {
     "node_type": "multimarker",
     "x": 3374.1,
     "y": 2550.2
    },
-   "509": {
+   "526": {
     "node_type": "multimarker",
     "x": 3413.9,
     "y": 2545.6
    },
-   "516": {
+   "533": {
     "node_type": "midmarker",
     "x": 5200.4,
     "y": 1100.7
    },
-   "517": {
+   "534": {
     "node_type": "multimarker",
     "x": 5220.4,
     "y": 1100.7
    },
-   "518": {
+   "535": {
     "node_type": "multimarker",
     "x": 5180.4,
     "y": 1100.7
    },
-   "526": {
+   "543": {
     "node_type": "midmarker",
     "x": 463.7,
     "y": 1280.3
    },
-   "527": {
+   "544": {
     "node_type": "multimarker",
     "x": 463.2,
     "y": 1260.3
    },
-   "528": {
+   "545": {
     "node_type": "multimarker",
     "x": 464.2,
     "y": 1300.3
    },
-   "539": {
+   "556": {
     "node_type": "midmarker",
     "x": 4986.5,
     "y": 872.1
    },
-   "540": {
+   "557": {
     "node_type": "multimarker",
     "x": 4989.4,
     "y": 891.9
    },
-   "541": {
+   "558": {
     "node_type": "multimarker",
     "x": 4983.6,
     "y": 852.3
    },
-   "548": {
+   "565": {
     "node_type": "midmarker",
     "x": 4782.1,
     "y": 1100.7
    },
-   "549": {
+   "566": {
     "node_type": "multimarker",
     "x": 4801.9,
     "y": 1098.1
    },
-   "550": {
+   "567": {
     "node_type": "multimarker",
     "x": 4762.3,
     "y": 1103.3
    },
-   "557": {
+   "574": {
     "node_type": "midmarker",
     "x": 731.1,
     "y": 1024.0
    },
-   "558": {
+   "575": {
     "node_type": "multimarker",
     "x": 711.1,
     "y": 1024.0
    },
-   "559": {
+   "576": {
     "node_type": "multimarker",
     "x": 751.1,
     "y": 1024.0
    },
-   "569": {
+   "586": {
     "node_type": "midmarker",
     "x": 3759.0,
     "y": 2230.4
    },
-   "570": {
+   "587": {
     "node_type": "multimarker",
     "x": 3779.0,
     "y": 2229.3
    },
-   "571": {
+   "588": {
     "node_type": "multimarker",
     "x": 3739.0,
     "y": 2231.5
    },
-   "581": {
+   "598": {
     "node_type": "midmarker",
     "x": 3794.0,
     "y": 2547.9
    },
-   "582": {
+   "599": {
     "node_type": "multimarker",
     "x": 3774.1,
     "y": 2545.6
    },
-   "583": {
+   "600": {
     "node_type": "multimarker",
     "x": 3813.9,
     "y": 2550.2
    },
-   "592": {
+   "609": {
     "node_type": "midmarker",
     "x": 1233.6,
     "y": 723.4
    },
-   "593": {
+   "610": {
     "node_type": "multimarker",
     "x": 1253.5,
     "y": 725.2
    },
-   "594": {
+   "611": {
     "node_type": "multimarker",
     "x": 1213.7,
     "y": 721.6
    },
-   "601": {
+   "618": {
     "node_type": "midmarker",
     "x": 5833.3,
     "y": 925.2
    },
-   "602": {
+   "619": {
     "node_type": "multimarker",
     "x": 5836.1,
     "y": 905.4
    },
-   "603": {
+   "620": {
     "node_type": "multimarker",
     "x": 5830.5,
     "y": 945.0
    },
-   "610": {
+   "627": {
     "node_type": "midmarker",
     "x": 668.6,
     "y": 723.4
    },
-   "611": {
+   "628": {
     "node_type": "multimarker",
     "x": 688.6,
     "y": 722.5
    },
-   "612": {
+   "629": {
     "node_type": "multimarker",
     "x": 648.6,
     "y": 724.3
    },
-   "621": {
+   "638": {
     "node_type": "midmarker",
     "x": 5632.1,
     "y": 1100.7
    },
-   "622": {
+   "639": {
     "node_type": "multimarker",
     "x": 5612.1,
     "y": 1100.7
    },
-   "623": {
+   "640": {
     "node_type": "multimarker",
     "x": 5652.1,
     "y": 1100.7
    },
-   "631": {
+   "648": {
     "node_type": "midmarker",
     "x": 2976.5,
     "y": 1998.4
    },
-   "632": {
+   "649": {
     "node_type": "multimarker",
     "x": 2996.3,
     "y": 2001.0
    },
-   "633": {
+   "650": {
     "node_type": "multimarker",
     "x": 2956.7,
     "y": 1995.8
    },
-   "640": {
+   "657": {
     "node_type": "midmarker",
     "x": 3794.0,
     "y": 3214.9
    },
-   "641": {
+   "658": {
     "node_type": "multimarker",
     "x": 3774.2,
     "y": 3212.4
    },
-   "642": {
+   "659": {
     "node_type": "multimarker",
     "x": 3813.8,
     "y": 3217.4
    },
-   "651": {
+   "668": {
     "node_type": "midmarker",
     "x": 1767.8,
     "y": 3213.0
    },
-   "652": {
+   "669": {
     "node_type": "multimarker",
     "x": 1748.0,
     "y": 3215.6
    },
-   "653": {
+   "670": {
     "node_type": "multimarker",
     "x": 1787.6,
     "y": 3210.4
    },
-   "660": {
+   "677": {
     "node_type": "midmarker",
     "x": 1967.8,
     "y": 3013.0
    },
-   "661": {
+   "678": {
     "node_type": "multimarker",
     "x": 1967.8,
     "y": 2993.0
    },
-   "662": {
+   "679": {
     "node_type": "multimarker",
     "x": 1967.8,
     "y": 3033.0
    },
-   "670": {
+   "687": {
     "node_type": "midmarker",
     "x": 1148.6,
     "y": 1551.9
    },
-   "671": {
+   "688": {
     "node_type": "multimarker",
     "x": 1146.0,
     "y": 1532.1
    },
-   "672": {
+   "689": {
     "node_type": "multimarker",
     "x": 1151.2,
     "y": 1571.7
    },
-   "679": {
+   "696": {
     "node_type": "midmarker",
     "x": 1967.8,
     "y": 2613.0
    },
-   "680": {
+   "697": {
     "node_type": "multimarker",
     "x": 1966.7,
     "y": 2633.0
    },
-   "681": {
+   "698": {
     "node_type": "multimarker",
     "x": 1968.9,
     "y": 2593.0
    },
-   "690": {
+   "707": {
     "node_type": "midmarker",
     "x": 1567.8,
     "y": 2613.0
    },
-   "691": {
+   "708": {
     "node_type": "multimarker",
     "x": 1567.8,
     "y": 2633.0
    },
-   "692": {
+   "709": {
     "node_type": "multimarker",
     "x": 1567.8,
     "y": 2593.0
    },
-   "698": {
+   "715": {
     "node_type": "midmarker",
     "x": 5808.5,
     "y": 1724.3
    },
-   "699": {
+   "716": {
     "node_type": "multimarker",
     "x": 5808.5,
     "y": 1744.3
    },
-   "700": {
+   "717": {
     "node_type": "multimarker",
     "x": 5808.5,
     "y": 1704.3
    },
-   "706": {
+   "723": {
     "node_type": "midmarker",
     "x": 3793.2,
     "y": 2874.9
    },
-   "707": {
+   "724": {
     "node_type": "multimarker",
     "x": 3813.2,
     "y": 2874.9
    },
-   "708": {
+   "725": {
     "node_type": "multimarker",
     "x": 3773.2,
     "y": 2874.9
    },
-   "718": {
+   "735": {
     "node_type": "midmarker",
     "x": 3394.0,
     "y": 2874.9
    },
-   "719": {
+   "736": {
     "node_type": "multimarker",
     "x": 3414.0,
     "y": 2873.8
    },
-   "720": {
+   "737": {
     "node_type": "multimarker",
     "x": 3374.0,
     "y": 2876.0
    },
-   "729": {
+   "746": {
     "node_type": "midmarker",
     "x": 2776.5,
     "y": 2175.9
    },
-   "730": {
+   "747": {
     "node_type": "multimarker",
     "x": 2776.5,
     "y": 2195.9
    },
-   "731": {
+   "748": {
     "node_type": "multimarker",
     "x": 2776.5,
     "y": 2155.9
    },
-   "739": {
+   "756": {
     "node_type": "midmarker",
     "x": 3394.0,
     "y": 3214.9
    },
-   "740": {
+   "757": {
     "node_type": "multimarker",
     "x": 3374.1,
     "y": 3217.2
    },
-   "741": {
+   "758": {
     "node_type": "multimarker",
     "x": 3413.9,
     "y": 3212.6
    },
-   "748": {
+   "765": {
     "node_type": "midmarker",
     "x": 668.6,
     "y": 1688.7
    },
-   "749": {
+   "766": {
     "node_type": "multimarker",
     "x": 688.6,
     "y": 1687.7
    },
-   "750": {
+   "767": {
     "node_type": "multimarker",
     "x": 648.6,
     "y": 1689.7
    },
-   "759": {
+   "776": {
     "node_type": "midmarker",
     "x": 5494.5,
     "y": 3398.3
    },
-   "760": {
+   "777": {
     "node_type": "multimarker",
     "x": 5474.5,
     "y": 3399.4
    },
-   "761": {
+   "778": {
     "node_type": "multimarker",
     "x": 5514.5,
     "y": 3397.2
    },
-   "770": {
+   "787": {
     "node_type": "midmarker",
     "x": 2167.8,
     "y": 3213.0
    },
-   "771": {
+   "788": {
     "node_type": "multimarker",
     "x": 2148.0,
     "y": 3215.6
    },
-   "772": {
+   "789": {
     "node_type": "multimarker",
     "x": 2187.6,
     "y": 3210.4
    },
-   "779": {
+   "796": {
     "node_type": "midmarker",
     "x": 463.7,
     "y": 1947.3
    },
-   "780": {
+   "797": {
     "node_type": "multimarker",
     "x": 463.2,
     "y": 1927.3
    },
-   "781": {
+   "798": {
     "node_type": "multimarker",
     "x": 464.2,
     "y": 1967.3
    },
-   "792": {
+   "809": {
     "node_type": "midmarker",
     "x": 5258.5,
     "y": 3177.8
    },
-   "793": {
+   "810": {
     "node_type": "multimarker",
     "x": 5238.6,
     "y": 3175.6
    },
-   "794": {
+   "811": {
     "node_type": "multimarker",
     "x": 5278.4,
     "y": 3180.0
    },
-   "801": {
+   "818": {
     "node_type": "midmarker",
     "x": 1567.8,
     "y": 2965.5
    },
-   "802": {
+   "819": {
     "node_type": "multimarker",
     "x": 1569.6,
     "y": 2985.4
    },
-   "803": {
+   "820": {
     "node_type": "multimarker",
     "x": 1566.0,
     "y": 2945.6
    },
-   "814": {
+   "831": {
     "node_type": "midmarker",
     "x": 5611.7,
     "y": 1908.7
    },
-   "815": {
+   "832": {
     "node_type": "multimarker",
     "x": 5591.7,
     "y": 1909.2
    },
-   "816": {
+   "833": {
     "node_type": "multimarker",
     "x": 5631.7,
     "y": 1908.2
    },
-   "827": {
+   "844": {
     "node_type": "midmarker",
     "x": 5258.5,
     "y": 2711.8
    },
-   "828": {
+   "845": {
     "node_type": "multimarker",
     "x": 5278.5,
     "y": 2711.8
    },
-   "829": {
+   "846": {
     "node_type": "multimarker",
     "x": 5238.5,
     "y": 2711.8
    },
-   "837": {
+   "854": {
     "node_type": "midmarker",
     "x": 4797.7,
     "y": 2711.8
    },
-   "838": {
+   "855": {
     "node_type": "multimarker",
     "x": 4817.6,
     "y": 2709.7
    },
-   "839": {
+   "856": {
     "node_type": "multimarker",
     "x": 4777.8,
     "y": 2713.9
    },
-   "846": {
+   "863": {
     "node_type": "midmarker",
     "x": 5429.0,
     "y": 727.8
    },
-   "847": {
+   "864": {
     "node_type": "multimarker",
     "x": 5409.0,
     "y": 727.3
    },
-   "848": {
+   "865": {
     "node_type": "multimarker",
     "x": 5449.0,
     "y": 728.3
    },
-   "859": {
+   "876": {
     "node_type": "midmarker",
     "x": 3394.0,
     "y": 1737.9
    },
-   "860": {
+   "877": {
     "node_type": "multimarker",
     "x": 3413.9,
     "y": 1735.7
    },
-   "861": {
+   "878": {
     "node_type": "multimarker",
     "x": 3374.1,
     "y": 1740.1
    },
-   "870": {
+   "887": {
     "node_type": "midmarker",
     "x": 4797.7,
     "y": 2479.6
    },
-   "871": {
+   "888": {
     "node_type": "multimarker",
     "x": 4777.7,
     "y": 2480.6
    },
-   "872": {
+   "889": {
     "node_type": "multimarker",
     "x": 4817.7,
     "y": 2478.6
    },
-   "881": {
+   "898": {
     "node_type": "midmarker",
     "x": 2367.8,
     "y": 2613.0
    },
-   "882": {
+   "899": {
     "node_type": "multimarker",
     "x": 2372.0,
     "y": 2632.6
    },
-   "883": {
+   "900": {
     "node_type": "multimarker",
     "x": 2363.6,
     "y": 2593.4
    },
-   "891": {
+   "908": {
     "node_type": "midmarker",
     "x": 5258.5,
     "y": 2479.6
    },
-   "892": {
+   "909": {
     "node_type": "multimarker",
     "x": 5238.5,
     "y": 2479.6
    },
-   "893": {
+   "910": {
     "node_type": "multimarker",
     "x": 5278.5,
     "y": 2479.6
    },
-   "901": {
+   "918": {
     "node_type": "midmarker",
     "x": 1367.8,
     "y": 3213.0
    },
-   "902": {
+   "919": {
     "node_type": "multimarker",
     "x": 1387.6,
     "y": 3210.4
    },
-   "903": {
+   "920": {
     "node_type": "multimarker",
     "x": 1348.0,
     "y": 3215.6
    },
-   "910": {
+   "927": {
     "node_type": "midmarker",
     "x": 2167.8,
     "y": 3413.8
    },
-   "911": {
+   "928": {
     "node_type": "multimarker",
     "x": 2187.6,
     "y": 3411.3
    },
-   "912": {
+   "929": {
     "node_type": "multimarker",
     "x": 2148.0,
     "y": 3416.3
    },
-   "919": {
+   "936": {
     "node_type": "midmarker",
     "x": 2567.8,
     "y": 3213.0
    },
-   "920": {
+   "937": {
     "node_type": "multimarker",
     "x": 2548.0,
     "y": 3210.4
    },
-   "921": {
+   "938": {
     "node_type": "multimarker",
     "x": 2587.6,
     "y": 3215.6
    },
-   "928": {
+   "945": {
     "node_type": "midmarker",
     "x": 3794.0,
     "y": 1737.9
    },
-   "929": {
+   "946": {
     "node_type": "multimarker",
     "x": 3814.0,
     "y": 1739.1
    },
-   "930": {
+   "947": {
     "node_type": "multimarker",
     "x": 3774.0,
     "y": 1736.7
    },
-   "940": {
+   "957": {
     "node_type": "midmarker",
     "x": 2367.8,
     "y": 3013.0
    },
-   "941": {
+   "958": {
     "node_type": "multimarker",
     "x": 2361.8,
     "y": 3032.1
    },
-   "942": {
+   "959": {
     "node_type": "multimarker",
     "x": 2373.8,
     "y": 2993.9
    },
-   "949": {
+   "966": {
     "node_type": "midmarker",
     "x": 2766.0,
     "y": 2901.0
    },
-   "950": {
+   "967": {
     "node_type": "multimarker",
     "x": 2765.5,
     "y": 2921.0
    },
-   "951": {
+   "968": {
     "node_type": "multimarker",
     "x": 2766.5,
     "y": 2881.0
    },
-   "962": {
+   "979": {
     "node_type": "midmarker",
     "x": 2333.9,
     "y": 1558.6
    },
-   "963": {
+   "980": {
     "node_type": "multimarker",
     "x": 2331.6,
     "y": 1578.5
    },
-   "964": {
+   "981": {
     "node_type": "multimarker",
     "x": 2336.2,
     "y": 1538.7
    },
-   "971": {
+   "988": {
     "node_type": "midmarker",
     "x": 967.8,
     "y": 3213.0
    },
-   "972": {
+   "989": {
     "node_type": "multimarker",
     "x": 987.8,
     "y": 3213.0
    },
-   "973": {
+   "990": {
     "node_type": "multimarker",
     "x": 947.8,
     "y": 3213.0
    },
-   "979": {
+   "996": {
     "node_type": "midmarker",
     "x": 767.6,
     "y": 2984.9
    },
-   "980": {
+   "997": {
     "node_type": "multimarker",
-    "x": 767.6,
-    "y": 2964.9
-   },
-   "981": {
-    "node_type": "multimarker",
-    "x": 767.6,
+    "x": 768.6,
     "y": 3004.9
    },
-   "989": {
+   "998": {
+    "node_type": "multimarker",
+    "x": 766.6,
+    "y": 2964.9
+   },
+   "1007": {
     "node_type": "midmarker",
     "x": 2733.9,
     "y": 1158.6
    },
-   "990": {
+   "1008": {
     "node_type": "multimarker",
     "x": 2733.9,
     "y": 1138.6
    },
-   "991": {
+   "1009": {
     "node_type": "multimarker",
     "x": 2733.9,
     "y": 1178.6
    },
-   "1001": {
+   "1019": {
     "node_type": "midmarker",
     "x": 2733.9,
     "y": 1558.6
    },
-   "1002": {
+   "1020": {
     "node_type": "multimarker",
     "x": 2734.9,
     "y": 1538.6
    },
-   "1003": {
+   "1021": {
     "node_type": "multimarker",
     "x": 2732.9,
     "y": 1578.6
    },
-   "1012": {
+   "1030": {
     "node_type": "midmarker",
     "x": 3990.4,
     "y": 1989.9
    },
-   "1013": {
+   "1031": {
     "node_type": "multimarker",
     "x": 3990.9,
     "y": 2009.9
    },
-   "1014": {
+   "1032": {
     "node_type": "multimarker",
     "x": 3989.9,
     "y": 1969.9
    },
-   "1025": {
+   "1043": {
     "node_type": "midmarker",
     "x": 2259.9,
     "y": 2898.6
    },
-   "1026": {
+   "1044": {
     "node_type": "multimarker",
     "x": 2239.9,
     "y": 2899.5
    },
-   "1027": {
+   "1045": {
     "node_type": "multimarker",
     "x": 2279.9,
     "y": 2897.7
+   },
+   "1056": {
+    "node_type": "midmarker",
+    "x": 6402.7,
+    "y": 842.9
+   },
+   "1057": {
+    "node_type": "multimarker",
+    "x": 6382.8,
+    "y": 841.3
+   },
+   "1058": {
+    "node_type": "multimarker",
+    "x": 6422.6,
+    "y": 844.5
+   },
+   "1068": {
+    "node_type": "midmarker",
+    "x": 6822.7,
+    "y": 842.9
+   },
+   "1069": {
+    "node_type": "multimarker",
+    "x": 6802.8,
+    "y": 840.9
+   },
+   "1070": {
+    "node_type": "multimarker",
+    "x": 6842.6,
+    "y": 844.9
+   },
+   "1079": {
+    "node_type": "midmarker",
+    "x": 7242.7,
+    "y": 842.9
+   },
+   "1080": {
+    "node_type": "multimarker",
+    "x": 7222.8,
+    "y": 841.0
+   },
+   "1081": {
+    "node_type": "multimarker",
+    "x": 7262.6,
+    "y": 844.8
+   },
+   "1088": {
+    "node_type": "midmarker",
+    "x": 7662.7,
+    "y": 842.9
+   },
+   "1089": {
+    "node_type": "multimarker",
+    "x": 7642.8,
+    "y": 840.9
+   },
+   "1090": {
+    "node_type": "multimarker",
+    "x": 7682.6,
+    "y": 844.9
    }
   },
   "text_labels": {
-   "1038": {
+   "1099": {
     "text": "Nucleus",
     "x": 4476.4,
     "y": 1471.3
    },
-   "1039": {
+   "1100": {
     "text": "Peroxisome",
     "x": 4513.2,
     "y": 2299.1
    },
-   "1040": {
+   "1101": {
     "text": "Endoplasmic reticulum",
     "x": 4641.3,
     "y": 532.8
    },
-   "1041": {
+   "1102": {
     "text": "Cytosol",
     "x": 274.5,
     "y": 529.6
    },
-   "1042": {
+   "1103": {
     "text": "Omega-3 fatty acid metabolism",
-    "x": 2811.8,
+    "x": 3906.8,
     "y": 282.5
+   },
+   "1104": {
+    "text": "Endoplasmic reticulum",
+    "x": 7632.6,
+    "y": 520.4
    }
   },
   "canvas": {
    "x": 0,
    "y": 0,
-   "width": 6362.7,
+   "width": 8552.7,
    "height": 3923.9
   }
  }

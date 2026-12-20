@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism (Human-GEM 2.1.1)",
+  "map_name": "Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism (Human-GEM 2.2.0)",
   "map_id": "tricarboxylic_acid_cycle_and_glyoxylate_dicarboxylate_metabolism",
-  "map_description": "Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -1199,7 +1199,7 @@
     "reversibility": false,
     "label_x": 1291.7,
     "label_y": 1305.1,
-    "gene_reaction_rule": "ENSG00000134333 or ENSG00000111716 or ENSG00000166796 or ENSG00000166800 or ENSG00000171989",
+    "gene_reaction_rule": "ENSG00000134333 or ENSG00000111716",
     "genes": [
      {
       "bigg_id": "ENSG00000111716",
@@ -1208,18 +1208,6 @@
      {
       "bigg_id": "ENSG00000134333",
       "name": "LDHA"
-     },
-     {
-      "bigg_id": "ENSG00000166796",
-      "name": "LDHC"
-     },
-     {
-      "bigg_id": "ENSG00000166800",
-      "name": "LDHAL6A"
-     },
-     {
-      "bigg_id": "ENSG00000171989",
-      "name": "LDHAL6B"
      }
     ],
     "metabolites": [
@@ -2941,7 +2929,7 @@
    "508": {
     "name": "glycolate:NADP+ oxidoreductase",
     "bigg_id": "MAR07702",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 1633.6,
     "label_y": 1754.3,
     "gene_reaction_rule": "ENSG00000137106",
@@ -3031,11 +3019,11 @@
     }
    },
    "520": {
-    "name": "MAR20111",
+    "name": "malate synthase (glyoxalate)",
     "bigg_id": "MAR20111",
     "reversibility": false,
     "label_x": 3871.8,
-    "label_y": 802.4,
+    "label_y": 1045.9,
     "gene_reaction_rule": "ENSG00000125246",
     "genes": [
      {

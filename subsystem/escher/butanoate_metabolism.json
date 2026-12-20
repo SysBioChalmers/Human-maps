@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Butanoate metabolism (Human-GEM 2.1.1)",
+  "map_name": "Butanoate metabolism (Human-GEM 2.2.0)",
   "map_id": "butanoate_metabolism",
-  "map_description": "Butanoate metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Butanoate metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -388,7 +388,7 @@
     "reversibility": true,
     "label_x": 978.1,
     "label_y": 950.7,
-    "gene_reaction_rule": "ENSG00000134333 or ENSG00000111716 or ENSG00000166796 or ENSG00000166800",
+    "gene_reaction_rule": "ENSG00000134333 or ENSG00000111716 or ENSG00000166796",
     "genes": [
      {
       "bigg_id": "ENSG00000111716",
@@ -401,10 +401,6 @@
      {
       "bigg_id": "ENSG00000166796",
       "name": "LDHC"
-     },
-     {
-      "bigg_id": "ENSG00000166800",
-      "name": "LDHAL6A"
      }
     ],
     "metabolites": [
@@ -570,8 +566,13 @@
     "reversibility": false,
     "label_x": 1625.3,
     "label_y": 1750.8,
-    "gene_reaction_rule": "",
-    "genes": [],
+    "gene_reaction_rule": "ENSG00000112972",
+    "genes": [
+     {
+      "bigg_id": "ENSG00000112972",
+      "name": "HMGCS1"
+     }
+    ],
     "metabolites": [
      {
       "bigg_id": "MAM01255x",
@@ -1038,7 +1039,7 @@
     }
    },
    "201": {
-    "name": "MAR20013",
+    "name": "hydroxyacid-oxoacid transhydrogenase ((S)-3-hydroxybutanoate)",
     "bigg_id": "MAR20013",
     "reversibility": false,
     "label_x": 2359.4,

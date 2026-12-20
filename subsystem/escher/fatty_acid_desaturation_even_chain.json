@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Fatty acid desaturation (even-chain) (Human-GEM 2.1.1)",
+  "map_name": "Fatty acid desaturation (even-chain) (Human-GEM 2.2.0)",
   "map_id": "fatty_acid_desaturation_even_chain",
-  "map_description": "Fatty acid desaturation (even-chain): a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Fatty acid desaturation (even-chain): a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -14,19 +14,11 @@
     "reversibility": false,
     "label_x": 456.9,
     "label_y": 962.8,
-    "gene_reaction_rule": "ENSG00000134824 or ENSG00000149485 or ENSG00000221968",
+    "gene_reaction_rule": "ENSG00000134824",
     "genes": [
      {
       "bigg_id": "ENSG00000134824",
       "name": "FADS2"
-     },
-     {
-      "bigg_id": "ENSG00000149485",
-      "name": "FADS1"
-     },
-     {
-      "bigg_id": "ENSG00000221968",
-      "name": "FADS3"
      }
     ],
     "metabolites": [
@@ -117,11 +109,11 @@
     }
    },
    "116": {
-    "name": "stearoyl-CoA 9-desaturase (palmitoyl-CoA)",
+    "name": "stearoyl-CoA 9-desaturase (palmitoyl-CoA to palmitoleoyl-CoA)",
     "bigg_id": "MAR02286",
     "reversibility": false,
-    "label_x": 1987.4,
-    "label_y": 1060.2,
+    "label_x": 2191.3,
+    "label_y": 1195.7,
     "gene_reaction_rule": "ENSG00000099194 or ENSG00000145284",
     "genes": [
      {
@@ -227,7 +219,7 @@
     }
    },
    "129": {
-    "name": "stearoyl-CoA 9-desaturase (palmitoyl-CoA)",
+    "name": "stearoyl-CoA 9-desaturase (palmitoyl-CoA to 7-hexadecenoyl-CoA)",
     "bigg_id": "MAR02287",
     "reversibility": false,
     "label_x": 1986.9,
@@ -342,19 +334,11 @@
     "reversibility": false,
     "label_x": 1562.6,
     "label_y": 1006.9,
-    "gene_reaction_rule": "ENSG00000134824 or ENSG00000149485 or ENSG00000221968",
+    "gene_reaction_rule": "ENSG00000149485",
     "genes": [
-     {
-      "bigg_id": "ENSG00000134824",
-      "name": "FADS2"
-     },
      {
       "bigg_id": "ENSG00000149485",
       "name": "FADS1"
-     },
-     {
-      "bigg_id": "ENSG00000221968",
-      "name": "FADS3"
      }
     ],
     "metabolites": [
@@ -445,7 +429,7 @@
     }
    },
    "155": {
-    "name": "stearoyl-CoA 9-desaturase (myristoyl-CoA)",
+    "name": "stearoyl-CoA 9-desaturase (myristoyl-CoA to (7Z)-tetradecenoyl-CoA)",
     "bigg_id": "MAR02282",
     "reversibility": false,
     "label_x": 2726.4,
@@ -549,7 +533,7 @@
     }
    },
    "168": {
-    "name": "stearoyl-CoA 9-desaturase (stearoyl-CoA)",
+    "name": "stearoyl-CoA 9-desaturase to cis-vaccenoyl-CoA",
     "bigg_id": "MAR02293",
     "reversibility": false,
     "label_x": 1089.4,
@@ -653,7 +637,7 @@
     }
    },
    "181": {
-    "name": "stearoyl-CoA 9-desaturase (stearoyl-CoA)",
+    "name": "stearoyl-CoA 9-desaturase to oleoyl-CoA",
     "bigg_id": "MAR02294",
     "reversibility": false,
     "label_x": 557.5,
@@ -763,7 +747,7 @@
     }
    },
    "194": {
-    "name": "stearoyl-CoA 9-desaturase (myristoyl-CoA)",
+    "name": "stearoyl-CoA 9-desaturase (myristoyl-CoA to 5-tetradecenoyl-CoA)",
     "bigg_id": "MAR02284",
     "reversibility": false,
     "label_x": 2726.4,
@@ -867,7 +851,7 @@
     }
    },
    "207": {
-    "name": "stearoyl-CoA 9-desaturase (stearoyl-CoA)",
+    "name": "stearoyl-CoA 9-desaturase to (9E)-octadecenoyl-CoA",
     "bigg_id": "MAR02295",
     "reversibility": false,
     "label_x": 555.7,
@@ -971,7 +955,7 @@
     }
    },
    "220": {
-    "name": "stearoyl-CoA 9-desaturase (stearoyl-CoA)",
+    "name": "stearoyl-CoA 9-desaturase to (7Z)-octadecenoyl-CoA",
     "bigg_id": "MAR02296",
     "reversibility": false,
     "label_x": 1280.6,
@@ -1081,11 +1065,11 @@
     }
    },
    "233": {
-    "name": "stearoyl-CoA 9-desaturase (myristoyl-CoA)",
+    "name": "stearoyl-CoA 9-desaturase (myristoyl-CoA to (9E)-tetradecenoyl-CoA)",
     "bigg_id": "MAR02281",
     "reversibility": false,
     "label_x": 2350.4,
-    "label_y": 994.6,
+    "label_y": 1084.6,
     "gene_reaction_rule": "ENSG00000099194 or ENSG00000145284",
     "genes": [
      {
@@ -1185,11 +1169,11 @@
     }
    },
    "246": {
-    "name": "stearoyl-CoA 9-desaturase (stearoyl-CoA)",
+    "name": "stearoyl-CoA 9-desaturase to (13Z)-octadecenoyl-CoA",
     "bigg_id": "MAR02292",
     "reversibility": false,
-    "label_x": 1282.2,
-    "label_y": 1315.5,
+    "label_x": 1266.3,
+    "label_y": 1290.0,
     "gene_reaction_rule": "ENSG00000099194 or ENSG00000145284",
     "genes": [
      {

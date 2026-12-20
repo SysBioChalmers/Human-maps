@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Beta oxidation of odd-chain fatty acids (mitochondrial) (Human-GEM 2.1.1)",
+  "map_name": "Beta oxidation of odd-chain fatty acids (mitochondrial) (Human-GEM 2.2.0)",
   "map_id": "beta_oxidation_of_odd_chain_fatty_acids_mitochondrial",
-  "map_description": "Beta oxidation of odd-chain fatty acids (mitochondrial): a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Beta oxidation of odd-chain fatty acids (mitochondrial): a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -78,7 +78,7 @@
     "reversibility": false,
     "label_x": 3302.7,
     "label_y": 578.4,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -87,10 +87,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -561,7 +557,7 @@
     "reversibility": false,
     "label_x": 1761.0,
     "label_y": 578.4,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -570,10 +566,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -639,7 +631,7 @@
     "reversibility": false,
     "label_x": 3288.6,
     "label_y": 1883.1,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
@@ -648,6 +640,10 @@
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
+     },
+     {
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      },
      {
       "bigg_id": "ENSG00000138796",
@@ -809,7 +805,7 @@
     "reversibility": false,
     "label_x": 2889.0,
     "label_y": 1916.1,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000167315",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -1021,19 +1017,15 @@
     "reversibility": false,
     "label_x": 2889.0,
     "label_y": 578.4,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
-     {
-      "bigg_id": "ENSG00000072506",
-      "name": "HSD17B10"
-     },
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
      },
      {
-      "bigg_id": "ENSG00000138796",
-      "name": "HADH"
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      }
     ],
     "metabolites": [
@@ -1304,7 +1296,7 @@
     "reversibility": false,
     "label_x": 2452.0,
     "label_y": 1600.1,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
@@ -1313,6 +1305,10 @@
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
+     },
+     {
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      },
      {
       "bigg_id": "ENSG00000138796",
@@ -1474,7 +1470,7 @@
     "reversibility": false,
     "label_x": 2889.0,
     "label_y": 1321.6,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000167315",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -1684,21 +1680,17 @@
     "name": "3-hydroxyacyl-CoA dehydrogenase (3-hydroxyheneicosanoyl-CoA)",
     "bigg_id": "MAR03172",
     "reversibility": false,
-    "label_x": 1399.9,
-    "label_y": 856.9,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "label_x": 1415.8,
+    "label_y": 838.9,
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
-     {
-      "bigg_id": "ENSG00000072506",
-      "name": "HSD17B10"
-     },
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
      },
      {
-      "bigg_id": "ENSG00000138796",
-      "name": "HADH"
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      }
     ],
     "metabolites": [
@@ -1838,17 +1830,13 @@
     "name": "3-hydroxyacyl-CoA dehydrogenase (3-hydroxypentanoyl-CoA)",
     "bigg_id": "MAR03204",
     "reversibility": false,
-    "label_x": 565.3,
+    "label_x": 625.3,
     "label_y": 2200.1,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
       "name": "HSD17B10"
-     },
-     {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
      },
      {
       "bigg_id": "ENSG00000138796",
@@ -1934,16 +1922,8 @@
     "reversibility": false,
     "label_x": 997.1,
     "label_y": 2233.1,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000167315",
     "genes": [
-     {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
-     },
-     {
-      "bigg_id": "ENSG00000138029",
-      "name": "HADHB"
-     },
      {
       "bigg_id": "ENSG00000167315",
       "name": "ACAA2"
@@ -2012,7 +1992,7 @@
     "reversibility": false,
     "label_x": 1004.2,
     "label_y": 1600.1,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
@@ -2021,6 +2001,10 @@
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
+     },
+     {
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      },
      {
       "bigg_id": "ENSG00000138796",
@@ -2100,7 +2084,7 @@
     "reversibility": false,
     "label_x": 1399.9,
     "label_y": 1321.6,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000167315",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -2178,7 +2162,7 @@
     "reversibility": false,
     "label_x": 1761.0,
     "label_y": 1672.6,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
@@ -2187,6 +2171,10 @@
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
+     },
+     {
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      },
      {
       "bigg_id": "ENSG00000138796",
@@ -2266,7 +2254,7 @@
     "reversibility": false,
     "label_x": 1399.9,
     "label_y": 1672.6,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000167315",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -2414,7 +2402,7 @@
     "reversibility": false,
     "label_x": 1399.9,
     "label_y": 1235.2,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
@@ -2423,6 +2411,10 @@
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
+     },
+     {
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      },
      {
       "bigg_id": "ENSG00000138796",
@@ -2502,7 +2494,7 @@
     "reversibility": false,
     "label_x": 1004.2,
     "label_y": 956.7,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -2511,10 +2503,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -2732,21 +2720,17 @@
     "name": "3-hydroxyacyl-CoA dehydrogenase (3-hydroxyheptadecanoyl-CoA)",
     "bigg_id": "MAR03180",
     "reversibility": false,
-    "label_x": 2889.0,
-    "label_y": 1200.2,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "label_x": 2904.9,
+    "label_y": 1217.2,
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
-     {
-      "bigg_id": "ENSG00000072506",
-      "name": "HSD17B10"
-     },
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
      },
      {
-      "bigg_id": "ENSG00000138796",
-      "name": "HADH"
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      }
     ],
     "metabolites": [
@@ -2822,7 +2806,7 @@
     "reversibility": false,
     "label_x": 2437.9,
     "label_y": 1167.2,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -2831,10 +2815,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
