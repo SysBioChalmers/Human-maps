@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Beta oxidation of unsaturated fatty acids (n-9) (mitochondrial) (Human-GEM 2.1.1)",
+  "map_name": "Beta oxidation of unsaturated fatty acids (n-9) (mitochondrial) (Human-GEM 2.2.0)",
   "map_id": "beta_oxidation_of_unsaturated_fatty_acids_n_9_mitochondrial",
-  "map_description": "Beta oxidation of unsaturated fatty acids (n-9) (mitochondrial): a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Beta oxidation of unsaturated fatty acids (n-9) (mitochondrial): a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -14,7 +14,7 @@
     "reversibility": false,
     "label_x": 1125.6,
     "label_y": 1596.4,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -23,10 +23,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -92,7 +88,7 @@
     "reversibility": false,
     "label_x": 2215.7,
     "label_y": 1876.8,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
@@ -101,6 +97,10 @@
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
+     },
+     {
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      },
      {
       "bigg_id": "ENSG00000138796",
@@ -262,7 +262,7 @@
     "reversibility": false,
     "label_x": 2215.7,
     "label_y": 2294.0,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000167315",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -335,7 +335,7 @@
     }
    },
    "112": {
-    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex",
+    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex (trans,cis-octadeca-2,9-dienoyl-CoA)",
     "bigg_id": "MAR03227",
     "reversibility": false,
     "label_x": 1125.6,
@@ -400,19 +400,15 @@
     "reversibility": false,
     "label_x": 1125.6,
     "label_y": 2552.2,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
-     {
-      "bigg_id": "ENSG00000072506",
-      "name": "HSD17B10"
-     },
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
      },
      {
-      "bigg_id": "ENSG00000138796",
-      "name": "HADH"
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      }
     ],
     "metabolites": [
@@ -552,7 +548,7 @@
     "reversibility": false,
     "label_x": 531.6,
     "label_y": 1317.9,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -561,10 +557,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -630,7 +622,7 @@
     "reversibility": false,
     "label_x": 1605.0,
     "label_y": 1506.4,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
@@ -639,6 +631,10 @@
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
+     },
+     {
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      },
      {
       "bigg_id": "ENSG00000138796",
@@ -800,7 +796,7 @@
     "reversibility": false,
     "label_x": 1605.0,
     "label_y": 901.3,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -809,10 +805,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -879,7 +871,7 @@
     }
    },
    "181": {
-    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex",
+    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex (trans,cis-2,11-eicosadienoyl-CoA)",
     "bigg_id": "MAR03223",
     "reversibility": false,
     "label_x": 835.0,
@@ -1032,19 +1024,15 @@
     "reversibility": false,
     "label_x": 1125.6,
     "label_y": 991.3,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
-     {
-      "bigg_id": "ENSG00000072506",
-      "name": "HSD17B10"
-     },
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
      },
      {
-      "bigg_id": "ENSG00000138796",
-      "name": "HADH"
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      }
     ],
     "metabolites": [
@@ -1115,7 +1103,7 @@
     }
    },
    "211": {
-    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex",
+    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex (trans,cis-myristo-2,5-dienoyl-CoA)",
     "bigg_id": "MAR03235",
     "reversibility": false,
     "label_x": 2215.7,
@@ -1262,7 +1250,7 @@
     "reversibility": false,
     "label_x": 1605.0,
     "label_y": 2642.2,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -1271,10 +1259,6 @@
      {
       "bigg_id": "ENSG00000138029",
       "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
      }
     ],
     "metabolites": [
@@ -1341,7 +1325,7 @@
     }
    },
    "240": {
-    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex",
+    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex (trans,cis-2,13-docosadienoyl-CoA)",
     "bigg_id": "MAR03219",
     "reversibility": false,
     "label_x": 531.6,
@@ -1405,7 +1389,7 @@
     "bigg_id": "MAR03230",
     "reversibility": false,
     "label_x": 1605.0,
-    "label_y": 2437.0,
+    "label_y": 2158.5,
     "gene_reaction_rule": "ENSG00000072778 or ENSG00000115361 or ENSG00000117054 or ENSG00000177646",
     "genes": [
      {
@@ -1488,19 +1472,15 @@
     "reversibility": false,
     "label_x": 531.6,
     "label_y": 2019.8,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029",
     "genes": [
-     {
-      "bigg_id": "ENSG00000072506",
-      "name": "HSD17B10"
-     },
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
      },
      {
-      "bigg_id": "ENSG00000138796",
-      "name": "HADH"
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      }
     ],
     "metabolites": [
@@ -1571,7 +1551,7 @@
     }
    },
    "270": {
-    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex",
+    "name": "hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex (trans,cis-hexadeca-2,7-dienoyl-CoA)",
     "bigg_id": "MAR03231",
     "reversibility": false,
     "label_x": 1605.0,

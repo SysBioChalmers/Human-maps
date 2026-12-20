@@ -2197,6 +2197,16 @@
       <clone/>
       <bbox x="2638.9" y="2837.3" w="14.0" h="14.0"/>
     </glyph>
+    <glyph class="simple chemical" id="met460" compartmentRef="comp3">
+      <label text="H+"/>
+      <clone/>
+      <bbox x="5243.1" y="2229.2" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met461" compartmentRef="comp3">
+      <label text="H+"/>
+      <clone/>
+      <bbox x="5720.9" y="2944.1" w="14.0" h="14.0"/>
+    </glyph>
     <glyph class="macromolecule" id="gene1" compartmentRef="comp1">
       <label text="CYP11A1"/>
       <bbox x="7265.5" y="1482.7" w="60.0" h="30.0"/>
@@ -3168,8 +3178,8 @@
     <glyph class="process" id="process_MAR07940">
       <label text="MAR07940"/>
       <bbox x="5164.6" y="2246.9" w="30.0" h="30.0"/>
-      <port id="process_MAR07940.1" x="5176.1" y="2237.1"/>
-      <port id="process_MAR07940.2" x="5183.1" y="2286.7"/>
+      <port id="process_MAR07940.1" x="5175.8" y="2237.2"/>
+      <port id="process_MAR07940.2" x="5183.4" y="2286.6"/>
     </glyph>
     <glyph class="process" id="process_MAR02743">
       <label text="MAR02743"/>
@@ -3180,8 +3190,8 @@
     <glyph class="process" id="process_MAR07941">
       <label text="MAR07941"/>
       <bbox x="5783.4" y="2910.4" w="30.0" h="30.0"/>
-      <port id="process_MAR07941.1" x="5807.7" y="2948.6"/>
-      <port id="process_MAR07941.2" x="5789.1" y="2902.2"/>
+      <port id="process_MAR07941.1" x="5808.5" y="2948.3"/>
+      <port id="process_MAR07941.2" x="5788.3" y="2902.5"/>
     </glyph>
     <glyph class="process" id="process_MAR07948">
       <label text="MAR07948"/>
@@ -3342,14 +3352,14 @@
     <glyph class="process" id="process_MAR01991">
       <label text="MAR01991"/>
       <bbox x="2559.0" y="2393.8" w="30.0" h="30.0"/>
-      <port id="process_MAR01991.1" x="2549.0" y="2409.3"/>
-      <port id="process_MAR01991.2" x="2599.0" y="2408.3"/>
+      <port id="process_MAR01991.1" x="2599.0" y="2408.3"/>
+      <port id="process_MAR01991.2" x="2549.0" y="2409.3"/>
     </glyph>
     <glyph class="process" id="process_MAR01990">
       <label text="MAR01990"/>
       <bbox x="2161.5" y="2393.8" w="30.0" h="30.0"/>
-      <port id="process_MAR01990.1" x="2151.5" y="2408.2"/>
-      <port id="process_MAR01990.2" x="2201.5" y="2409.4"/>
+      <port id="process_MAR01990.1" x="2201.5" y="2409.4"/>
+      <port id="process_MAR01990.2" x="2151.5" y="2408.2"/>
     </glyph>
     <glyph class="process" id="process_MAR07978">
       <label text="MAR07978"/>
@@ -4298,33 +4308,37 @@
     </arc>
     <arc class="consumption" id="process_MAR07940_c0" source="met93" target="process_MAR07940.1">
       <start x="5179.6" y="1970.3"/>
-      <end x="5176.1" y="2237.1"/>
+      <end x="5175.8" y="2237.2"/>
     </arc>
     <arc class="consumption" id="process_MAR07940_c1" source="met129" target="process_MAR07940.1">
       <start x="5258.7" y="2138.7"/>
-      <end x="5176.1" y="2237.1"/>
+      <end x="5175.8" y="2237.2"/>
     </arc>
     <arc class="consumption" id="process_MAR07940_c2" source="met130" target="process_MAR07940.1">
       <start x="5255.4" y="2186.1"/>
-      <end x="5176.1" y="2237.1"/>
+      <end x="5175.8" y="2237.2"/>
     </arc>
     <arc class="production" id="process_MAR07940_p3" source="process_MAR07940.2" target="met131">
-      <start x="5183.1" y="2286.7"/>
+      <start x="5183.4" y="2286.6"/>
       <end x="5255.4" y="2337.8"/>
     </arc>
     <arc class="production" id="process_MAR07940_p4" source="process_MAR07940.2" target="met132">
-      <start x="5183.1" y="2286.7"/>
+      <start x="5183.4" y="2286.6"/>
       <end x="5387.4" y="2261.9"/>
     </arc>
     <arc class="production" id="process_MAR07940_p5" source="process_MAR07940.2" target="met133">
-      <start x="5183.1" y="2286.7"/>
+      <start x="5183.4" y="2286.6"/>
       <next x="5179.6" y="2513.1"/>
       <next x="5296.6" y="2513.1"/>
       <end x="5296.6" y="2902.4"/>
     </arc>
     <arc class="production" id="process_MAR07940_p6" source="process_MAR07940.2" target="met134">
-      <start x="5183.1" y="2286.7"/>
+      <start x="5183.4" y="2286.6"/>
       <end x="5258.7" y="2385.1"/>
+    </arc>
+    <arc class="consumption" id="process_MAR07940_c7" source="met460" target="process_MAR07940.1">
+      <start x="5240.7" y="2239.7"/>
+      <end x="5175.8" y="2237.2"/>
     </arc>
     <arc class="catalysis" id="process_MAR07940_e0" source="gene38" target="process_MAR07940">
       <start x="5009.6" y="2248.0"/>
@@ -4357,31 +4371,35 @@
     <arc class="consumption" id="process_MAR07941_c0" source="met139" target="process_MAR07941.1">
       <start x="4899.1" y="3152.2"/>
       <next x="5798.4" y="3152.2"/>
-      <end x="5807.7" y="2948.6"/>
+      <end x="5808.5" y="2948.3"/>
     </arc>
     <arc class="consumption" id="process_MAR07941_c1" source="met140" target="process_MAR07941.1">
       <start x="5722.5" y="3001.3"/>
-      <end x="5807.7" y="2948.6"/>
+      <end x="5808.5" y="2948.3"/>
     </arc>
     <arc class="consumption" id="process_MAR07941_c2" source="met141" target="process_MAR07941.1">
       <start x="5719.2" y="3048.6"/>
-      <end x="5807.7" y="2948.6"/>
+      <end x="5808.5" y="2948.3"/>
     </arc>
     <arc class="production" id="process_MAR07941_p3" source="process_MAR07941.2" target="met142">
-      <start x="5789.1" y="2902.2"/>
+      <start x="5788.3" y="2902.5"/>
       <end x="5719.2" y="2802.2"/>
     </arc>
     <arc class="production" id="process_MAR07941_p4" source="process_MAR07941.2" target="met143">
-      <start x="5789.1" y="2902.2"/>
+      <start x="5788.3" y="2902.5"/>
       <end x="5798.4" y="2650.1"/>
     </arc>
     <arc class="production" id="process_MAR07941_p5" source="process_MAR07941.2" target="met133">
-      <start x="5789.1" y="2902.2"/>
+      <start x="5788.3" y="2902.5"/>
       <end x="5329.6" y="2925.4"/>
     </arc>
     <arc class="production" id="process_MAR07941_p6" source="process_MAR07941.2" target="met144">
-      <start x="5789.1" y="2902.2"/>
+      <start x="5788.3" y="2902.5"/>
       <end x="5722.5" y="2849.6"/>
+    </arc>
+    <arc class="consumption" id="process_MAR07941_c7" source="met461" target="process_MAR07941.1">
+      <start x="5737.3" y="2947.6"/>
+      <end x="5808.5" y="2948.3"/>
     </arc>
     <arc class="catalysis" id="process_MAR07941_e0" source="gene40" target="process_MAR07941">
       <start x="5798.4" y="2925.4"/>
@@ -5192,66 +5210,66 @@
       <start x="2496.5" y="2076.3"/>
       <end x="2496.5" y="2151.3"/>
     </arc>
-    <arc class="consumption" id="process_MAR01991_c0" source="met272" target="process_MAR01991.1">
-      <start x="2498.1" y="2484.7"/>
-      <end x="2549.0" y="2409.3"/>
+    <arc class="production" id="process_MAR01991_p0" source="process_MAR01991.2" target="met272">
+      <start x="2549.0" y="2409.3"/>
+      <end x="2498.1" y="2484.7"/>
     </arc>
-    <arc class="consumption" id="process_MAR01991_c1" source="met273" target="process_MAR01991.1">
-      <start x="2496.0" y="2528.4"/>
-      <end x="2549.0" y="2409.3"/>
+    <arc class="production" id="process_MAR01991_p1" source="process_MAR01991.2" target="met273">
+      <start x="2549.0" y="2409.3"/>
+      <end x="2496.0" y="2528.4"/>
     </arc>
-    <arc class="consumption" id="process_MAR01991_c2" source="met274" target="process_MAR01991.1">
-      <start x="2399.5" y="2408.8"/>
-      <end x="2549.0" y="2409.3"/>
+    <arc class="production" id="process_MAR01991_p2" source="process_MAR01991.2" target="met274">
+      <start x="2549.0" y="2409.3"/>
+      <end x="2399.5" y="2408.8"/>
     </arc>
-    <arc class="production" id="process_MAR01991_p3" source="process_MAR01991.2" target="met275">
-      <start x="2599.0" y="2408.3"/>
-      <end x="2649.8" y="2484.7"/>
+    <arc class="consumption" id="process_MAR01991_c3" source="met275" target="process_MAR01991.1">
+      <start x="2649.8" y="2484.7"/>
+      <end x="2599.0" y="2408.3"/>
     </arc>
-    <arc class="production" id="process_MAR01991_p4" source="process_MAR01991.2" target="met276">
-      <start x="2599.0" y="2408.3"/>
-      <end x="2805.1" y="2492.1"/>
+    <arc class="consumption" id="process_MAR01991_c4" source="met276" target="process_MAR01991.1">
+      <start x="2805.1" y="2492.1"/>
+      <end x="2599.0" y="2408.3"/>
     </arc>
-    <arc class="production" id="process_MAR01991_p5" source="process_MAR01991.2" target="met268">
-      <start x="2599.0" y="2408.3"/>
+    <arc class="consumption" id="process_MAR01991_c5" source="met268" target="process_MAR01991.1">
+      <start x="2724.0" y="2174.3"/>
       <next x="2724.0" y="2408.8"/>
-      <end x="2724.0" y="2174.3"/>
+      <end x="2599.0" y="2408.3"/>
     </arc>
-    <arc class="production" id="process_MAR01991_p6" source="process_MAR01991.2" target="met277">
-      <start x="2599.0" y="2408.3"/>
-      <end x="2726.3" y="2489.5"/>
+    <arc class="consumption" id="process_MAR01991_c6" source="met277" target="process_MAR01991.1">
+      <start x="2726.3" y="2489.5"/>
+      <end x="2599.0" y="2408.3"/>
     </arc>
     <arc class="catalysis" id="process_MAR01991_e0" source="gene104" target="process_MAR01991">
       <start x="2574.0" y="2333.8"/>
       <end x="2574.0" y="2408.8"/>
     </arc>
-    <arc class="consumption" id="process_MAR01990_c0" source="met278" target="process_MAR01990.1">
-      <start x="2100.6" y="2333.0"/>
-      <end x="2151.5" y="2408.2"/>
+    <arc class="production" id="process_MAR01990_p0" source="process_MAR01990.2" target="met278">
+      <start x="2151.5" y="2408.2"/>
+      <end x="2100.6" y="2333.0"/>
     </arc>
-    <arc class="consumption" id="process_MAR01990_c1" source="met279" target="process_MAR01990.1">
-      <start x="2098.2" y="2286.0"/>
-      <end x="2151.5" y="2408.2"/>
+    <arc class="production" id="process_MAR01990_p1" source="process_MAR01990.2" target="met279">
+      <start x="2151.5" y="2408.2"/>
+      <end x="2098.2" y="2286.0"/>
     </arc>
-    <arc class="consumption" id="process_MAR01990_c2" source="met56" target="process_MAR01990.1">
-      <start x="1999.5" y="2408.8"/>
-      <end x="2151.5" y="2408.2"/>
+    <arc class="production" id="process_MAR01990_p2" source="process_MAR01990.2" target="met56">
+      <start x="2151.5" y="2408.2"/>
+      <end x="1999.5" y="2408.8"/>
     </arc>
-    <arc class="production" id="process_MAR01990_p3" source="process_MAR01990.2" target="met280">
-      <start x="2201.5" y="2409.4"/>
-      <end x="2252.3" y="2333.0"/>
+    <arc class="consumption" id="process_MAR01990_c3" source="met280" target="process_MAR01990.1">
+      <start x="2252.3" y="2333.0"/>
+      <end x="2201.5" y="2409.4"/>
     </arc>
-    <arc class="production" id="process_MAR01990_p4" source="process_MAR01990.2" target="met281">
-      <start x="2201.5" y="2409.4"/>
-      <end x="2407.6" y="2325.6"/>
+    <arc class="consumption" id="process_MAR01990_c4" source="met281" target="process_MAR01990.1">
+      <start x="2407.6" y="2325.6"/>
+      <end x="2201.5" y="2409.4"/>
     </arc>
-    <arc class="production" id="process_MAR01990_p5" source="process_MAR01990.2" target="met274">
-      <start x="2201.5" y="2409.4"/>
-      <end x="2333.5" y="2408.8"/>
+    <arc class="consumption" id="process_MAR01990_c5" source="met274" target="process_MAR01990.1">
+      <start x="2333.5" y="2408.8"/>
+      <end x="2201.5" y="2409.4"/>
     </arc>
-    <arc class="production" id="process_MAR01990_p6" source="process_MAR01990.2" target="met282">
-      <start x="2201.5" y="2409.4"/>
-      <end x="2328.8" y="2328.2"/>
+    <arc class="consumption" id="process_MAR01990_c6" source="met282" target="process_MAR01990.1">
+      <start x="2328.8" y="2328.2"/>
+      <end x="2201.5" y="2409.4"/>
     </arc>
     <arc class="catalysis" id="process_MAR01990_e0" source="gene105" target="process_MAR01990">
       <start x="2176.5" y="2483.8"/>

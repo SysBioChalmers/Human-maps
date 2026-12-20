@@ -7,7 +7,7 @@
     </glyph>
     <glyph class="compartment" id="comp2">
       <label text="Mitochondria"/>
-      <bbox x="4149.4" y="1524.0" w="687.1" h="1064.5"/>
+      <bbox x="4149.4" y="1524.0" w="1377.1" h="1220.0"/>
     </glyph>
     <glyph class="compartment" id="comp3">
       <label text="Peroxisome"/>
@@ -144,6 +144,7 @@
     </glyph>
     <glyph class="simple chemical" id="met29" compartmentRef="comp2">
       <label text="NADP+"/>
+      <clone/>
       <bbox x="4642.0" y="1801.2" w="60.0" h="40.0"/>
     </glyph>
     <glyph class="simple chemical" id="met30" compartmentRef="comp2">
@@ -718,6 +719,44 @@
       <clone/>
       <bbox x="3861.8" y="1383.6" w="14.0" h="14.0"/>
     </glyph>
+    <glyph class="simple chemical" id="met152" compartmentRef="comp2">
+      <label text="H2O"/>
+      <clone/>
+      <bbox x="4936.5" y="1934.0" w="60.0" h="40.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met153" compartmentRef="comp2">
+      <label text="NAD+"/>
+      <clone/>
+      <bbox x="5356.5" y="1934.0" w="60.0" h="40.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met154" compartmentRef="comp2">
+      <label text="NADP+"/>
+      <clone/>
+      <bbox x="5129.5" y="2009.0" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met155" compartmentRef="comp2">
+      <label text="Pi"/>
+      <clone/>
+      <bbox x="5209.5" y="2009.0" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met156" compartmentRef="comp2">
+      <label text="H2O"/>
+      <clone/>
+      <bbox x="4936.5" y="2494.0" w="60.0" h="40.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met157" compartmentRef="comp2">
+      <label text="NADH"/>
+      <bbox x="5356.5" y="2494.0" w="60.0" h="40.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met158" compartmentRef="comp2">
+      <label text="NADPH"/>
+      <bbox x="5129.5" y="2569.0" w="14.0" h="14.0"/>
+    </glyph>
+    <glyph class="simple chemical" id="met159" compartmentRef="comp2">
+      <label text="Pi"/>
+      <clone/>
+      <bbox x="5209.5" y="2569.0" w="14.0" h="14.0"/>
+    </glyph>
     <glyph class="macromolecule" id="gene1">
       <label text="HAAO"/>
       <bbox x="3523.9" y="1242.8" w="60.0" h="30.0"/>
@@ -783,240 +822,236 @@
       <bbox x="2196.8" y="2344.1" w="60.0" h="30.0"/>
     </glyph>
     <glyph class="macromolecule" id="gene17">
-      <label text="NT5C3B"/>
-      <bbox x="2449.3" y="1874.1" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene18">
-      <label text="NT5C"/>
-      <bbox x="2389.3" y="1844.1" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene19">
-      <label text="NT5C1A"/>
-      <bbox x="2449.3" y="1844.1" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene20">
-      <label text="NT5C1B"/>
-      <bbox x="2389.3" y="1874.1" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene21">
-      <label text="NT5E"/>
-      <bbox x="2389.3" y="1904.1" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene22">
-      <label text="NT5C3A"/>
-      <bbox x="2389.3" y="1934.1" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene23">
-      <label text="ACP3"/>
-      <bbox x="2449.3" y="1904.1" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene24">
       <label text="NMRK2"/>
       <bbox x="2122.1" y="1898.2" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene25">
+    <glyph class="macromolecule" id="gene18">
       <label text="NMRK1"/>
       <bbox x="2122.1" y="1928.2" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene26">
+    <glyph class="macromolecule" id="gene19">
       <label text="NADSYN1"/>
       <bbox x="3625.7" y="1555.9" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene27">
+    <glyph class="macromolecule" id="gene20">
       <label text="NADSYN1"/>
       <bbox x="3631.0" y="2113.4" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene28">
-      <label text="BST1"/>
-      <bbox x="1645.5" y="869.8" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene29">
+    <glyph class="macromolecule" id="gene21">
       <label text="CD38"/>
       <bbox x="1645.5" y="899.8" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene30">
+    <glyph class="macromolecule" id="gene22">
       <label text="ART3"/>
       <bbox x="1550.4" y="1360.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene31">
+    <glyph class="macromolecule" id="gene23">
       <label text="ART4"/>
       <bbox x="1490.4" y="1390.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene32">
+    <glyph class="macromolecule" id="gene24">
       <label text="ART1"/>
       <bbox x="1490.4" y="1360.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene33">
+    <glyph class="macromolecule" id="gene25">
       <label text="SIRT6"/>
       <bbox x="1520.4" y="1420.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene34">
+    <glyph class="macromolecule" id="gene26">
       <label text="ART5"/>
       <bbox x="1550.4" y="1390.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene35">
+    <glyph class="macromolecule" id="gene27">
       <label text="NUDT12"/>
       <bbox x="3360.3" y="1609.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene36">
+    <glyph class="macromolecule" id="gene28">
       <label text="ENPP1"/>
       <bbox x="3420.3" y="1609.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene37">
+    <glyph class="macromolecule" id="gene29">
       <label text="ENPP3"/>
       <bbox x="3480.3" y="1609.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene38">
+    <glyph class="macromolecule" id="gene30">
       <label text="ART3"/>
       <bbox x="1430.4" y="1534.5" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene39">
+    <glyph class="macromolecule" id="gene31">
       <label text="ART4"/>
       <bbox x="1490.4" y="1534.5" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene40">
+    <glyph class="macromolecule" id="gene32">
       <label text="ART1"/>
       <bbox x="1550.4" y="1534.5" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene41">
+    <glyph class="macromolecule" id="gene33">
       <label text="SIRT6"/>
       <bbox x="1610.4" y="1534.5" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene42">
+    <glyph class="macromolecule" id="gene34">
       <label text="ART5"/>
       <bbox x="1670.4" y="1534.5" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene43" compartmentRef="comp1">
+    <glyph class="macromolecule" id="gene35" compartmentRef="comp1">
       <label text="NADSYN1"/>
       <bbox x="4620.6" y="979.6" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene44">
+    <glyph class="macromolecule" id="gene36">
       <label text="NMNAT1"/>
       <bbox x="3259.3" y="1659.0" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene45">
+    <glyph class="macromolecule" id="gene37">
       <label text="NMNAT2"/>
       <bbox x="3319.3" y="1659.0" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene46">
+    <glyph class="macromolecule" id="gene38">
       <label text="NMNAT3"/>
       <bbox x="3379.3" y="1659.0" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene47" compartmentRef="comp3">
+    <glyph class="macromolecule" id="gene39" compartmentRef="comp3">
       <label text="IDH1"/>
       <bbox x="5586.1" y="879.4" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene48">
+    <glyph class="macromolecule" id="gene40">
       <label text="NMNAT2"/>
       <bbox x="2116.7" y="2329.1" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene49">
+    <glyph class="macromolecule" id="gene41">
       <label text="NMNAT3"/>
       <bbox x="2116.7" y="2359.1" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene50" compartmentRef="comp2">
+    <glyph class="macromolecule" id="gene42" compartmentRef="comp2">
       <label text="NMNAT3"/>
       <bbox x="4457.1" y="2427.8" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene51">
+    <glyph class="macromolecule" id="gene43">
       <label text="QPRT"/>
       <bbox x="2775.1" y="1802.6" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene52">
-      <label text="NT5C3B"/>
-      <bbox x="2918.9" y="1325.8" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene53">
-      <label text="RBAK"/>
-      <bbox x="2918.9" y="1295.8" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene54">
-      <label text="NT5C"/>
-      <bbox x="2978.9" y="1325.8" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene55">
-      <label text="NT5C1A"/>
-      <bbox x="2918.9" y="1385.8" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene56">
-      <label text="NT5C1B"/>
-      <bbox x="2978.9" y="1355.8" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene57">
-      <label text="NT5E"/>
-      <bbox x="2978.9" y="1295.8" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene58">
-      <label text="NT5C3A"/>
-      <bbox x="2918.9" y="1355.8" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene59">
-      <label text="ACP3"/>
-      <bbox x="2978.9" y="1385.8" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene60">
+    <glyph class="macromolecule" id="gene44">
       <label text="NMRK2"/>
       <bbox x="2628.5" y="1446.0" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene61">
+    <glyph class="macromolecule" id="gene45">
       <label text="NMRK1"/>
       <bbox x="2628.5" y="1476.0" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene62" compartmentRef="comp1">
+    <glyph class="macromolecule" id="gene46" compartmentRef="comp1">
       <label text="NMNAT1"/>
       <bbox x="4508.8" y="871.2" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene63">
+    <glyph class="macromolecule" id="gene47">
       <label text="NAPRT"/>
       <bbox x="2448.4" y="1734.0" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene64">
-      <label text="BST1"/>
-      <bbox x="1770.3" y="872.5" w="60.0" h="30.0"/>
-    </glyph>
-    <glyph class="macromolecule" id="gene65">
+    <glyph class="macromolecule" id="gene48">
       <label text="CD38"/>
       <bbox x="1770.3" y="902.5" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene66">
+    <glyph class="macromolecule" id="gene49">
       <label text="PXYLP1"/>
       <bbox x="2729.1" y="2314.1" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene67">
+    <glyph class="macromolecule" id="gene50">
       <label text="ACP7"/>
       <bbox x="2789.1" y="2314.1" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene68">
+    <glyph class="macromolecule" id="gene51">
       <label text="ACP5"/>
       <bbox x="2729.1" y="2344.1" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene69">
+    <glyph class="macromolecule" id="gene52">
       <label text="ACP4"/>
       <bbox x="2789.1" y="2344.1" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene70">
+    <glyph class="macromolecule" id="gene53">
       <label text="ACP3"/>
       <bbox x="2729.1" y="2374.1" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene71" compartmentRef="comp1">
+    <glyph class="macromolecule" id="gene54" compartmentRef="comp1">
       <label text="NMNAT1"/>
       <bbox x="4522.6" y="1273.7" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene72">
+    <glyph class="macromolecule" id="gene55">
       <label text="PNP"/>
       <bbox x="2376.7" y="1525.1" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene73">
+    <glyph class="macromolecule" id="gene56">
       <label text="BST1"/>
       <bbox x="735.1" y="861.3" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene74">
+    <glyph class="macromolecule" id="gene57">
       <label text="CD38"/>
       <bbox x="735.1" y="891.3" w="60.0" h="30.0"/>
     </glyph>
-    <glyph class="macromolecule" id="gene75">
+    <glyph class="macromolecule" id="gene58">
       <label text="CD38"/>
       <bbox x="615.1" y="891.3" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene59" compartmentRef="comp2">
+      <label text="NOCT"/>
+      <bbox x="5146.5" y="1869.0" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene60" compartmentRef="comp2">
+      <label text="NOCT"/>
+      <bbox x="5146.5" y="2429.0" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene61">
+      <label text="ACP3"/>
+      <bbox x="2897.9" y="1443.6" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene62">
+      <label text="NT5C2"/>
+      <bbox x="2957.9" y="1443.6" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene63">
+      <label text="NT5C3A"/>
+      <bbox x="3017.9" y="1443.6" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene64">
+      <label text="NT5C"/>
+      <bbox x="2897.9" y="1473.6" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene65">
+      <label text="NT5E"/>
+      <bbox x="2957.9" y="1473.6" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene66">
+      <label text="NT5C3B"/>
+      <bbox x="3017.9" y="1473.6" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene67">
+      <label text="NT5C1B"/>
+      <bbox x="2897.9" y="1503.6" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene68">
+      <label text="ACP3"/>
+      <bbox x="2346.8" y="1980.2" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene69">
+      <label text="NT5C2"/>
+      <bbox x="2406.8" y="1980.2" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene70">
+      <label text="NT5C3A"/>
+      <bbox x="2466.8" y="1980.2" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene71">
+      <label text="NT5C"/>
+      <bbox x="2346.8" y="2010.2" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene72">
+      <label text="NT5E"/>
+      <bbox x="2406.8" y="2010.2" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene73">
+      <label text="NT5C3B"/>
+      <bbox x="2466.8" y="2010.2" w="60.0" h="30.0"/>
+    </glyph>
+    <glyph class="macromolecule" id="gene74">
+      <label text="NT5C1B"/>
+      <bbox x="2346.8" y="2040.2" w="60.0" h="30.0"/>
     </glyph>
     <glyph class="process" id="process_MAR04228">
       <label text="MAR04228"/>
@@ -1219,8 +1254,8 @@
     <glyph class="process" id="process_MAR08791">
       <label text="MAR08791"/>
       <bbox x="2301.8" y="1525.1" w="30.0" h="30.0"/>
-      <port id="process_MAR08791.1" x="2310.4" y="1515.9"/>
-      <port id="process_MAR08791.2" x="2323.2" y="1564.3"/>
+      <port id="process_MAR08791.1" x="2323.2" y="1564.3"/>
+      <port id="process_MAR08791.2" x="2310.4" y="1515.9"/>
     </glyph>
     <glyph class="process" id="process_MAR07142">
       <label text="MAR07142"/>
@@ -1239,6 +1274,18 @@
       <bbox x="3907.5" y="1344.6" w="30.0" h="30.0"/>
       <port id="process_MAR04250.1" x="3897.5" y="1359.3"/>
       <port id="process_MAR04250.2" x="3947.5" y="1359.9"/>
+    </glyph>
+    <glyph class="process" id="process_MAR20229">
+      <label text="MAR20229"/>
+      <bbox x="5161.5" y="1939.0" w="30.0" h="30.0"/>
+      <port id="process_MAR20229.1" x="5151.5" y="1954.0"/>
+      <port id="process_MAR20229.2" x="5201.5" y="1954.0"/>
+    </glyph>
+    <glyph class="process" id="process_MAR20230">
+      <label text="MAR20230"/>
+      <bbox x="5161.5" y="2499.0" w="30.0" h="30.0"/>
+      <port id="process_MAR20230.1" x="5151.5" y="2514.0"/>
+      <port id="process_MAR20230.2" x="5201.5" y="2514.0"/>
     </glyph>
     <arc class="consumption" id="process_MAR04228_c0" source="met1" target="process_MAR04228.1">
       <start x="3478.1" y="1106.9"/>
@@ -1520,9 +1567,9 @@
       <start x="2316.8" y="1900.2"/>
       <end x="2316.8" y="1798.6"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04264_e0" source="gene21" target="process_MAR04264">
-      <start x="2449.3" y="1919.1"/>
-      <end x="2316.8" y="1925.2"/>
+    <arc class="catalysis" id="process_MAR04264_e0" source="gene68" target="process_MAR04264">
+      <start x="2346.8" y="1980.2"/>
+      <end x="2333.2" y="1938.8"/>
     </arc>
     <arc class="consumption" id="process_MAR04265_c0" source="met54" target="process_MAR04265.1">
       <start x="2283.8" y="1775.6"/>
@@ -1546,7 +1593,7 @@
       <start x="2060.5" y="1953.2"/>
       <end x="1982.9" y="2051.4"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04265_e0" source="gene24" target="process_MAR04265">
+    <arc class="catalysis" id="process_MAR04265_e0" source="gene17" target="process_MAR04265">
       <start x="2152.1" y="1928.2"/>
       <end x="2062.1" y="1928.3"/>
     </arc>
@@ -1587,7 +1634,7 @@
       <start x="3754.1" y="1594.5"/>
       <end x="3828.7" y="1792.1"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04260_e0" source="gene26" target="process_MAR04260">
+    <arc class="catalysis" id="process_MAR04260_e0" source="gene19" target="process_MAR04260">
       <start x="3655.7" y="1570.9"/>
       <end x="3745.7" y="1570.9"/>
     </arc>
@@ -1615,7 +1662,7 @@
       <start x="3560.0" y="2153.1"/>
       <end x="3476.8" y="2251.5"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04261_e0" source="gene27" target="process_MAR04261">
+    <arc class="catalysis" id="process_MAR04261_e0" source="gene20" target="process_MAR04261">
       <start x="3661.0" y="2128.4"/>
       <end x="3556.0" y="2128.4"/>
     </arc>
@@ -1660,7 +1707,7 @@
       <start x="1580.9" y="924.4"/>
       <end x="1509.7" y="975.6"/>
     </arc>
-    <arc class="catalysis" id="process_MAR07627_e0" source="gene28" target="process_MAR07627">
+    <arc class="catalysis" id="process_MAR07627_e0" source="gene21" target="process_MAR07627">
       <start x="1675.5" y="899.8"/>
       <end x="1585.6" y="899.8"/>
     </arc>
@@ -1694,7 +1741,7 @@
       <start x="1575.4" y="1304.2"/>
       <end x="1626.2" y="1229.8"/>
     </arc>
-    <arc class="catalysis" id="process_MAR07625_e0" source="gene31" target="process_MAR07625">
+    <arc class="catalysis" id="process_MAR07625_e0" source="gene23" target="process_MAR07625">
       <start x="1550.4" y="1399.7"/>
       <end x="1550.4" y="1305.7"/>
     </arc>
@@ -1720,7 +1767,7 @@
       <start x="3425.5" y="1547.0"/>
       <end x="3374.4" y="1473.9"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04255_e0" source="gene36" target="process_MAR04255">
+    <arc class="catalysis" id="process_MAR04255_e0" source="gene28" target="process_MAR04255">
       <start x="3450.3" y="1624.7"/>
       <end x="3450.3" y="1549.8"/>
     </arc>
@@ -1746,7 +1793,7 @@
       <start x="1605.2" y="1628.1"/>
       <end x="1656.2" y="1700.4"/>
     </arc>
-    <arc class="catalysis" id="process_MAR07623_e0" source="gene40" target="process_MAR07623">
+    <arc class="catalysis" id="process_MAR07623_e0" source="gene32" target="process_MAR07623">
       <start x="1580.4" y="1549.5"/>
       <end x="1580.4" y="1624.6"/>
     </arc>
@@ -1774,7 +1821,7 @@
       <start x="4740.6" y="1019.6"/>
       <end x="4819.8" y="1117.7"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04278_e0" source="gene43" target="process_MAR04278">
+    <arc class="catalysis" id="process_MAR04278_e0" source="gene35" target="process_MAR04278">
       <start x="4650.6" y="994.6"/>
       <end x="4740.6" y="994.6"/>
     </arc>
@@ -1798,7 +1845,7 @@
       <start x="3374.4" y="1747.8"/>
       <end x="3523.0" y="1749.1"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04257_e0" source="gene45" target="process_MAR04257">
+    <arc class="catalysis" id="process_MAR04257_e0" source="gene37" target="process_MAR04257">
       <start x="3349.3" y="1674.0"/>
       <end x="3349.4" y="1749.1"/>
     </arc>
@@ -1822,7 +1869,7 @@
       <start x="5671.0" y="817.8"/>
       <end x="5767.9" y="819.4"/>
     </arc>
-    <arc class="catalysis" id="process_MAR00712_e0" source="gene47" target="process_MAR00712">
+    <arc class="catalysis" id="process_MAR00712_e0" source="gene39" target="process_MAR00712">
       <start x="5646.1" y="894.4"/>
       <end x="5646.1" y="819.4"/>
     </arc>
@@ -1848,7 +1895,7 @@
       <start x="2058.4" y="2384.1"/>
       <end x="1980.8" y="2435.0"/>
     </arc>
-    <arc class="catalysis" id="process_MAR01542_e0" source="gene48" target="process_MAR01542">
+    <arc class="catalysis" id="process_MAR01542_e0" source="gene40" target="process_MAR01542">
       <start x="2146.7" y="2359.1"/>
       <end x="2056.7" y="2359.2"/>
     </arc>
@@ -1876,7 +1923,7 @@
       <start x="4536.9" y="2409.6"/>
       <end x="4462.3" y="2370.6"/>
     </arc>
-    <arc class="catalysis" id="process_MAR01554_e0" source="gene50" target="process_MAR01554">
+    <arc class="catalysis" id="process_MAR01554_e0" source="gene42" target="process_MAR01554">
       <start x="4487.1" y="2442.8"/>
       <end x="4487.1" y="2367.8"/>
     </arc>
@@ -1905,7 +1952,7 @@
       <next x="2981.9" y="1892.7"/>
       <end x="3090.7" y="1768.7"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04251_e0" source="gene51" target="process_MAR04251">
+    <arc class="catalysis" id="process_MAR04251_e0" source="gene43" target="process_MAR04251">
       <start x="2805.1" y="1817.6"/>
       <end x="2805.1" y="1892.7"/>
     </arc>
@@ -1926,9 +1973,9 @@
       <start x="3107.9" y="1363.6"/>
       <end x="3183.7" y="1312.7"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04252_e0" source="gene56" target="process_MAR04252">
-      <start x="2978.9" y="1379.0"/>
-      <end x="3107.9" y="1388.6"/>
+    <arc class="catalysis" id="process_MAR04252_e0" source="gene63" target="process_MAR04252">
+      <start x="3077.9" y="1443.6"/>
+      <end x="3091.5" y="1402.2"/>
     </arc>
     <arc class="consumption" id="process_MAR04253_c0" source="met16" target="process_MAR04253.1">
       <start x="2748.5" y="1248.6"/>
@@ -1951,7 +1998,7 @@
       <start x="2749.8" y="1501.1"/>
       <end x="2827.7" y="1599.2"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04253_e0" source="gene60" target="process_MAR04253">
+    <arc class="catalysis" id="process_MAR04253_e0" source="gene44" target="process_MAR04253">
       <start x="2658.5" y="1476.0"/>
       <end x="2748.5" y="1476.1"/>
     </arc>
@@ -1975,7 +2022,7 @@
       <start x="4563.8" y="812.6"/>
       <end x="4707.6" y="811.2"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04276_e0" source="gene62" target="process_MAR04276">
+    <arc class="catalysis" id="process_MAR04276_e0" source="gene46" target="process_MAR04276">
       <start x="4538.8" y="886.2"/>
       <end x="4538.8" y="811.2"/>
     </arc>
@@ -1999,7 +2046,7 @@
       <start x="2591.6" y="1758.4"/>
       <end x="3074.9" y="1749.1"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04254_e0" source="gene63" target="process_MAR04254">
+    <arc class="catalysis" id="process_MAR04254_e0" source="gene47" target="process_MAR04254">
       <start x="2478.4" y="1749.0"/>
       <end x="2568.4" y="1749.1"/>
     </arc>
@@ -2023,7 +2070,7 @@
       <start x="1896.8" y="926.7"/>
       <end x="1966.1" y="978.4"/>
     </arc>
-    <arc class="catalysis" id="process_MAR07143_e0" source="gene64" target="process_MAR07143">
+    <arc class="catalysis" id="process_MAR07143_e0" source="gene48" target="process_MAR07143">
       <start x="1800.3" y="902.5"/>
       <end x="1890.3" y="902.6"/>
     </arc>
@@ -2045,7 +2092,7 @@
       <start x="2639.1" y="2384.2"/>
       <end x="2563.2" y="2435.0"/>
     </arc>
-    <arc class="catalysis" id="process_MAR04270_e0" source="gene69" target="process_MAR04270">
+    <arc class="catalysis" id="process_MAR04270_e0" source="gene52" target="process_MAR04270">
       <start x="2819.1" y="2350.6"/>
       <end x="2639.1" y="2359.2"/>
     </arc>
@@ -2069,32 +2116,32 @@
       <start x="4577.7" y="1215.2"/>
       <end x="4628.5" y="1137.8"/>
     </arc>
-    <arc class="catalysis" id="process_MAR08790_e0" source="gene71" target="process_MAR08790">
+    <arc class="catalysis" id="process_MAR08790_e0" source="gene54" target="process_MAR08790">
       <start x="4552.6" y="1288.7"/>
       <end x="4552.7" y="1213.7"/>
     </arc>
-    <arc class="production" id="process_MAR08791_c0" source="process_MAR08791.1" target="met18">
+    <arc class="production" id="process_MAR08791_p0" source="process_MAR08791.2" target="met18">
       <start x="2310.4" y="1515.9"/>
       <end x="2316.8" y="1248.6"/>
     </arc>
-    <arc class="production" id="process_MAR08791_c1" source="process_MAR08791.1" target="met32">
+    <arc class="production" id="process_MAR08791_p1" source="process_MAR08791.2" target="met32">
       <start x="2310.4" y="1515.9"/>
       <next x="2067.7" y="1540.1"/>
       <end x="1898.8" y="1101.9"/>
     </arc>
-    <arc class="production" id="process_MAR08791_c2" source="process_MAR08791.1" target="met138">
+    <arc class="production" id="process_MAR08791_p2" source="process_MAR08791.2" target="met138">
       <start x="2310.4" y="1515.9"/>
       <end x="2240.8" y="1464.2"/>
     </arc>
-    <arc class="production" id="process_MAR08791_p3" source="process_MAR08791.2" target="met139">
-      <start x="2323.2" y="1564.3"/>
-      <end x="2240.8" y="1615.9"/>
+    <arc class="consumption" id="process_MAR08791_c3" source="met139" target="process_MAR08791.1">
+      <start x="2240.8" y="1615.9"/>
+      <end x="2323.2" y="1564.3"/>
     </arc>
-    <arc class="production" id="process_MAR08791_p4" source="process_MAR08791.2" target="met54">
-      <start x="2323.2" y="1564.3"/>
-      <end x="2316.8" y="1752.6"/>
+    <arc class="consumption" id="process_MAR08791_c4" source="met54" target="process_MAR08791.1">
+      <start x="2316.8" y="1752.6"/>
+      <end x="2323.2" y="1564.3"/>
     </arc>
-    <arc class="catalysis" id="process_MAR08791_e0" source="gene72" target="process_MAR08791">
+    <arc class="catalysis" id="process_MAR08791_e0" source="gene55" target="process_MAR08791">
       <start x="2406.7" y="1540.1"/>
       <end x="2316.8" y="1540.1"/>
     </arc>
@@ -2119,7 +2166,7 @@
       <next x="855.1" y="751.9"/>
       <end x="732.9" y="751.9"/>
     </arc>
-    <arc class="catalysis" id="process_MAR07142_e0" source="gene73" target="process_MAR07142">
+    <arc class="catalysis" id="process_MAR07142_e0" source="gene56" target="process_MAR07142">
       <start x="765.1" y="891.3"/>
       <end x="855.1" y="891.3"/>
     </arc>
@@ -2144,7 +2191,7 @@
       <next x="555.1" y="751.9"/>
       <end x="666.9" y="751.9"/>
     </arc>
-    <arc class="catalysis" id="process_MAR08788_e0" source="gene75" target="process_MAR08788">
+    <arc class="catalysis" id="process_MAR08788_e0" source="gene58" target="process_MAR08788">
       <start x="645.1" y="891.3"/>
       <end x="555.1" y="891.3"/>
     </arc>
@@ -2166,6 +2213,46 @@
     <arc class="production" id="process_MAR04250_p3" source="process_MAR04250.2" target="met151">
       <start x="3947.5" y="1359.9"/>
       <end x="3877.5" y="1385.6"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20229_c0" source="met152" target="process_MAR20229.1">
+      <start x="4998.5" y="1954.0"/>
+      <end x="5151.5" y="1954.0"/>
+    </arc>
+    <arc class="production" id="process_MAR20229_p1" source="process_MAR20229.2" target="met153">
+      <start x="5201.5" y="1954.0"/>
+      <end x="5354.5" y="1954.0"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20229_c2" source="met154" target="process_MAR20229.1">
+      <start x="5141.9" y="2007.6"/>
+      <end x="5151.5" y="1954.0"/>
+    </arc>
+    <arc class="production" id="process_MAR20229_p3" source="process_MAR20229.2" target="met155">
+      <start x="5201.5" y="1954.0"/>
+      <end x="5211.1" y="2007.6"/>
+    </arc>
+    <arc class="catalysis" id="process_MAR20229_e0" source="gene59" target="process_MAR20229">
+      <start x="5176.5" y="1899.0"/>
+      <end x="5176.5" y="1924.0"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20230_c0" source="met156" target="process_MAR20230.1">
+      <start x="4998.5" y="2514.0"/>
+      <end x="5151.5" y="2514.0"/>
+    </arc>
+    <arc class="production" id="process_MAR20230_p1" source="process_MAR20230.2" target="met157">
+      <start x="5201.5" y="2514.0"/>
+      <end x="5354.5" y="2514.0"/>
+    </arc>
+    <arc class="consumption" id="process_MAR20230_c2" source="met158" target="process_MAR20230.1">
+      <start x="5141.9" y="2567.6"/>
+      <end x="5151.5" y="2514.0"/>
+    </arc>
+    <arc class="production" id="process_MAR20230_p3" source="process_MAR20230.2" target="met159">
+      <start x="5201.5" y="2514.0"/>
+      <end x="5211.1" y="2567.6"/>
+    </arc>
+    <arc class="catalysis" id="process_MAR20230_e0" source="gene60" target="process_MAR20230">
+      <start x="5176.5" y="2459.0"/>
+      <end x="5176.5" y="2484.0"/>
     </arc>
   </map>
 </sbgn>

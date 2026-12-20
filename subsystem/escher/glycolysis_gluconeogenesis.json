@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Glycolysis / Gluconeogenesis (Human-GEM 2.1.1)",
+  "map_name": "Glycolysis / Gluconeogenesis (Human-GEM 2.2.0)",
   "map_id": "glycolysis_gluconeogenesis",
-  "map_description": "Glycolysis / Gluconeogenesis: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Glycolysis / Gluconeogenesis: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -156,7 +156,7 @@
     "reversibility": true,
     "label_x": 3237.7,
     "label_y": 1038.1,
-    "gene_reaction_rule": "ENSG00000111716 or ENSG00000134333 or ENSG00000166796 or ENSG00000166800 or ENSG00000171989",
+    "gene_reaction_rule": "ENSG00000111716 or ENSG00000134333 or ENSG00000166796 or ENSG00000166800",
     "genes": [
      {
       "bigg_id": "ENSG00000111716",
@@ -173,10 +173,6 @@
      {
       "bigg_id": "ENSG00000166800",
       "name": "LDHAL6A"
-     },
-     {
-      "bigg_id": "ENSG00000171989",
-      "name": "LDHAL6B"
      }
     ],
     "metabolites": [
@@ -2023,15 +2019,11 @@
     "reversibility": false,
     "label_x": 1570.4,
     "label_y": 609.9,
-    "gene_reaction_rule": "ENSG00000119640 or ENSG00000170634",
+    "gene_reaction_rule": "ENSG00000172331",
     "genes": [
      {
-      "bigg_id": "ENSG00000119640",
-      "name": "ACYP1"
-     },
-     {
-      "bigg_id": "ENSG00000170634",
-      "name": "ACYP2"
+      "bigg_id": "ENSG00000172331",
+      "name": "BPGM"
      }
     ],
     "metabolites": [
@@ -2998,7 +2990,7 @@
     }
    },
    "543": {
-    "name": "MAR20069",
+    "name": "pyruvate dehydrogenase (acetyl-transferring) (2-(alpha-hydroxyethyl)thiamine-diphosphate)",
     "bigg_id": "MAR20069",
     "reversibility": false,
     "label_x": 3972.9,
@@ -3162,7 +3154,7 @@
     }
    },
    "561": {
-    "name": "MAR20035",
+    "name": "aldose 1-epimerase (alpha-D-glucose)",
     "bigg_id": "MAR20035",
     "reversibility": false,
     "label_x": 3268.5,
@@ -3212,11 +3204,11 @@
     }
    },
    "569": {
-    "name": "MAR20036",
+    "name": "aldose 1-epimerase (alpha-D-glucose)",
     "bigg_id": "MAR20036",
     "reversibility": false,
-    "label_x": 2441.8,
-    "label_y": 2097.3,
+    "label_x": 2395.9,
+    "label_y": 2245.3,
     "gene_reaction_rule": "ENSG00000143891",
     "genes": [
      {
@@ -3348,7 +3340,7 @@
     }
    },
    "592": {
-    "name": "MAR20037",
+    "name": "aldehyde dehydrogenase (NADP(+)) (octanal)",
     "bigg_id": "MAR20037",
     "reversibility": false,
     "label_x": 1563.5,
@@ -3438,7 +3430,7 @@
     }
    },
    "604": {
-    "name": "MAR20040",
+    "name": "aldehyde dehydrogenase (NADP(+)) (hexanal)",
     "bigg_id": "MAR20040",
     "reversibility": false,
     "label_x": 1963.5,
@@ -3528,11 +3520,11 @@
     }
    },
    "616": {
-    "name": "MAR20041",
+    "name": "aldehyde dehydrogenase (NADP(+)) (4-hydroxy-2-nonenal)",
     "bigg_id": "MAR20041",
     "reversibility": false,
-    "label_x": 963.5,
-    "label_y": 2221.1,
+    "label_x": 917.6,
+    "label_y": 2399.1,
     "gene_reaction_rule": "ENSG00000006534",
     "genes": [
      {
@@ -3618,11 +3610,11 @@
     }
    },
    "628": {
-    "name": "MAR20042",
+    "name": "aldehyde dehydrogenase (NADP(+)) ((2E)-octenal)",
     "bigg_id": "MAR20042",
     "reversibility": false,
-    "label_x": 1363.5,
-    "label_y": 2521.1,
+    "label_x": 1317.6,
+    "label_y": 2699.1,
     "gene_reaction_rule": "ENSG00000006534",
     "genes": [
      {
@@ -3714,7 +3706,7 @@
     }
    },
    "640": {
-    "name": "MAR20043",
+    "name": "aldehyde dehydrogenase (NAD(+)) ((2E)-octenal)",
     "bigg_id": "MAR20043",
     "reversibility": false,
     "label_x": 1363.5,

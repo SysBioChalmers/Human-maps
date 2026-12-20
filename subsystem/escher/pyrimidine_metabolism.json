@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Pyrimidine metabolism (Human-GEM 2.1.1)",
+  "map_name": "Pyrimidine metabolism (Human-GEM 2.2.0)",
   "map_id": "pyrimidine_metabolism",
-  "map_description": "Pyrimidine metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Pyrimidine metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -1990,7 +1990,7 @@
     "reversibility": false,
     "label_x": 2690.9,
     "label_y": 1045.4,
-    "gene_reaction_rule": "ENSG00000014257 or ENSG00000076685 or ENSG00000116981 or ENSG00000122643 or ENSG00000125458 or ENSG00000135318 or ENSG00000141698 or ENSG00000146587 or ENSG00000185013",
+    "gene_reaction_rule": "ENSG00000014257 or ENSG00000076685 or ENSG00000116981 or ENSG00000122643 or ENSG00000125458 or ENSG00000135318 or ENSG00000141698 or ENSG00000185013",
     "genes": [
      {
       "bigg_id": "ENSG00000014257",
@@ -2019,10 +2019,6 @@
      {
       "bigg_id": "ENSG00000141698",
       "name": "NT5C3B"
-     },
-     {
-      "bigg_id": "ENSG00000146587",
-      "name": "RBAK"
      },
      {
       "bigg_id": "ENSG00000185013",
@@ -5165,11 +5161,11 @@
     }
    },
    "914": {
-    "name": "(S)-dihydroorotate:NAD+ oxidoreductase",
+    "name": "(S)-dihydroorotate:quinone oxidoreductase",
     "bigg_id": "MAR04575",
-    "reversibility": true,
-    "label_x": 3157.6,
-    "label_y": 3074.0,
+    "reversibility": false,
+    "label_x": 3043.7,
+    "label_y": 3028.5,
     "gene_reaction_rule": "ENSG00000102967",
     "genes": [
      {
@@ -5183,16 +5179,16 @@
       "coefficient": -1.0
      },
      {
-      "bigg_id": "MAM01828c",
-      "coefficient": -1.0
-     },
-     {
       "bigg_id": "MAM02659c",
       "coefficient": 1.0
      },
      {
-      "bigg_id": "MAM20019c",
+      "bigg_id": "MAM03102m",
       "coefficient": 1.0
+     },
+     {
+      "bigg_id": "MAM03103m",
+      "coefficient": -1.0
      }
     ],
     "segments": {
@@ -5221,14 +5217,14 @@
       "b2": null
      },
      "912": {
-      "from_node_id": "907",
-      "to_node_id": "210",
+      "from_node_id": "273",
+      "to_node_id": "906",
       "b1": null,
       "b2": null
      },
      "913": {
-      "from_node_id": "274",
-      "to_node_id": "906",
+      "from_node_id": "907",
+      "to_node_id": "280",
       "b1": null,
       "b2": null
      }
@@ -5311,32 +5307,32 @@
       "b2": null
      },
      "920": {
-      "from_node_id": "211",
+      "from_node_id": "210",
       "to_node_id": "916",
       "b1": null,
       "b2": null
      },
      "921": {
-      "from_node_id": "212",
+      "from_node_id": "211",
       "to_node_id": "916",
       "b1": null,
       "b2": null
      },
      "922": {
       "from_node_id": "917",
-      "to_node_id": "213",
+      "to_node_id": "212",
       "b1": null,
       "b2": null
      },
      "923": {
       "from_node_id": "917",
-      "to_node_id": "214",
+      "to_node_id": "213",
       "b1": null,
       "b2": null
      },
      "924": {
       "from_node_id": "917",
-      "to_node_id": "215",
+      "to_node_id": "214",
       "b1": null,
       "b2": null
      }
@@ -5394,7 +5390,7 @@
      },
      "932": {
       "from_node_id": "928",
-      "to_node_id": "216",
+      "to_node_id": "215",
       "b1": null,
       "b2": null
      },
@@ -5465,38 +5461,38 @@
       "b2": null
      },
      "941": {
-      "from_node_id": "219",
+      "from_node_id": "218",
       "to_node_id": "937",
       "b1": null,
       "b2": null
      },
      "942": {
-      "from_node_id": "217",
+      "from_node_id": "216",
       "to_node_id": "937",
       "b1": null,
       "b2": null
      },
      "943": {
-      "from_node_id": "220",
+      "from_node_id": "219",
       "to_node_id": "937",
       "b1": null,
       "b2": null
      },
      "944": {
       "from_node_id": "938",
-      "to_node_id": "221",
+      "to_node_id": "220",
       "b1": null,
       "b2": null
      },
      "945": {
       "from_node_id": "938",
-      "to_node_id": "222",
+      "to_node_id": "221",
       "b1": null,
       "b2": null
      },
      "946": {
       "from_node_id": "938",
-      "to_node_id": "218",
+      "to_node_id": "217",
       "b1": null,
       "b2": null
      }
@@ -5547,7 +5543,7 @@
       "b2": null
      },
      "953": {
-      "from_node_id": "223",
+      "from_node_id": "222",
       "to_node_id": "949",
       "b1": null,
       "b2": null
@@ -5560,13 +5556,13 @@
      },
      "955": {
       "from_node_id": "950",
-      "to_node_id": "217",
+      "to_node_id": "216",
       "b1": null,
       "b2": null
      },
      "956": {
       "from_node_id": "950",
-      "to_node_id": "224",
+      "to_node_id": "223",
       "b1": null,
       "b2": null
      }
@@ -5637,14 +5633,14 @@
       }
      },
      "964": {
-      "from_node_id": "225",
+      "from_node_id": "224",
       "to_node_id": "959",
       "b1": null,
       "b2": null
      },
      "965": {
       "from_node_id": "960",
-      "to_node_id": "226",
+      "to_node_id": "225",
       "b1": null,
       "b2": null
      },
@@ -5662,7 +5658,7 @@
      },
      "967": {
       "from_node_id": "960",
-      "to_node_id": "227",
+      "to_node_id": "226",
       "b1": null,
       "b2": null
      }
@@ -5674,7 +5670,7 @@
     "reversibility": false,
     "label_x": 4202.5,
     "label_y": 3513.3,
-    "gene_reaction_rule": "ENSG00000014257 or ENSG00000076685 or ENSG00000116981 or ENSG00000122643 or ENSG00000125458 or ENSG00000135318 or ENSG00000141698 or ENSG00000146587 or ENSG00000185013 or ENSG00000205309",
+    "gene_reaction_rule": "ENSG00000014257 or ENSG00000076685 or ENSG00000116981 or ENSG00000122643 or ENSG00000125458 or ENSG00000135318 or ENSG00000141698 or ENSG00000185013 or ENSG00000205309",
     "genes": [
      {
       "bigg_id": "ENSG00000014257",
@@ -5703,10 +5699,6 @@
      {
       "bigg_id": "ENSG00000141698",
       "name": "NT5C3B"
-     },
-     {
-      "bigg_id": "ENSG00000146587",
-      "name": "RBAK"
      },
      {
       "bigg_id": "ENSG00000185013",
@@ -5749,7 +5741,7 @@
       "b2": null
      },
      "974": {
-      "from_node_id": "228",
+      "from_node_id": "227",
       "to_node_id": "970",
       "b1": null,
       "b2": null
@@ -5762,7 +5754,7 @@
      },
      "976": {
       "from_node_id": "971",
-      "to_node_id": "229",
+      "to_node_id": "228",
       "b1": null,
       "b2": null
      },
@@ -5857,7 +5849,7 @@
       }
      },
      "986": {
-      "from_node_id": "230",
+      "from_node_id": "229",
       "to_node_id": "980",
       "b1": null,
       "b2": null
@@ -5957,7 +5949,7 @@
       "b2": null
      },
      "995": {
-      "from_node_id": "231",
+      "from_node_id": "230",
       "to_node_id": "991",
       "b1": null,
       "b2": null
@@ -5988,7 +5980,7 @@
      },
      "998": {
       "from_node_id": "992",
-      "to_node_id": "232",
+      "to_node_id": "231",
       "b1": null,
       "b2": null
      }
@@ -6049,20 +6041,20 @@
       "b2": null
      },
      "1006": {
-      "from_node_id": "233",
+      "from_node_id": "232",
       "to_node_id": "1001",
       "b1": null,
       "b2": null
      },
      "1007": {
-      "from_node_id": "234",
+      "from_node_id": "233",
       "to_node_id": "1001",
       "b1": null,
       "b2": null
      },
      "1008": {
       "from_node_id": "1002",
-      "to_node_id": "235",
+      "to_node_id": "234",
       "b1": null,
       "b2": null
      },
@@ -6123,32 +6115,32 @@
       "b2": null
      },
      "1016": {
-      "from_node_id": "236",
+      "from_node_id": "235",
       "to_node_id": "1012",
       "b1": null,
       "b2": null
      },
      "1017": {
-      "from_node_id": "237",
+      "from_node_id": "236",
       "to_node_id": "1012",
       "b1": null,
       "b2": null
      },
      "1018": {
       "from_node_id": "1013",
-      "to_node_id": "238",
+      "to_node_id": "237",
       "b1": null,
       "b2": null
      },
      "1019": {
       "from_node_id": "1013",
-      "to_node_id": "239",
+      "to_node_id": "238",
       "b1": null,
       "b2": null
      },
      "1020": {
       "from_node_id": "1013",
-      "to_node_id": "240",
+      "to_node_id": "239",
       "b1": null,
       "b2": null
      }
@@ -6198,32 +6190,32 @@
       "b2": null
      },
      "1027": {
-      "from_node_id": "241",
+      "from_node_id": "240",
       "to_node_id": "1023",
       "b1": null,
       "b2": null
      },
      "1028": {
-      "from_node_id": "242",
+      "from_node_id": "241",
       "to_node_id": "1023",
       "b1": null,
       "b2": null
      },
      "1029": {
       "from_node_id": "1024",
-      "to_node_id": "243",
+      "to_node_id": "242",
       "b1": null,
       "b2": null
      },
      "1030": {
       "from_node_id": "1024",
-      "to_node_id": "244",
+      "to_node_id": "243",
       "b1": null,
       "b2": null
      },
      "1031": {
       "from_node_id": "1024",
-      "to_node_id": "245",
+      "to_node_id": "244",
       "b1": null,
       "b2": null
      }
@@ -6235,7 +6227,7 @@
     "reversibility": false,
     "label_x": 410.3,
     "label_y": 932.1,
-    "gene_reaction_rule": "ENSG00000014257 or ENSG00000076685 or ENSG00000116981 or ENSG00000122643 or ENSG00000135318 or ENSG00000141698 or ENSG00000146587 or ENSG00000185013",
+    "gene_reaction_rule": "ENSG00000014257 or ENSG00000076685 or ENSG00000116981 or ENSG00000122643 or ENSG00000135318 or ENSG00000141698 or ENSG00000185013",
     "genes": [
      {
       "bigg_id": "ENSG00000014257",
@@ -6260,10 +6252,6 @@
      {
       "bigg_id": "ENSG00000141698",
       "name": "NT5C3B"
-     },
-     {
-      "bigg_id": "ENSG00000146587",
-      "name": "RBAK"
      },
      {
       "bigg_id": "ENSG00000185013",
@@ -6302,26 +6290,26 @@
       "b2": null
      },
      "1038": {
-      "from_node_id": "246",
+      "from_node_id": "245",
       "to_node_id": "1034",
       "b1": null,
       "b2": null
      },
      "1039": {
-      "from_node_id": "247",
+      "from_node_id": "246",
       "to_node_id": "1034",
       "b1": null,
       "b2": null
      },
      "1040": {
       "from_node_id": "1035",
-      "to_node_id": "248",
+      "to_node_id": "247",
       "b1": null,
       "b2": null
      },
      "1041": {
       "from_node_id": "1035",
-      "to_node_id": "249",
+      "to_node_id": "248",
       "b1": null,
       "b2": null
      }
@@ -6330,7 +6318,7 @@
    "1053": {
     "name": "DTTP Nucleotidohydrolase",
     "bigg_id": "MAR02125",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 440.3,
     "label_y": 1806.7,
     "gene_reaction_rule": "ENSG00000138185 or ENSG00000168032 or ENSG00000188833",
@@ -6384,32 +6372,32 @@
       "b2": null
      },
      "1048": {
-      "from_node_id": "250",
+      "from_node_id": "249",
       "to_node_id": "1044",
       "b1": null,
       "b2": null
      },
      "1049": {
-      "from_node_id": "251",
+      "from_node_id": "250",
       "to_node_id": "1044",
       "b1": null,
       "b2": null
      },
      "1050": {
       "from_node_id": "1045",
-      "to_node_id": "252",
+      "to_node_id": "251",
       "b1": null,
       "b2": null
      },
      "1051": {
       "from_node_id": "1045",
-      "to_node_id": "253",
+      "to_node_id": "252",
       "b1": null,
       "b2": null
      },
      "1052": {
       "from_node_id": "1045",
-      "to_node_id": "260",
+      "to_node_id": "259",
       "b1": {
        "x": 380.3,
        "y": 1724.2
@@ -6478,32 +6466,32 @@
       "b2": null
      },
      "1059": {
-      "from_node_id": "254",
+      "from_node_id": "253",
       "to_node_id": "1055",
       "b1": null,
       "b2": null
      },
      "1060": {
-      "from_node_id": "255",
+      "from_node_id": "254",
       "to_node_id": "1055",
       "b1": null,
       "b2": null
      },
      "1061": {
       "from_node_id": "1056",
-      "to_node_id": "256",
+      "to_node_id": "255",
       "b1": null,
       "b2": null
      },
      "1062": {
       "from_node_id": "1056",
-      "to_node_id": "257",
+      "to_node_id": "256",
       "b1": null,
       "b2": null
      },
      "1063": {
       "from_node_id": "1056",
-      "to_node_id": "258",
+      "to_node_id": "257",
       "b1": null,
       "b2": null
      }
@@ -6566,32 +6554,32 @@
       "b2": null
      },
      "1070": {
-      "from_node_id": "259",
+      "from_node_id": "258",
       "to_node_id": "1066",
       "b1": null,
       "b2": null
      },
      "1071": {
-      "from_node_id": "260",
+      "from_node_id": "259",
       "to_node_id": "1066",
       "b1": null,
       "b2": null
      },
      "1072": {
       "from_node_id": "1067",
-      "to_node_id": "261",
+      "to_node_id": "260",
       "b1": null,
       "b2": null
      },
      "1073": {
       "from_node_id": "1067",
-      "to_node_id": "262",
+      "to_node_id": "261",
       "b1": null,
       "b2": null
      },
      "1074": {
       "from_node_id": "1067",
-      "to_node_id": "263",
+      "to_node_id": "262",
       "b1": null,
       "b2": null
      }
@@ -6674,32 +6662,32 @@
       "b2": null
      },
      "1081": {
-      "from_node_id": "264",
+      "from_node_id": "263",
       "to_node_id": "1077",
       "b1": null,
       "b2": null
      },
      "1082": {
-      "from_node_id": "265",
+      "from_node_id": "264",
       "to_node_id": "1077",
       "b1": null,
       "b2": null
      },
      "1083": {
       "from_node_id": "1078",
-      "to_node_id": "266",
+      "to_node_id": "265",
       "b1": null,
       "b2": null
      },
      "1084": {
       "from_node_id": "1078",
-      "to_node_id": "267",
+      "to_node_id": "266",
       "b1": null,
       "b2": null
      },
      "1085": {
       "from_node_id": "1078",
-      "to_node_id": "268",
+      "to_node_id": "267",
       "b1": null,
       "b2": null
      }
@@ -6762,32 +6750,32 @@
       "b2": null
      },
      "1092": {
-      "from_node_id": "269",
+      "from_node_id": "268",
       "to_node_id": "1088",
       "b1": null,
       "b2": null
      },
      "1093": {
-      "from_node_id": "270",
+      "from_node_id": "269",
       "to_node_id": "1088",
       "b1": null,
       "b2": null
      },
      "1094": {
       "from_node_id": "1089",
-      "to_node_id": "271",
+      "to_node_id": "270",
       "b1": null,
       "b2": null
      },
      "1095": {
       "from_node_id": "1089",
-      "to_node_id": "272",
+      "to_node_id": "271",
       "b1": null,
       "b2": null
      },
      "1096": {
       "from_node_id": "1089",
-      "to_node_id": "273",
+      "to_node_id": "272",
       "b1": null,
       "b2": null
      }
@@ -6883,19 +6871,19 @@
      },
      "1105": {
       "from_node_id": "1100",
-      "to_node_id": "275",
+      "to_node_id": "274",
       "b1": null,
       "b2": null
      },
      "1106": {
-      "from_node_id": "276",
+      "from_node_id": "275",
       "to_node_id": "1099",
       "b1": null,
       "b2": null
      },
      "1107": {
       "from_node_id": "1100",
-      "to_node_id": "277",
+      "to_node_id": "276",
       "b1": null,
       "b2": null
      }
@@ -6970,19 +6958,19 @@
      },
      "1116": {
       "from_node_id": "1111",
-      "to_node_id": "278",
+      "to_node_id": "277",
       "b1": null,
       "b2": null
      },
      "1117": {
-      "from_node_id": "279",
+      "from_node_id": "278",
       "to_node_id": "1110",
       "b1": null,
       "b2": null
      },
      "1118": {
       "from_node_id": "1111",
-      "to_node_id": "280",
+      "to_node_id": "279",
       "b1": null,
       "b2": null
      }
@@ -9082,16 +9070,6 @@
    },
    "210": {
     "node_type": "metabolite",
-    "x": 3029.6,
-    "y": 2976.5,
-    "bigg_id": "MAM20019c",
-    "name": "FMNH2",
-    "label_x": 2995.2,
-    "label_y": 2948.5,
-    "node_is_primary": true
-   },
-   "211": {
-    "node_type": "metabolite",
     "x": 4629.1,
     "y": 1319.9,
     "bigg_id": "MAM02040r",
@@ -9100,7 +9078,7 @@
     "label_y": 1326.6,
     "node_is_primary": false
    },
-   "212": {
+   "211": {
     "node_type": "metabolite",
     "x": 4569.9,
     "y": 1409.9,
@@ -9110,7 +9088,7 @@
     "label_y": 1381.9,
     "node_is_primary": true
    },
-   "213": {
+   "212": {
     "node_type": "metabolite",
     "x": 4809.1,
     "y": 1319.9,
@@ -9120,7 +9098,7 @@
     "label_y": 1326.6,
     "node_is_primary": false
    },
-   "214": {
+   "213": {
     "node_type": "metabolite",
     "x": 4889.1,
     "y": 1319.9,
@@ -9130,7 +9108,7 @@
     "label_y": 1326.6,
     "node_is_primary": false
    },
-   "215": {
+   "214": {
     "node_type": "metabolite",
     "x": 4868.1,
     "y": 1409.9,
@@ -9140,7 +9118,7 @@
     "label_y": 1381.9,
     "node_is_primary": true
    },
-   "216": {
+   "215": {
     "node_type": "metabolite",
     "x": 3209.6,
     "y": 2542.2,
@@ -9150,7 +9128,7 @@
     "label_y": 2548.9,
     "node_is_primary": false
    },
-   "217": {
+   "216": {
     "node_type": "metabolite",
     "x": 4481.3,
     "y": 4025.7,
@@ -9160,7 +9138,7 @@
     "label_y": 3997.7,
     "node_is_primary": true
    },
-   "218": {
+   "217": {
     "node_type": "metabolite",
     "x": 4934.0,
     "y": 4025.7,
@@ -9170,7 +9148,7 @@
     "label_y": 3997.7,
     "node_is_primary": true
    },
-   "219": {
+   "218": {
     "node_type": "metabolite",
     "x": 4566.2,
     "y": 4115.7,
@@ -9180,7 +9158,7 @@
     "label_y": 4122.4,
     "node_is_primary": false
    },
-   "220": {
+   "219": {
     "node_type": "metabolite",
     "x": 4646.2,
     "y": 4115.7,
@@ -9190,7 +9168,7 @@
     "label_y": 4122.4,
     "node_is_primary": false
    },
-   "221": {
+   "220": {
     "node_type": "metabolite",
     "x": 4826.2,
     "y": 4115.7,
@@ -9200,7 +9178,7 @@
     "label_y": 4122.4,
     "node_is_primary": false
    },
-   "222": {
+   "221": {
     "node_type": "metabolite",
     "x": 4906.2,
     "y": 4115.7,
@@ -9210,7 +9188,7 @@
     "label_y": 4122.4,
     "node_is_primary": false
    },
-   "223": {
+   "222": {
     "node_type": "metabolite",
     "x": 4198.6,
     "y": 4115.7,
@@ -9220,7 +9198,7 @@
     "label_y": 4122.4,
     "node_is_primary": false
    },
-   "224": {
+   "223": {
     "node_type": "metabolite",
     "x": 4378.6,
     "y": 4115.7,
@@ -9230,7 +9208,7 @@
     "label_y": 4122.4,
     "node_is_primary": false
    },
-   "225": {
+   "224": {
     "node_type": "metabolite",
     "x": 1762.8,
     "y": 2363.9,
@@ -9240,7 +9218,7 @@
     "label_y": 2335.9,
     "node_is_primary": true
    },
-   "226": {
+   "225": {
     "node_type": "metabolite",
     "x": 1582.8,
     "y": 2363.9,
@@ -9250,7 +9228,7 @@
     "label_y": 2404.9,
     "node_is_primary": true
    },
-   "227": {
+   "226": {
     "node_type": "metabolite",
     "x": 1502.8,
     "y": 2363.9,
@@ -9260,7 +9238,7 @@
     "label_y": 2370.6,
     "node_is_primary": false
    },
-   "228": {
+   "227": {
     "node_type": "metabolite",
     "x": 4232.6,
     "y": 3325.8,
@@ -9270,7 +9248,7 @@
     "label_y": 3332.5,
     "node_is_primary": false
    },
-   "229": {
+   "228": {
     "node_type": "metabolite",
     "x": 4412.6,
     "y": 3325.8,
@@ -9280,7 +9258,7 @@
     "label_y": 3332.5,
     "node_is_primary": false
    },
-   "230": {
+   "229": {
     "node_type": "metabolite",
     "x": 3958.6,
     "y": 2369.4,
@@ -9290,7 +9268,7 @@
     "label_y": 2376.1,
     "node_is_primary": false
    },
-   "231": {
+   "230": {
     "node_type": "metabolite",
     "x": 1582.8,
     "y": 1146.4,
@@ -9300,7 +9278,7 @@
     "label_y": 1153.1,
     "node_is_primary": false
    },
-   "232": {
+   "231": {
     "node_type": "metabolite",
     "x": 1762.8,
     "y": 1146.4,
@@ -9310,7 +9288,7 @@
     "label_y": 1153.1,
     "node_is_primary": false
    },
-   "233": {
+   "232": {
     "node_type": "metabolite",
     "x": 3924.8,
     "y": 1008.4,
@@ -9320,7 +9298,7 @@
     "label_y": 1015.1,
     "node_is_primary": false
    },
-   "234": {
+   "233": {
     "node_type": "metabolite",
     "x": 3924.8,
     "y": 958.4,
@@ -9330,7 +9308,7 @@
     "label_y": 965.1,
     "node_is_primary": false
    },
-   "235": {
+   "234": {
     "node_type": "metabolite",
     "x": 3977.1,
     "y": 1098.4,
@@ -9340,7 +9318,7 @@
     "label_y": 1070.4,
     "node_is_primary": true
    },
-   "236": {
+   "235": {
     "node_type": "metabolite",
     "x": 330.3,
     "y": 2241.0,
@@ -9350,7 +9328,7 @@
     "label_y": 2213.0,
     "node_is_primary": true
    },
-   "237": {
+   "236": {
     "node_type": "metabolite",
     "x": 440.3,
     "y": 2151.0,
@@ -9360,7 +9338,7 @@
     "label_y": 2157.7,
     "node_is_primary": false
    },
-   "238": {
+   "237": {
     "node_type": "metabolite",
     "x": 620.3,
     "y": 2151.0,
@@ -9370,7 +9348,7 @@
     "label_y": 2157.7,
     "node_is_primary": false
    },
-   "239": {
+   "238": {
     "node_type": "metabolite",
     "x": 700.3,
     "y": 2151.0,
@@ -9380,7 +9358,7 @@
     "label_y": 2157.7,
     "node_is_primary": false
    },
-   "240": {
+   "239": {
     "node_type": "metabolite",
     "x": 730.3,
     "y": 2241.0,
@@ -9390,7 +9368,7 @@
     "label_y": 2213.0,
     "node_is_primary": true
    },
-   "241": {
+   "240": {
     "node_type": "metabolite",
     "x": 440.3,
     "y": 1379.5,
@@ -9400,7 +9378,7 @@
     "label_y": 1386.2,
     "node_is_primary": false
    },
-   "242": {
+   "241": {
     "node_type": "metabolite",
     "x": 330.3,
     "y": 1469.5,
@@ -9410,7 +9388,7 @@
     "label_y": 1441.5,
     "node_is_primary": true
    },
-   "243": {
+   "242": {
     "node_type": "metabolite",
     "x": 620.3,
     "y": 1379.5,
@@ -9420,7 +9398,7 @@
     "label_y": 1386.2,
     "node_is_primary": false
    },
-   "244": {
+   "243": {
     "node_type": "metabolite",
     "x": 700.3,
     "y": 1379.5,
@@ -9430,7 +9408,7 @@
     "label_y": 1386.2,
     "node_is_primary": false
    },
-   "245": {
+   "244": {
     "node_type": "metabolite",
     "x": 730.3,
     "y": 1469.5,
@@ -9440,7 +9418,7 @@
     "label_y": 1441.5,
     "node_is_primary": true
    },
-   "246": {
+   "245": {
     "node_type": "metabolite",
     "x": 440.3,
     "y": 744.6,
@@ -9450,7 +9428,7 @@
     "label_y": 751.3,
     "node_is_primary": false
    },
-   "247": {
+   "246": {
     "node_type": "metabolite",
     "x": 330.3,
     "y": 834.6,
@@ -9460,7 +9438,7 @@
     "label_y": 806.6,
     "node_is_primary": true
    },
-   "248": {
+   "247": {
     "node_type": "metabolite",
     "x": 730.3,
     "y": 834.6,
@@ -9470,7 +9448,7 @@
     "label_y": 806.6,
     "node_is_primary": true
    },
-   "249": {
+   "248": {
     "node_type": "metabolite",
     "x": 620.3,
     "y": 744.6,
@@ -9480,7 +9458,7 @@
     "label_y": 751.3,
     "node_is_primary": false
    },
-   "250": {
+   "249": {
     "node_type": "metabolite",
     "x": 440.3,
     "y": 1634.2,
@@ -9490,7 +9468,7 @@
     "label_y": 1640.9,
     "node_is_primary": false
    },
-   "251": {
+   "250": {
     "node_type": "metabolite",
     "x": 330.3,
     "y": 1724.2,
@@ -9500,7 +9478,7 @@
     "label_y": 1696.2,
     "node_is_primary": true
    },
-   "252": {
+   "251": {
     "node_type": "metabolite",
     "x": 620.3,
     "y": 1634.2,
@@ -9510,7 +9488,7 @@
     "label_y": 1640.9,
     "node_is_primary": false
    },
-   "253": {
+   "252": {
     "node_type": "metabolite",
     "x": 700.3,
     "y": 1634.2,
@@ -9520,7 +9498,7 @@
     "label_y": 1640.9,
     "node_is_primary": false
    },
-   "254": {
+   "253": {
     "node_type": "metabolite",
     "x": 440.3,
     "y": 2393.5,
@@ -9530,7 +9508,7 @@
     "label_y": 2400.2,
     "node_is_primary": false
    },
-   "255": {
+   "254": {
     "node_type": "metabolite",
     "x": 330.3,
     "y": 2483.5,
@@ -9540,7 +9518,7 @@
     "label_y": 2455.5,
     "node_is_primary": true
    },
-   "256": {
+   "255": {
     "node_type": "metabolite",
     "x": 620.3,
     "y": 2393.5,
@@ -9550,7 +9528,7 @@
     "label_y": 2400.2,
     "node_is_primary": false
    },
-   "257": {
+   "256": {
     "node_type": "metabolite",
     "x": 700.3,
     "y": 2393.5,
@@ -9560,7 +9538,7 @@
     "label_y": 2400.2,
     "node_is_primary": false
    },
-   "258": {
+   "257": {
     "node_type": "metabolite",
     "x": 730.3,
     "y": 2483.5,
@@ -9570,7 +9548,7 @@
     "label_y": 2455.5,
     "node_is_primary": true
    },
-   "259": {
+   "258": {
     "node_type": "metabolite",
     "x": 440.3,
     "y": 1091.5,
@@ -9580,7 +9558,7 @@
     "label_y": 1098.2,
     "node_is_primary": false
    },
-   "260": {
+   "259": {
     "node_type": "metabolite",
     "x": 330.3,
     "y": 1181.5,
@@ -9590,7 +9568,7 @@
     "label_y": 1153.5,
     "node_is_primary": true
    },
-   "261": {
+   "260": {
     "node_type": "metabolite",
     "x": 620.3,
     "y": 1091.5,
@@ -9600,7 +9578,7 @@
     "label_y": 1098.2,
     "node_is_primary": false
    },
-   "262": {
+   "261": {
     "node_type": "metabolite",
     "x": 700.3,
     "y": 1091.5,
@@ -9610,7 +9588,7 @@
     "label_y": 1098.2,
     "node_is_primary": false
    },
-   "263": {
+   "262": {
     "node_type": "metabolite",
     "x": 730.3,
     "y": 1181.5,
@@ -9620,7 +9598,7 @@
     "label_y": 1153.5,
     "node_is_primary": true
    },
-   "264": {
+   "263": {
     "node_type": "metabolite",
     "x": 440.3,
     "y": 2653.0,
@@ -9630,7 +9608,7 @@
     "label_y": 2659.7,
     "node_is_primary": false
    },
-   "265": {
+   "264": {
     "node_type": "metabolite",
     "x": 330.3,
     "y": 2743.0,
@@ -9640,7 +9618,7 @@
     "label_y": 2715.0,
     "node_is_primary": true
    },
-   "266": {
+   "265": {
     "node_type": "metabolite",
     "x": 620.3,
     "y": 2653.0,
@@ -9650,7 +9628,7 @@
     "label_y": 2659.7,
     "node_is_primary": false
    },
-   "267": {
+   "266": {
     "node_type": "metabolite",
     "x": 700.3,
     "y": 2653.0,
@@ -9660,7 +9638,7 @@
     "label_y": 2659.7,
     "node_is_primary": false
    },
-   "268": {
+   "267": {
     "node_type": "metabolite",
     "x": 730.3,
     "y": 2743.0,
@@ -9670,7 +9648,7 @@
     "label_y": 2715.0,
     "node_is_primary": true
    },
-   "269": {
+   "268": {
     "node_type": "metabolite",
     "x": 440.3,
     "y": 1892.7,
@@ -9680,7 +9658,7 @@
     "label_y": 1899.4,
     "node_is_primary": false
    },
-   "270": {
+   "269": {
     "node_type": "metabolite",
     "x": 330.3,
     "y": 1982.7,
@@ -9690,7 +9668,7 @@
     "label_y": 1954.7,
     "node_is_primary": true
    },
-   "271": {
+   "270": {
     "node_type": "metabolite",
     "x": 730.3,
     "y": 1982.7,
@@ -9700,7 +9678,7 @@
     "label_y": 1954.7,
     "node_is_primary": true
    },
-   "272": {
+   "271": {
     "node_type": "metabolite",
     "x": 620.3,
     "y": 1892.7,
@@ -9710,7 +9688,7 @@
     "label_y": 1899.4,
     "node_is_primary": false
    },
-   "273": {
+   "272": {
     "node_type": "metabolite",
     "x": 700.3,
     "y": 1892.7,
@@ -9720,17 +9698,17 @@
     "label_y": 1899.4,
     "node_is_primary": false
    },
-   "274": {
+   "273": {
     "node_type": "metabolite",
     "x": 3177.1,
     "y": 3114.7,
-    "bigg_id": "MAM01828c",
-    "name": "FMN",
+    "bigg_id": "MAM03103m",
+    "name": "ubiquinone",
     "label_x": 3189.1,
     "label_y": 3121.4,
     "node_is_primary": false
    },
-   "275": {
+   "274": {
     "node_type": "metabolite",
     "x": 4751.7,
     "y": 3223.6,
@@ -9740,7 +9718,7 @@
     "label_y": 3230.6,
     "node_is_primary": true
    },
-   "276": {
+   "275": {
     "node_type": "metabolite",
     "x": 4676.7,
     "y": 3063.8,
@@ -9750,7 +9728,7 @@
     "label_y": 3070.5,
     "node_is_primary": false
    },
-   "277": {
+   "276": {
     "node_type": "metabolite",
     "x": 4623.1,
     "y": 3047.3,
@@ -9760,7 +9738,7 @@
     "label_y": 3054.0,
     "node_is_primary": false
    },
-   "278": {
+   "277": {
     "node_type": "metabolite",
     "x": 4925.2,
     "y": 2866.2,
@@ -9770,7 +9748,7 @@
     "label_y": 2838.2,
     "node_is_primary": true
    },
-   "279": {
+   "278": {
     "node_type": "metabolite",
     "x": 4730.2,
     "y": 2924.7,
@@ -9780,7 +9758,7 @@
     "label_y": 2931.4,
     "node_is_primary": false
    },
-   "280": {
+   "279": {
     "node_type": "metabolite",
     "x": 4809.9,
     "y": 2931.3,
@@ -9788,6 +9766,16 @@
     "name": "PPi",
     "label_x": 4821.9,
     "label_y": 2938.0,
+    "node_is_primary": false
+   },
+   "280": {
+    "node_type": "metabolite",
+    "x": 3082.1,
+    "y": 3131.5,
+    "bigg_id": "MAM03102m",
+    "name": "ubiquinol",
+    "label_x": 2980.1,
+    "label_y": 3138.2,
     "node_is_primary": false
    },
    "281": {
@@ -10682,12 +10670,12 @@
    },
    "906": {
     "node_type": "multimarker",
-    "x": 3124.6,
+    "x": 3124.3,
     "y": 3085.9
    },
    "907": {
     "node_type": "multimarker",
-    "x": 3114.6,
+    "x": 3114.9,
     "y": 3047.1
    },
    "915": {

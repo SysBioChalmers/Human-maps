@@ -1,14 +1,14 @@
 [
  {
-  "map_name": "Starch and sucrose metabolism (Human-GEM 2.1.1)",
+  "map_name": "Starch and sucrose metabolism (Human-GEM 2.2.0)",
   "map_id": "starch_and_sucrose_metabolism",
-  "map_description": "Starch and sucrose metabolism: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Starch and sucrose metabolism: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
  {
   "reactions": {
-   "111": {
+   "112": {
     "name": "amylo-alpha-1, 6-glucosidase, 4-alpha-glucanotransferase (glycogenin G4G4)",
     "bigg_id": "MAR05399",
     "reversibility": false,
@@ -32,21 +32,21 @@
      }
     ],
     "segments": {
-     "107": {
-      "from_node_id": "105",
-      "to_node_id": "104",
-      "b1": null,
-      "b2": null
-     },
      "108": {
-      "from_node_id": "104",
-      "to_node_id": "106",
+      "from_node_id": "106",
+      "to_node_id": "105",
       "b1": null,
       "b2": null
      },
      "109": {
+      "from_node_id": "105",
+      "to_node_id": "107",
+      "b1": null,
+      "b2": null
+     },
+     "110": {
       "from_node_id": "1",
-      "to_node_id": "105",
+      "to_node_id": "106",
       "b1": {
        "x": 4897.0,
        "y": 1951.2
@@ -56,15 +56,15 @@
        "y": 1951.2
       }
      },
-     "110": {
-      "from_node_id": "106",
+     "111": {
+      "from_node_id": "107",
       "to_node_id": "2",
       "b1": null,
       "b2": null
      }
     }
    },
-   "120": {
+   "121": {
     "name": "maltose glucohydrolase",
     "bigg_id": "MAR08589",
     "reversibility": false,
@@ -92,21 +92,21 @@
      }
     ],
     "segments": {
-     "115": {
-      "from_node_id": "113",
-      "to_node_id": "112",
-      "b1": null,
-      "b2": null
-     },
      "116": {
-      "from_node_id": "112",
-      "to_node_id": "114",
+      "from_node_id": "114",
+      "to_node_id": "113",
       "b1": null,
       "b2": null
      },
      "117": {
+      "from_node_id": "113",
+      "to_node_id": "115",
+      "b1": null,
+      "b2": null
+     },
+     "118": {
       "from_node_id": "3",
-      "to_node_id": "113",
+      "to_node_id": "114",
       "b1": {
        "x": 5329.0,
        "y": 1031.0
@@ -116,14 +116,14 @@
        "y": 1031.0
       }
      },
-     "118": {
+     "119": {
       "from_node_id": "4",
-      "to_node_id": "113",
+      "to_node_id": "114",
       "b1": null,
       "b2": null
      },
-     "119": {
-      "from_node_id": "114",
+     "120": {
+      "from_node_id": "115",
       "to_node_id": "5",
       "b1": {
        "x": 5752.8,
@@ -136,7 +136,7 @@
      }
     }
    },
-   "129": {
+   "130": {
     "name": "Alpha, Alpha-Trehalase",
     "bigg_id": "MAR01812",
     "reversibility": false,
@@ -168,40 +168,40 @@
      }
     ],
     "segments": {
-     "124": {
-      "from_node_id": "122",
-      "to_node_id": "121",
-      "b1": null,
-      "b2": null
-     },
      "125": {
-      "from_node_id": "121",
-      "to_node_id": "123",
+      "from_node_id": "123",
+      "to_node_id": "122",
       "b1": null,
       "b2": null
      },
      "126": {
-      "from_node_id": "6",
-      "to_node_id": "122",
+      "from_node_id": "122",
+      "to_node_id": "124",
       "b1": null,
       "b2": null
      },
      "127": {
-      "from_node_id": "7",
-      "to_node_id": "122",
+      "from_node_id": "6",
+      "to_node_id": "123",
       "b1": null,
       "b2": null
      },
      "128": {
-      "from_node_id": "123",
+      "from_node_id": "7",
+      "to_node_id": "123",
+      "b1": null,
+      "b2": null
+     },
+     "129": {
+      "from_node_id": "124",
       "to_node_id": "8",
       "b1": null,
       "b2": null
      }
     }
    },
-   "139": {
-    "name": "alpha-amylase (maltodecaose)",
+   "140": {
+    "name": "alpha-amylase (maltodecaose to fructose)",
     "bigg_id": "MAR08568",
     "reversibility": false,
     "label_x": 2974.8,
@@ -240,46 +240,46 @@
      }
     ],
     "segments": {
-     "133": {
-      "from_node_id": "131",
-      "to_node_id": "130",
-      "b1": null,
-      "b2": null
-     },
      "134": {
-      "from_node_id": "130",
-      "to_node_id": "132",
+      "from_node_id": "132",
+      "to_node_id": "131",
       "b1": null,
       "b2": null
      },
      "135": {
-      "from_node_id": "9",
-      "to_node_id": "131",
+      "from_node_id": "131",
+      "to_node_id": "133",
       "b1": null,
       "b2": null
      },
      "136": {
-      "from_node_id": "10",
-      "to_node_id": "131",
+      "from_node_id": "9",
+      "to_node_id": "132",
       "b1": null,
       "b2": null
      },
      "137": {
-      "from_node_id": "132",
-      "to_node_id": "11",
+      "from_node_id": "10",
+      "to_node_id": "132",
       "b1": null,
       "b2": null
      },
      "138": {
-      "from_node_id": "132",
+      "from_node_id": "133",
+      "to_node_id": "11",
+      "b1": null,
+      "b2": null
+     },
+     "139": {
+      "from_node_id": "133",
       "to_node_id": "12",
       "b1": null,
       "b2": null
      }
     }
    },
-   "149": {
-    "name": "alpha-amylase (maltotriose)",
+   "150": {
+    "name": "alpha-amylase (maltotriose to fructose)",
     "bigg_id": "MAR08580",
     "reversibility": false,
     "label_x": 2974.8,
@@ -318,45 +318,45 @@
      }
     ],
     "segments": {
-     "143": {
-      "from_node_id": "141",
-      "to_node_id": "140",
-      "b1": null,
-      "b2": null
-     },
      "144": {
-      "from_node_id": "140",
-      "to_node_id": "142",
+      "from_node_id": "142",
+      "to_node_id": "141",
       "b1": null,
       "b2": null
      },
      "145": {
-      "from_node_id": "13",
-      "to_node_id": "141",
+      "from_node_id": "141",
+      "to_node_id": "143",
       "b1": null,
       "b2": null
      },
      "146": {
-      "from_node_id": "14",
-      "to_node_id": "141",
+      "from_node_id": "13",
+      "to_node_id": "142",
       "b1": null,
       "b2": null
      },
      "147": {
-      "from_node_id": "142",
-      "to_node_id": "12",
+      "from_node_id": "14",
+      "to_node_id": "142",
       "b1": null,
       "b2": null
      },
      "148": {
-      "from_node_id": "142",
+      "from_node_id": "143",
+      "to_node_id": "12",
+      "b1": null,
+      "b2": null
+     },
+     "149": {
+      "from_node_id": "143",
       "to_node_id": "15",
       "b1": null,
       "b2": null
      }
     }
    },
-   "159": {
+   "160": {
     "name": "Glycogen Debranching Enzyme",
     "bigg_id": "MAR01380",
     "reversibility": false,
@@ -388,45 +388,45 @@
      }
     ],
     "segments": {
-     "153": {
-      "from_node_id": "151",
-      "to_node_id": "150",
-      "b1": null,
-      "b2": null
-     },
      "154": {
-      "from_node_id": "150",
-      "to_node_id": "152",
+      "from_node_id": "152",
+      "to_node_id": "151",
       "b1": null,
       "b2": null
      },
      "155": {
-      "from_node_id": "1",
-      "to_node_id": "151",
+      "from_node_id": "151",
+      "to_node_id": "153",
       "b1": null,
       "b2": null
      },
      "156": {
-      "from_node_id": "16",
-      "to_node_id": "151",
+      "from_node_id": "1",
+      "to_node_id": "152",
       "b1": null,
       "b2": null
      },
      "157": {
-      "from_node_id": "152",
-      "to_node_id": "17",
+      "from_node_id": "16",
+      "to_node_id": "152",
       "b1": null,
       "b2": null
      },
      "158": {
-      "from_node_id": "152",
+      "from_node_id": "153",
+      "to_node_id": "17",
+      "b1": null,
+      "b2": null
+     },
+     "159": {
+      "from_node_id": "153",
       "to_node_id": "18",
       "b1": null,
       "b2": null
      }
     }
    },
-   "168": {
+   "169": {
     "name": "maltose glucohydrolase",
     "bigg_id": "MAR08587",
     "reversibility": false,
@@ -458,27 +458,27 @@
      }
     ],
     "segments": {
-     "163": {
-      "from_node_id": "161",
-      "to_node_id": "160",
-      "b1": null,
-      "b2": null
-     },
      "164": {
-      "from_node_id": "160",
-      "to_node_id": "162",
+      "from_node_id": "162",
+      "to_node_id": "161",
       "b1": null,
       "b2": null
      },
      "165": {
-      "from_node_id": "19",
-      "to_node_id": "161",
+      "from_node_id": "161",
+      "to_node_id": "163",
       "b1": null,
       "b2": null
      },
      "166": {
+      "from_node_id": "19",
+      "to_node_id": "162",
+      "b1": null,
+      "b2": null
+     },
+     "167": {
       "from_node_id": "15",
-      "to_node_id": "161",
+      "to_node_id": "162",
       "b1": {
        "x": 2611.3,
        "y": 1259.0
@@ -488,15 +488,15 @@
        "y": 1259.0
       }
      },
-     "167": {
-      "from_node_id": "162",
+     "168": {
+      "from_node_id": "163",
       "to_node_id": "8",
       "b1": null,
       "b2": null
      }
     }
    },
-   "179": {
+   "180": {
     "name": "glycogen(starch) synthase (glycogenin G8)",
     "bigg_id": "MAR05396",
     "reversibility": false,
@@ -544,51 +544,51 @@
      }
     ],
     "segments": {
-     "172": {
-      "from_node_id": "170",
-      "to_node_id": "169",
-      "b1": null,
-      "b2": null
-     },
      "173": {
-      "from_node_id": "169",
-      "to_node_id": "171",
+      "from_node_id": "171",
+      "to_node_id": "170",
       "b1": null,
       "b2": null
      },
      "174": {
-      "from_node_id": "20",
-      "to_node_id": "170",
+      "from_node_id": "170",
+      "to_node_id": "172",
       "b1": null,
       "b2": null
      },
      "175": {
-      "from_node_id": "21",
-      "to_node_id": "170",
+      "from_node_id": "20",
+      "to_node_id": "171",
       "b1": null,
       "b2": null
      },
      "176": {
-      "from_node_id": "171",
-      "to_node_id": "22",
+      "from_node_id": "21",
+      "to_node_id": "171",
       "b1": null,
       "b2": null
      },
      "177": {
-      "from_node_id": "171",
-      "to_node_id": "23",
+      "from_node_id": "172",
+      "to_node_id": "22",
       "b1": null,
       "b2": null
      },
      "178": {
-      "from_node_id": "171",
+      "from_node_id": "172",
+      "to_node_id": "23",
+      "b1": null,
+      "b2": null
+     },
+     "179": {
+      "from_node_id": "172",
       "to_node_id": "24",
       "b1": null,
       "b2": null
      }
     }
    },
-   "190": {
+   "191": {
     "name": "UDP-alpha-D-glucose:glycogenin alpha-D-glucosyltransferase",
     "bigg_id": "MAR05395",
     "reversibility": false,
@@ -628,56 +628,56 @@
      }
     ],
     "segments": {
-     "183": {
-      "from_node_id": "181",
-      "to_node_id": "180",
-      "b1": null,
-      "b2": null
-     },
      "184": {
-      "from_node_id": "180",
-      "to_node_id": "182",
+      "from_node_id": "182",
+      "to_node_id": "181",
       "b1": null,
       "b2": null
      },
      "185": {
-      "from_node_id": "25",
-      "to_node_id": "181",
+      "from_node_id": "181",
+      "to_node_id": "183",
       "b1": null,
       "b2": null
      },
      "186": {
-      "from_node_id": "21",
-      "to_node_id": "181",
+      "from_node_id": "25",
+      "to_node_id": "182",
       "b1": null,
       "b2": null
      },
      "187": {
-      "from_node_id": "182",
-      "to_node_id": "20",
+      "from_node_id": "21",
+      "to_node_id": "182",
       "b1": null,
       "b2": null
      },
      "188": {
-      "from_node_id": "182",
-      "to_node_id": "26",
+      "from_node_id": "183",
+      "to_node_id": "20",
       "b1": null,
       "b2": null
      },
      "189": {
-      "from_node_id": "182",
+      "from_node_id": "183",
+      "to_node_id": "26",
+      "b1": null,
+      "b2": null
+     },
+     "190": {
+      "from_node_id": "183",
       "to_node_id": "27",
       "b1": null,
       "b2": null
      }
     }
    },
-   "200": {
+   "202": {
     "name": "3-phospho-D-glyceroyl-phosphate:alpha-D-glucose-1-phosphate 6-phosphotransferase",
     "bigg_id": "MAR08585",
     "reversibility": false,
     "label_x": 4499.1,
-    "label_y": 1460.7,
+    "label_y": 1525.7,
     "gene_reaction_rule": "ENSG00000165434",
     "genes": [
      {
@@ -701,53 +701,63 @@
      {
       "bigg_id": "MAM01967c",
       "coefficient": -1.0
+     },
+     {
+      "bigg_id": "MAM02039c",
+      "coefficient": 1.0
      }
     ],
     "segments": {
-     "194": {
-      "from_node_id": "192",
-      "to_node_id": "191",
-      "b1": null,
-      "b2": null
-     },
      "195": {
-      "from_node_id": "191",
-      "to_node_id": "193",
+      "from_node_id": "193",
+      "to_node_id": "192",
       "b1": null,
       "b2": null
      },
      "196": {
-      "from_node_id": "28",
-      "to_node_id": "192",
+      "from_node_id": "192",
+      "to_node_id": "194",
       "b1": null,
       "b2": null
      },
      "197": {
-      "from_node_id": "29",
-      "to_node_id": "192",
+      "from_node_id": "28",
+      "to_node_id": "193",
       "b1": null,
       "b2": null
      },
      "198": {
-      "from_node_id": "193",
-      "to_node_id": "30",
+      "from_node_id": "29",
+      "to_node_id": "193",
       "b1": null,
       "b2": null
      },
      "199": {
-      "from_node_id": "193",
+      "from_node_id": "194",
+      "to_node_id": "30",
+      "b1": null,
+      "b2": null
+     },
+     "200": {
+      "from_node_id": "194",
       "to_node_id": "31",
+      "b1": null,
+      "b2": null
+     },
+     "201": {
+      "from_node_id": "194",
+      "to_node_id": "104",
       "b1": null,
       "b2": null
      }
     }
    },
-   "210": {
+   "212": {
     "name": "glycogen phosphorylase (glycogenin G4G7)",
     "bigg_id": "MAR05398",
     "reversibility": false,
-    "label_x": 4957.0,
-    "label_y": 1552.7,
+    "label_x": 4935.0,
+    "label_y": 1582.7,
     "gene_reaction_rule": "ENSG00000068976 or ENSG00000100504 or ENSG00000100994",
     "genes": [
      {
@@ -782,45 +792,45 @@
      }
     ],
     "segments": {
-     "204": {
-      "from_node_id": "202",
-      "to_node_id": "201",
-      "b1": null,
-      "b2": null
-     },
-     "205": {
-      "from_node_id": "201",
+     "206": {
+      "from_node_id": "204",
       "to_node_id": "203",
       "b1": null,
       "b2": null
      },
-     "206": {
-      "from_node_id": "32",
-      "to_node_id": "202",
-      "b1": null,
-      "b2": null
-     },
      "207": {
-      "from_node_id": "33",
-      "to_node_id": "202",
+      "from_node_id": "203",
+      "to_node_id": "205",
       "b1": null,
       "b2": null
      },
      "208": {
-      "from_node_id": "203",
-      "to_node_id": "1",
+      "from_node_id": "32",
+      "to_node_id": "204",
       "b1": null,
       "b2": null
      },
      "209": {
-      "from_node_id": "203",
+      "from_node_id": "33",
+      "to_node_id": "204",
+      "b1": null,
+      "b2": null
+     },
+     "210": {
+      "from_node_id": "205",
+      "to_node_id": "1",
+      "b1": null,
+      "b2": null
+     },
+     "211": {
+      "from_node_id": "205",
       "to_node_id": "29",
       "b1": null,
       "b2": null
      }
     }
    },
-   "218": {
+   "220": {
     "name": "1,4-alpha-glucan branching enzyme (glycogenin G11)",
     "bigg_id": "MAR05397",
     "reversibility": false,
@@ -844,21 +854,21 @@
      }
     ],
     "segments": {
-     "214": {
-      "from_node_id": "212",
-      "to_node_id": "211",
-      "b1": null,
-      "b2": null
-     },
-     "215": {
-      "from_node_id": "211",
+     "216": {
+      "from_node_id": "214",
       "to_node_id": "213",
       "b1": null,
       "b2": null
      },
-     "216": {
+     "217": {
+      "from_node_id": "213",
+      "to_node_id": "215",
+      "b1": null,
+      "b2": null
+     },
+     "218": {
       "from_node_id": "23",
-      "to_node_id": "212",
+      "to_node_id": "214",
       "b1": {
        "x": 4897.0,
        "y": 1010.2
@@ -868,15 +878,15 @@
        "y": 1010.2
       }
      },
-     "217": {
-      "from_node_id": "213",
+     "219": {
+      "from_node_id": "215",
       "to_node_id": "32",
       "b1": null,
       "b2": null
      }
     }
    },
-   "230": {
+   "232": {
     "name": "UDP-glucose:NAD+ 6-oxidoreductase",
     "bigg_id": "MAR04122",
     "reversibility": false,
@@ -916,57 +926,57 @@
      }
     ],
     "segments": {
-     "222": {
-      "from_node_id": "220",
-      "to_node_id": "219",
-      "b1": null,
-      "b2": null
-     },
-     "223": {
-      "from_node_id": "219",
+     "224": {
+      "from_node_id": "222",
       "to_node_id": "221",
       "b1": null,
       "b2": null
      },
-     "224": {
-      "from_node_id": "34",
-      "to_node_id": "220",
-      "b1": null,
-      "b2": null
-     },
      "225": {
-      "from_node_id": "35",
-      "to_node_id": "220",
+      "from_node_id": "221",
+      "to_node_id": "223",
       "b1": null,
       "b2": null
      },
      "226": {
-      "from_node_id": "21",
-      "to_node_id": "220",
+      "from_node_id": "34",
+      "to_node_id": "222",
       "b1": null,
       "b2": null
      },
      "227": {
-      "from_node_id": "221",
-      "to_node_id": "36",
+      "from_node_id": "35",
+      "to_node_id": "222",
       "b1": null,
       "b2": null
      },
      "228": {
-      "from_node_id": "221",
-      "to_node_id": "37",
+      "from_node_id": "21",
+      "to_node_id": "222",
       "b1": null,
       "b2": null
      },
      "229": {
-      "from_node_id": "221",
+      "from_node_id": "223",
+      "to_node_id": "36",
+      "b1": null,
+      "b2": null
+     },
+     "230": {
+      "from_node_id": "223",
+      "to_node_id": "37",
+      "b1": null,
+      "b2": null
+     },
+     "231": {
+      "from_node_id": "223",
       "to_node_id": "38",
       "b1": null,
       "b2": null
      }
     }
    },
-   "239": {
+   "241": {
     "name": "alpha-amylase (maltose)",
     "bigg_id": "MAR08582",
     "reversibility": false,
@@ -1002,32 +1012,32 @@
      }
     ],
     "segments": {
-     "234": {
-      "from_node_id": "232",
-      "to_node_id": "231",
-      "b1": null,
-      "b2": null
-     },
-     "235": {
-      "from_node_id": "231",
+     "236": {
+      "from_node_id": "234",
       "to_node_id": "233",
       "b1": null,
       "b2": null
      },
-     "236": {
-      "from_node_id": "39",
-      "to_node_id": "232",
-      "b1": null,
-      "b2": null
-     },
      "237": {
-      "from_node_id": "15",
-      "to_node_id": "232",
+      "from_node_id": "233",
+      "to_node_id": "235",
       "b1": null,
       "b2": null
      },
      "238": {
-      "from_node_id": "233",
+      "from_node_id": "39",
+      "to_node_id": "234",
+      "b1": null,
+      "b2": null
+     },
+     "239": {
+      "from_node_id": "15",
+      "to_node_id": "234",
+      "b1": null,
+      "b2": null
+     },
+     "240": {
+      "from_node_id": "235",
       "to_node_id": "12",
       "b1": {
        "x": 2845.9,
@@ -1040,7 +1050,7 @@
      }
     }
    },
-   "249": {
+   "251": {
     "name": "glycogen(starch) synthase (UDP-glucose)",
     "bigg_id": "MAR09727",
     "reversibility": false,
@@ -1084,45 +1094,45 @@
      }
     ],
     "segments": {
-     "243": {
-      "from_node_id": "241",
-      "to_node_id": "240",
-      "b1": null,
-      "b2": null
-     },
-     "244": {
-      "from_node_id": "240",
-      "to_node_id": "242",
-      "b1": null,
-      "b2": null
-     },
      "245": {
-      "from_node_id": "21",
-      "to_node_id": "241",
+      "from_node_id": "243",
+      "to_node_id": "242",
       "b1": null,
       "b2": null
      },
      "246": {
       "from_node_id": "242",
-      "to_node_id": "40",
+      "to_node_id": "244",
       "b1": null,
       "b2": null
      },
      "247": {
-      "from_node_id": "242",
-      "to_node_id": "41",
+      "from_node_id": "21",
+      "to_node_id": "243",
       "b1": null,
       "b2": null
      },
      "248": {
-      "from_node_id": "242",
+      "from_node_id": "244",
+      "to_node_id": "40",
+      "b1": null,
+      "b2": null
+     },
+     "249": {
+      "from_node_id": "244",
+      "to_node_id": "41",
+      "b1": null,
+      "b2": null
+     },
+     "250": {
+      "from_node_id": "244",
       "to_node_id": "42",
       "b1": null,
       "b2": null
      }
     }
    },
-   "259": {
+   "261": {
     "name": "amylo-alpha-1, 6-glucosidase, 4-alpha-glucanotransferase (glycogenin G7G1)",
     "bigg_id": "MAR05400",
     "reversibility": false,
@@ -1154,32 +1164,32 @@
      }
     ],
     "segments": {
-     "253": {
-      "from_node_id": "251",
-      "to_node_id": "250",
-      "b1": null,
-      "b2": null
-     },
-     "254": {
-      "from_node_id": "250",
+     "255": {
+      "from_node_id": "253",
       "to_node_id": "252",
       "b1": null,
       "b2": null
      },
-     "255": {
-      "from_node_id": "2",
-      "to_node_id": "251",
-      "b1": null,
-      "b2": null
-     },
      "256": {
-      "from_node_id": "43",
-      "to_node_id": "251",
+      "from_node_id": "252",
+      "to_node_id": "254",
       "b1": null,
       "b2": null
      },
      "257": {
-      "from_node_id": "252",
+      "from_node_id": "2",
+      "to_node_id": "253",
+      "b1": null,
+      "b2": null
+     },
+     "258": {
+      "from_node_id": "43",
+      "to_node_id": "253",
+      "b1": null,
+      "b2": null
+     },
+     "259": {
+      "from_node_id": "254",
       "to_node_id": "17",
       "b1": {
        "x": 4232.5,
@@ -1190,16 +1200,16 @@
        "y": 1951.2
       }
      },
-     "258": {
-      "from_node_id": "252",
+     "260": {
+      "from_node_id": "254",
       "to_node_id": "44",
       "b1": null,
       "b2": null
      }
     }
    },
-   "269": {
-    "name": "alpha-amylase (maltotetraose)",
+   "271": {
+    "name": "alpha-amylase (maltotetraose to fructose)",
     "bigg_id": "MAR08578",
     "reversibility": false,
     "label_x": 3229.2,
@@ -1238,32 +1248,32 @@
      }
     ],
     "segments": {
-     "263": {
-      "from_node_id": "261",
-      "to_node_id": "260",
-      "b1": null,
-      "b2": null
-     },
-     "264": {
-      "from_node_id": "260",
+     "265": {
+      "from_node_id": "263",
       "to_node_id": "262",
       "b1": null,
       "b2": null
      },
-     "265": {
-      "from_node_id": "45",
-      "to_node_id": "261",
-      "b1": null,
-      "b2": null
-     },
      "266": {
-      "from_node_id": "46",
-      "to_node_id": "261",
+      "from_node_id": "262",
+      "to_node_id": "264",
       "b1": null,
       "b2": null
      },
      "267": {
-      "from_node_id": "262",
+      "from_node_id": "45",
+      "to_node_id": "263",
+      "b1": null,
+      "b2": null
+     },
+     "268": {
+      "from_node_id": "46",
+      "to_node_id": "263",
+      "b1": null,
+      "b2": null
+     },
+     "269": {
+      "from_node_id": "264",
       "to_node_id": "12",
       "b1": {
        "x": 3319.2,
@@ -1274,20 +1284,20 @@
        "y": 1330.0
       }
      },
-     "268": {
-      "from_node_id": "262",
+     "270": {
+      "from_node_id": "264",
       "to_node_id": "14",
       "b1": null,
       "b2": null
      }
     }
    },
-   "279": {
+   "281": {
     "name": "glycogen phosphorylase (glycogenin G7)",
     "bigg_id": "MAR05401",
     "reversibility": false,
     "label_x": 4156.6,
-    "label_y": 1512.2,
+    "label_y": 1482.2,
     "gene_reaction_rule": "ENSG00000068976 or ENSG00000100504 or ENSG00000100994",
     "genes": [
      {
@@ -1322,45 +1332,45 @@
      }
     ],
     "segments": {
-     "273": {
-      "from_node_id": "271",
-      "to_node_id": "270",
-      "b1": null,
-      "b2": null
-     },
-     "274": {
-      "from_node_id": "270",
+     "275": {
+      "from_node_id": "273",
       "to_node_id": "272",
       "b1": null,
       "b2": null
      },
-     "275": {
-      "from_node_id": "47",
-      "to_node_id": "271",
-      "b1": null,
-      "b2": null
-     },
      "276": {
-      "from_node_id": "17",
-      "to_node_id": "271",
+      "from_node_id": "272",
+      "to_node_id": "274",
       "b1": null,
       "b2": null
      },
      "277": {
-      "from_node_id": "272",
-      "to_node_id": "25",
+      "from_node_id": "47",
+      "to_node_id": "273",
       "b1": null,
       "b2": null
      },
      "278": {
-      "from_node_id": "272",
+      "from_node_id": "17",
+      "to_node_id": "273",
+      "b1": null,
+      "b2": null
+     },
+     "279": {
+      "from_node_id": "274",
+      "to_node_id": "25",
+      "b1": null,
+      "b2": null
+     },
+     "280": {
+      "from_node_id": "274",
       "to_node_id": "29",
       "b1": null,
       "b2": null
      }
     }
    },
-   "289": {
+   "291": {
     "name": "alpha-glucosidase (maltotriose)",
     "bigg_id": "MAR08591",
     "reversibility": false,
@@ -1396,50 +1406,50 @@
      }
     ],
     "segments": {
-     "283": {
-      "from_node_id": "281",
-      "to_node_id": "280",
-      "b1": null,
-      "b2": null
-     },
-     "284": {
-      "from_node_id": "280",
+     "285": {
+      "from_node_id": "283",
       "to_node_id": "282",
       "b1": null,
       "b2": null
      },
-     "285": {
-      "from_node_id": "48",
-      "to_node_id": "281",
-      "b1": null,
-      "b2": null
-     },
      "286": {
-      "from_node_id": "14",
-      "to_node_id": "281",
+      "from_node_id": "282",
+      "to_node_id": "284",
       "b1": null,
       "b2": null
      },
      "287": {
-      "from_node_id": "282",
-      "to_node_id": "8",
+      "from_node_id": "48",
+      "to_node_id": "283",
       "b1": null,
       "b2": null
      },
      "288": {
-      "from_node_id": "282",
+      "from_node_id": "14",
+      "to_node_id": "283",
+      "b1": null,
+      "b2": null
+     },
+     "289": {
+      "from_node_id": "284",
+      "to_node_id": "8",
+      "b1": null,
+      "b2": null
+     },
+     "290": {
+      "from_node_id": "284",
       "to_node_id": "15",
       "b1": null,
       "b2": null
      }
     }
    },
-   "299": {
-    "name": "alpha-amylase (maltopentaose)",
+   "301": {
+    "name": "alpha-amylase (maltopentaose to fructose)",
     "bigg_id": "MAR08576",
     "reversibility": false,
-    "label_x": 3663.8,
-    "label_y": 1164.7,
+    "label_x": 3497.8,
+    "label_y": 1134.2,
     "gene_reaction_rule": "ENSG00000120563 or ENSG00000240038 or ENSG00000243480",
     "genes": [
      {
@@ -1474,38 +1484,38 @@
      }
     ],
     "segments": {
-     "293": {
-      "from_node_id": "291",
-      "to_node_id": "290",
-      "b1": null,
-      "b2": null
-     },
-     "294": {
-      "from_node_id": "290",
+     "295": {
+      "from_node_id": "293",
       "to_node_id": "292",
       "b1": null,
       "b2": null
      },
-     "295": {
-      "from_node_id": "49",
-      "to_node_id": "291",
-      "b1": null,
-      "b2": null
-     },
      "296": {
-      "from_node_id": "50",
-      "to_node_id": "291",
+      "from_node_id": "292",
+      "to_node_id": "294",
       "b1": null,
       "b2": null
      },
      "297": {
-      "from_node_id": "292",
-      "to_node_id": "45",
+      "from_node_id": "49",
+      "to_node_id": "293",
       "b1": null,
       "b2": null
      },
      "298": {
-      "from_node_id": "292",
+      "from_node_id": "50",
+      "to_node_id": "293",
+      "b1": null,
+      "b2": null
+     },
+     "299": {
+      "from_node_id": "294",
+      "to_node_id": "45",
+      "b1": null,
+      "b2": null
+     },
+     "300": {
+      "from_node_id": "294",
       "to_node_id": "12",
       "b1": {
        "x": 3405.1,
@@ -1518,12 +1528,12 @@
      }
     }
    },
-   "309": {
-    "name": "alpha-amylase (maltohexaose)",
+   "311": {
+    "name": "alpha-amylase (maltohexaose to fructose)",
     "bigg_id": "MAR08574",
     "reversibility": false,
-    "label_x": 3661.5,
-    "label_y": 1507.9,
+    "label_x": 3497.8,
+    "label_y": 1461.2,
     "gene_reaction_rule": "ENSG00000120563 or ENSG00000240038 or ENSG00000243480",
     "genes": [
      {
@@ -1558,50 +1568,50 @@
      }
     ],
     "segments": {
-     "303": {
-      "from_node_id": "301",
-      "to_node_id": "300",
-      "b1": null,
-      "b2": null
-     },
-     "304": {
-      "from_node_id": "300",
+     "305": {
+      "from_node_id": "303",
       "to_node_id": "302",
       "b1": null,
       "b2": null
      },
-     "305": {
-      "from_node_id": "51",
-      "to_node_id": "301",
-      "b1": null,
-      "b2": null
-     },
      "306": {
-      "from_node_id": "52",
-      "to_node_id": "301",
+      "from_node_id": "302",
+      "to_node_id": "304",
       "b1": null,
       "b2": null
      },
      "307": {
-      "from_node_id": "302",
-      "to_node_id": "12",
+      "from_node_id": "51",
+      "to_node_id": "303",
       "b1": null,
       "b2": null
      },
      "308": {
-      "from_node_id": "302",
+      "from_node_id": "52",
+      "to_node_id": "303",
+      "b1": null,
+      "b2": null
+     },
+     "309": {
+      "from_node_id": "304",
+      "to_node_id": "12",
+      "b1": null,
+      "b2": null
+     },
+     "310": {
+      "from_node_id": "304",
       "to_node_id": "50",
       "b1": null,
       "b2": null
      }
     }
    },
-   "319": {
-    "name": "alpha-amylase (maltoheptaose)",
+   "321": {
+    "name": "alpha-amylase (maltoheptaose to fructose)",
     "bigg_id": "MAR08572",
     "reversibility": false,
-    "label_x": 3611.7,
-    "label_y": 1815.6,
+    "label_x": 3497.8,
+    "label_y": 1770.1,
     "gene_reaction_rule": "ENSG00000120563 or ENSG00000240038 or ENSG00000243480",
     "genes": [
      {
@@ -1636,32 +1646,32 @@
      }
     ],
     "segments": {
-     "313": {
-      "from_node_id": "311",
-      "to_node_id": "310",
-      "b1": null,
-      "b2": null
-     },
-     "314": {
-      "from_node_id": "310",
+     "315": {
+      "from_node_id": "313",
       "to_node_id": "312",
       "b1": null,
       "b2": null
      },
-     "315": {
-      "from_node_id": "53",
-      "to_node_id": "311",
-      "b1": null,
-      "b2": null
-     },
      "316": {
-      "from_node_id": "54",
-      "to_node_id": "311",
+      "from_node_id": "312",
+      "to_node_id": "314",
       "b1": null,
       "b2": null
      },
      "317": {
-      "from_node_id": "312",
+      "from_node_id": "53",
+      "to_node_id": "313",
+      "b1": null,
+      "b2": null
+     },
+     "318": {
+      "from_node_id": "54",
+      "to_node_id": "313",
+      "b1": null,
+      "b2": null
+     },
+     "319": {
+      "from_node_id": "314",
       "to_node_id": "12",
       "b1": {
        "x": 3378.2,
@@ -1672,15 +1682,15 @@
        "y": 1655.3
       }
      },
-     "318": {
-      "from_node_id": "312",
+     "320": {
+      "from_node_id": "314",
       "to_node_id": "52",
       "b1": null,
       "b2": null
      }
     }
    },
-   "329": {
+   "331": {
     "name": "alpha glucosidase (maltotriose)",
     "bigg_id": "MAR08592",
     "reversibility": false,
@@ -1712,32 +1722,32 @@
      }
     ],
     "segments": {
-     "323": {
-      "from_node_id": "321",
-      "to_node_id": "320",
-      "b1": null,
-      "b2": null
-     },
-     "324": {
-      "from_node_id": "320",
+     "325": {
+      "from_node_id": "323",
       "to_node_id": "322",
       "b1": null,
       "b2": null
      },
-     "325": {
-      "from_node_id": "55",
-      "to_node_id": "321",
-      "b1": null,
-      "b2": null
-     },
      "326": {
-      "from_node_id": "56",
-      "to_node_id": "321",
+      "from_node_id": "322",
+      "to_node_id": "324",
       "b1": null,
       "b2": null
      },
      "327": {
-      "from_node_id": "322",
+      "from_node_id": "55",
+      "to_node_id": "323",
+      "b1": null,
+      "b2": null
+     },
+     "328": {
+      "from_node_id": "56",
+      "to_node_id": "323",
+      "b1": null,
+      "b2": null
+     },
+     "329": {
+      "from_node_id": "324",
       "to_node_id": "5",
       "b1": {
        "x": 5752.8,
@@ -1748,8 +1758,8 @@
        "y": 836.1
       }
      },
-     "328": {
-      "from_node_id": "322",
+     "330": {
+      "from_node_id": "324",
       "to_node_id": "3",
       "b1": {
        "x": 5329.0,
@@ -1762,8 +1772,8 @@
      }
     }
    },
-   "339": {
-    "name": "alpha-amylase (maltononaose)",
+   "341": {
+    "name": "alpha-amylase (maltononaose to fructose)",
     "bigg_id": "MAR08570",
     "reversibility": false,
     "label_x": 3237.3,
@@ -1814,38 +1824,38 @@
      }
     ],
     "segments": {
-     "333": {
-      "from_node_id": "331",
-      "to_node_id": "330",
-      "b1": null,
-      "b2": null
-     },
-     "334": {
-      "from_node_id": "330",
+     "335": {
+      "from_node_id": "333",
       "to_node_id": "332",
       "b1": null,
       "b2": null
      },
-     "335": {
-      "from_node_id": "11",
-      "to_node_id": "331",
-      "b1": null,
-      "b2": null
-     },
      "336": {
-      "from_node_id": "57",
-      "to_node_id": "331",
+      "from_node_id": "332",
+      "to_node_id": "334",
       "b1": null,
       "b2": null
      },
      "337": {
-      "from_node_id": "332",
-      "to_node_id": "53",
+      "from_node_id": "11",
+      "to_node_id": "333",
       "b1": null,
       "b2": null
      },
      "338": {
-      "from_node_id": "332",
+      "from_node_id": "57",
+      "to_node_id": "333",
+      "b1": null,
+      "b2": null
+     },
+     "339": {
+      "from_node_id": "334",
+      "to_node_id": "53",
+      "b1": null,
+      "b2": null
+     },
+     "340": {
+      "from_node_id": "334",
       "to_node_id": "12",
       "b1": {
        "x": 3327.3,
@@ -1858,18 +1868,14 @@
      }
     }
    },
-   "349": {
+   "351": {
     "name": "Alpha-Amylase, Extracellular (Glygn2 -> Glygn4)",
     "bigg_id": "MAR00072",
     "reversibility": false,
     "label_x": 571.4,
     "label_y": 1575.9,
-    "gene_reaction_rule": "ENSG00000168003 or ENSG00000174876 or ENSG00000187733 or ENSG00000237763 or ENSG00000240038 or ENSG00000243480",
+    "gene_reaction_rule": "ENSG00000174876 or ENSG00000187733 or ENSG00000237763 or ENSG00000240038 or ENSG00000243480",
     "genes": [
-     {
-      "bigg_id": "ENSG00000168003",
-      "name": "SLC3A2"
-     },
      {
       "bigg_id": "ENSG00000174876",
       "name": "AMY1B"
@@ -1910,46 +1916,46 @@
      }
     ],
     "segments": {
-     "343": {
-      "from_node_id": "341",
-      "to_node_id": "340",
-      "b1": null,
-      "b2": null
-     },
-     "344": {
-      "from_node_id": "340",
+     "345": {
+      "from_node_id": "343",
       "to_node_id": "342",
       "b1": null,
       "b2": null
      },
-     "345": {
-      "from_node_id": "58",
-      "to_node_id": "341",
-      "b1": null,
-      "b2": null
-     },
      "346": {
-      "from_node_id": "59",
-      "to_node_id": "341",
+      "from_node_id": "342",
+      "to_node_id": "344",
       "b1": null,
       "b2": null
      },
      "347": {
-      "from_node_id": "342",
-      "to_node_id": "60",
+      "from_node_id": "58",
+      "to_node_id": "343",
       "b1": null,
       "b2": null
      },
      "348": {
-      "from_node_id": "342",
+      "from_node_id": "59",
+      "to_node_id": "343",
+      "b1": null,
+      "b2": null
+     },
+     "349": {
+      "from_node_id": "344",
+      "to_node_id": "60",
+      "b1": null,
+      "b2": null
+     },
+     "350": {
+      "from_node_id": "344",
       "to_node_id": "61",
       "b1": null,
       "b2": null
      }
     }
    },
-   "359": {
-    "name": "alpha-amylase (maltohexaose)",
+   "361": {
+    "name": "alpha-amylase (maltohexaose to glucose)",
     "bigg_id": "MAR08575",
     "reversibility": false,
     "label_x": 1898.9,
@@ -2000,21 +2006,21 @@
      }
     ],
     "segments": {
-     "353": {
-      "from_node_id": "351",
-      "to_node_id": "350",
-      "b1": null,
-      "b2": null
-     },
-     "354": {
-      "from_node_id": "350",
+     "355": {
+      "from_node_id": "353",
       "to_node_id": "352",
       "b1": null,
       "b2": null
      },
-     "355": {
+     "356": {
+      "from_node_id": "352",
+      "to_node_id": "354",
+      "b1": null,
+      "b2": null
+     },
+     "357": {
       "from_node_id": "62",
-      "to_node_id": "351",
+      "to_node_id": "353",
       "b1": {
        "x": 2157.5,
        "y": 807.8
@@ -2024,27 +2030,27 @@
        "y": 807.8
       }
      },
-     "356": {
+     "358": {
       "from_node_id": "63",
-      "to_node_id": "351",
+      "to_node_id": "353",
       "b1": null,
       "b2": null
      },
-     "357": {
-      "from_node_id": "352",
+     "359": {
+      "from_node_id": "354",
       "to_node_id": "64",
       "b1": null,
       "b2": null
      },
-     "358": {
-      "from_node_id": "352",
+     "360": {
+      "from_node_id": "354",
       "to_node_id": "65",
       "b1": null,
       "b2": null
      }
     }
    },
-   "368": {
+   "370": {
     "name": "maltose glucohydrolase",
     "bigg_id": "MAR03989",
     "reversibility": false,
@@ -2080,33 +2086,33 @@
      }
     ],
     "segments": {
-     "363": {
-      "from_node_id": "361",
-      "to_node_id": "360",
-      "b1": null,
-      "b2": null
-     },
-     "364": {
-      "from_node_id": "360",
-      "to_node_id": "362",
-      "b1": null,
-      "b2": null
-     },
      "365": {
-      "from_node_id": "66",
-      "to_node_id": "361",
+      "from_node_id": "363",
+      "to_node_id": "362",
       "b1": null,
       "b2": null
      },
      "366": {
       "from_node_id": "362",
-      "to_node_id": "67",
+      "to_node_id": "364",
       "b1": null,
       "b2": null
      },
      "367": {
+      "from_node_id": "66",
+      "to_node_id": "363",
+      "b1": null,
+      "b2": null
+     },
+     "368": {
+      "from_node_id": "364",
+      "to_node_id": "67",
+      "b1": null,
+      "b2": null
+     },
+     "369": {
       "from_node_id": "100",
-      "to_node_id": "361",
+      "to_node_id": "363",
       "b1": {
        "x": 2168.7,
        "y": 1732.1
@@ -2118,7 +2124,7 @@
      }
     }
    },
-   "378": {
+   "380": {
     "name": "1,4-alpha-D-Glucan glucohydrolase",
     "bigg_id": "MAR08583",
     "reversibility": false,
@@ -2150,46 +2156,46 @@
      }
     ],
     "segments": {
-     "372": {
-      "from_node_id": "370",
-      "to_node_id": "369",
-      "b1": null,
-      "b2": null
-     },
-     "373": {
-      "from_node_id": "369",
+     "374": {
+      "from_node_id": "372",
       "to_node_id": "371",
       "b1": null,
       "b2": null
      },
-     "374": {
-      "from_node_id": "68",
-      "to_node_id": "370",
-      "b1": null,
-      "b2": null
-     },
      "375": {
-      "from_node_id": "69",
-      "to_node_id": "370",
+      "from_node_id": "371",
+      "to_node_id": "373",
       "b1": null,
       "b2": null
      },
      "376": {
-      "from_node_id": "371",
-      "to_node_id": "70",
+      "from_node_id": "68",
+      "to_node_id": "372",
       "b1": null,
       "b2": null
      },
      "377": {
-      "from_node_id": "371",
+      "from_node_id": "69",
+      "to_node_id": "372",
+      "b1": null,
+      "b2": null
+     },
+     "378": {
+      "from_node_id": "373",
+      "to_node_id": "70",
+      "b1": null,
+      "b2": null
+     },
+     "379": {
+      "from_node_id": "373",
       "to_node_id": "71",
       "b1": null,
       "b2": null
      }
     }
    },
-   "388": {
-    "name": "alpha-amylase (maltodecaose)",
+   "390": {
+    "name": "alpha-amylase (maltodecaose to glucose)",
     "bigg_id": "MAR08569",
     "reversibility": false,
     "label_x": 1048.7,
@@ -2240,45 +2246,45 @@
      }
     ],
     "segments": {
-     "382": {
-      "from_node_id": "380",
-      "to_node_id": "379",
-      "b1": null,
-      "b2": null
-     },
-     "383": {
-      "from_node_id": "379",
+     "384": {
+      "from_node_id": "382",
       "to_node_id": "381",
       "b1": null,
       "b2": null
      },
-     "384": {
-      "from_node_id": "72",
-      "to_node_id": "380",
-      "b1": null,
-      "b2": null
-     },
      "385": {
-      "from_node_id": "73",
-      "to_node_id": "380",
+      "from_node_id": "381",
+      "to_node_id": "383",
       "b1": null,
       "b2": null
      },
      "386": {
-      "from_node_id": "381",
-      "to_node_id": "74",
+      "from_node_id": "72",
+      "to_node_id": "382",
       "b1": null,
       "b2": null
      },
      "387": {
-      "from_node_id": "381",
+      "from_node_id": "73",
+      "to_node_id": "382",
+      "b1": null,
+      "b2": null
+     },
+     "388": {
+      "from_node_id": "383",
+      "to_node_id": "74",
+      "b1": null,
+      "b2": null
+     },
+     "389": {
+      "from_node_id": "383",
       "to_node_id": "75",
       "b1": null,
       "b2": null
      }
     }
    },
-   "399": {
+   "401": {
     "name": "UDPglucose Pyrophosphohydrolase",
     "bigg_id": "MAR02021",
     "reversibility": false,
@@ -2318,52 +2324,52 @@
      }
     ],
     "segments": {
-     "392": {
-      "from_node_id": "390",
-      "to_node_id": "389",
-      "b1": null,
-      "b2": null
-     },
-     "393": {
-      "from_node_id": "389",
+     "394": {
+      "from_node_id": "392",
       "to_node_id": "391",
       "b1": null,
       "b2": null
      },
-     "394": {
-      "from_node_id": "76",
-      "to_node_id": "390",
-      "b1": null,
-      "b2": null
-     },
      "395": {
-      "from_node_id": "77",
-      "to_node_id": "390",
+      "from_node_id": "391",
+      "to_node_id": "393",
       "b1": null,
       "b2": null
      },
      "396": {
-      "from_node_id": "391",
-      "to_node_id": "78",
+      "from_node_id": "76",
+      "to_node_id": "392",
       "b1": null,
       "b2": null
      },
      "397": {
-      "from_node_id": "391",
-      "to_node_id": "79",
+      "from_node_id": "77",
+      "to_node_id": "392",
       "b1": null,
       "b2": null
      },
      "398": {
-      "from_node_id": "391",
+      "from_node_id": "393",
+      "to_node_id": "78",
+      "b1": null,
+      "b2": null
+     },
+     "399": {
+      "from_node_id": "393",
+      "to_node_id": "79",
+      "b1": null,
+      "b2": null
+     },
+     "400": {
+      "from_node_id": "393",
       "to_node_id": "80",
       "b1": null,
       "b2": null
      }
     }
    },
-   "409": {
-    "name": "alpha-amylase (maltononaose)",
+   "411": {
+    "name": "alpha-amylase (maltononaose to glucose)",
     "bigg_id": "MAR08571",
     "reversibility": false,
     "label_x": 1486.0,
@@ -2414,45 +2420,45 @@
      }
     ],
     "segments": {
-     "403": {
-      "from_node_id": "401",
-      "to_node_id": "400",
-      "b1": null,
-      "b2": null
-     },
-     "404": {
-      "from_node_id": "400",
+     "405": {
+      "from_node_id": "403",
       "to_node_id": "402",
       "b1": null,
       "b2": null
      },
-     "405": {
-      "from_node_id": "74",
-      "to_node_id": "401",
-      "b1": null,
-      "b2": null
-     },
      "406": {
-      "from_node_id": "81",
-      "to_node_id": "401",
+      "from_node_id": "402",
+      "to_node_id": "404",
       "b1": null,
       "b2": null
      },
      "407": {
-      "from_node_id": "402",
-      "to_node_id": "82",
+      "from_node_id": "74",
+      "to_node_id": "403",
       "b1": null,
       "b2": null
      },
      "408": {
-      "from_node_id": "402",
+      "from_node_id": "81",
+      "to_node_id": "403",
+      "b1": null,
+      "b2": null
+     },
+     "409": {
+      "from_node_id": "404",
+      "to_node_id": "82",
+      "b1": null,
+      "b2": null
+     },
+     "410": {
+      "from_node_id": "404",
       "to_node_id": "83",
       "b1": null,
       "b2": null
      }
     }
    },
-   "419": {
+   "421": {
     "name": "Oligo-1, 6-Glucosidase (Glygn4 -> Glygn5), Extracellular",
     "bigg_id": "MAR01560",
     "reversibility": false,
@@ -2484,45 +2490,45 @@
      }
     ],
     "segments": {
-     "413": {
-      "from_node_id": "411",
-      "to_node_id": "410",
-      "b1": null,
-      "b2": null
-     },
-     "414": {
-      "from_node_id": "410",
+     "415": {
+      "from_node_id": "413",
       "to_node_id": "412",
       "b1": null,
       "b2": null
      },
-     "415": {
-      "from_node_id": "84",
-      "to_node_id": "411",
-      "b1": null,
-      "b2": null
-     },
      "416": {
-      "from_node_id": "60",
-      "to_node_id": "411",
+      "from_node_id": "412",
+      "to_node_id": "414",
       "b1": null,
       "b2": null
      },
      "417": {
-      "from_node_id": "412",
-      "to_node_id": "85",
+      "from_node_id": "84",
+      "to_node_id": "413",
       "b1": null,
       "b2": null
      },
      "418": {
-      "from_node_id": "412",
+      "from_node_id": "60",
+      "to_node_id": "413",
+      "b1": null,
+      "b2": null
+     },
+     "419": {
+      "from_node_id": "414",
+      "to_node_id": "85",
+      "b1": null,
+      "b2": null
+     },
+     "420": {
+      "from_node_id": "414",
       "to_node_id": "86",
       "b1": null,
       "b2": null
      }
     }
    },
-   "428": {
+   "430": {
     "name": "alpha,alpha-trehalose glucohydrolase",
     "bigg_id": "MAR04837",
     "reversibility": false,
@@ -2550,40 +2556,40 @@
      }
     ],
     "segments": {
-     "423": {
-      "from_node_id": "421",
-      "to_node_id": "420",
-      "b1": null,
-      "b2": null
-     },
-     "424": {
-      "from_node_id": "420",
+     "425": {
+      "from_node_id": "423",
       "to_node_id": "422",
       "b1": null,
       "b2": null
      },
-     "425": {
-      "from_node_id": "87",
-      "to_node_id": "421",
-      "b1": null,
-      "b2": null
-     },
      "426": {
-      "from_node_id": "88",
-      "to_node_id": "421",
+      "from_node_id": "422",
+      "to_node_id": "424",
       "b1": null,
       "b2": null
      },
      "427": {
-      "from_node_id": "422",
+      "from_node_id": "87",
+      "to_node_id": "423",
+      "b1": null,
+      "b2": null
+     },
+     "428": {
+      "from_node_id": "88",
+      "to_node_id": "423",
+      "b1": null,
+      "b2": null
+     },
+     "429": {
+      "from_node_id": "424",
       "to_node_id": "89",
       "b1": null,
       "b2": null
      }
     }
    },
-   "438": {
-    "name": "alpha-amylase (maltotetraose)",
+   "440": {
+    "name": "alpha-amylase (maltotetraose to glucose)",
     "bigg_id": "MAR08579",
     "reversibility": false,
     "label_x": 1048.7,
@@ -2634,46 +2640,46 @@
      }
     ],
     "segments": {
-     "432": {
-      "from_node_id": "430",
-      "to_node_id": "429",
-      "b1": null,
-      "b2": null
-     },
-     "433": {
-      "from_node_id": "429",
+     "434": {
+      "from_node_id": "432",
       "to_node_id": "431",
       "b1": null,
       "b2": null
      },
-     "434": {
-      "from_node_id": "90",
-      "to_node_id": "430",
-      "b1": null,
-      "b2": null
-     },
      "435": {
-      "from_node_id": "91",
-      "to_node_id": "430",
+      "from_node_id": "431",
+      "to_node_id": "433",
       "b1": null,
       "b2": null
      },
      "436": {
-      "from_node_id": "431",
-      "to_node_id": "92",
+      "from_node_id": "90",
+      "to_node_id": "432",
       "b1": null,
       "b2": null
      },
      "437": {
-      "from_node_id": "431",
+      "from_node_id": "91",
+      "to_node_id": "432",
+      "b1": null,
+      "b2": null
+     },
+     "438": {
+      "from_node_id": "433",
+      "to_node_id": "92",
+      "b1": null,
+      "b2": null
+     },
+     "439": {
+      "from_node_id": "433",
       "to_node_id": "93",
       "b1": null,
       "b2": null
      }
     }
    },
-   "448": {
-    "name": "alpha-amylase (maltoheptaose)",
+   "450": {
+    "name": "alpha-amylase (maltoheptaose to glucose)",
     "bigg_id": "MAR08573",
     "reversibility": false,
     "label_x": 1898.9,
@@ -2724,32 +2730,32 @@
      }
     ],
     "segments": {
-     "442": {
-      "from_node_id": "440",
-      "to_node_id": "439",
-      "b1": null,
-      "b2": null
-     },
-     "443": {
-      "from_node_id": "439",
+     "444": {
+      "from_node_id": "442",
       "to_node_id": "441",
       "b1": null,
       "b2": null
      },
-     "444": {
-      "from_node_id": "94",
-      "to_node_id": "440",
-      "b1": null,
-      "b2": null
-     },
      "445": {
-      "from_node_id": "83",
-      "to_node_id": "440",
+      "from_node_id": "441",
+      "to_node_id": "443",
       "b1": null,
       "b2": null
      },
      "446": {
-      "from_node_id": "441",
+      "from_node_id": "94",
+      "to_node_id": "442",
+      "b1": null,
+      "b2": null
+     },
+     "447": {
+      "from_node_id": "83",
+      "to_node_id": "442",
+      "b1": null,
+      "b2": null
+     },
+     "448": {
+      "from_node_id": "443",
       "to_node_id": "62",
       "b1": {
        "x": 2157.5,
@@ -2760,16 +2766,16 @@
        "y": 1134.4
       }
      },
-     "447": {
-      "from_node_id": "441",
+     "449": {
+      "from_node_id": "443",
       "to_node_id": "95",
       "b1": null,
       "b2": null
      }
     }
    },
-   "458": {
-    "name": "alpha-amylase (maltopentaose)",
+   "460": {
+    "name": "alpha-amylase (maltopentaose to glucose)",
     "bigg_id": "MAR08577",
     "reversibility": false,
     "label_x": 1486.0,
@@ -2820,45 +2826,45 @@
      }
     ],
     "segments": {
-     "452": {
-      "from_node_id": "450",
-      "to_node_id": "449",
-      "b1": null,
-      "b2": null
-     },
-     "453": {
-      "from_node_id": "449",
+     "454": {
+      "from_node_id": "452",
       "to_node_id": "451",
       "b1": null,
       "b2": null
      },
-     "454": {
-      "from_node_id": "96",
-      "to_node_id": "450",
-      "b1": null,
-      "b2": null
-     },
      "455": {
-      "from_node_id": "64",
-      "to_node_id": "450",
+      "from_node_id": "451",
+      "to_node_id": "453",
       "b1": null,
       "b2": null
      },
      "456": {
-      "from_node_id": "451",
-      "to_node_id": "90",
+      "from_node_id": "96",
+      "to_node_id": "452",
       "b1": null,
       "b2": null
      },
      "457": {
-      "from_node_id": "451",
+      "from_node_id": "64",
+      "to_node_id": "452",
+      "b1": null,
+      "b2": null
+     },
+     "458": {
+      "from_node_id": "453",
+      "to_node_id": "90",
+      "b1": null,
+      "b2": null
+     },
+     "459": {
+      "from_node_id": "453",
       "to_node_id": "97",
       "b1": null,
       "b2": null
      }
     }
    },
-   "468": {
+   "470": {
     "name": "sucrase-isomaltase (starch structure 2)",
     "bigg_id": "MAR08584",
     "reversibility": false,
@@ -2890,46 +2896,46 @@
      }
     ],
     "segments": {
-     "462": {
-      "from_node_id": "460",
-      "to_node_id": "459",
-      "b1": null,
-      "b2": null
-     },
-     "463": {
-      "from_node_id": "459",
+     "464": {
+      "from_node_id": "462",
       "to_node_id": "461",
       "b1": null,
       "b2": null
      },
-     "464": {
-      "from_node_id": "70",
-      "to_node_id": "460",
-      "b1": null,
-      "b2": null
-     },
      "465": {
-      "from_node_id": "98",
-      "to_node_id": "460",
+      "from_node_id": "461",
+      "to_node_id": "463",
       "b1": null,
       "b2": null
      },
      "466": {
-      "from_node_id": "461",
-      "to_node_id": "99",
+      "from_node_id": "70",
+      "to_node_id": "462",
       "b1": null,
       "b2": null
      },
      "467": {
-      "from_node_id": "461",
+      "from_node_id": "98",
+      "to_node_id": "462",
+      "b1": null,
+      "b2": null
+     },
+     "468": {
+      "from_node_id": "463",
+      "to_node_id": "99",
+      "b1": null,
+      "b2": null
+     },
+     "469": {
+      "from_node_id": "463",
       "to_node_id": "100",
       "b1": null,
       "b2": null
      }
     }
    },
-   "478": {
-    "name": "alpha-amylase (maltotriose)",
+   "480": {
+    "name": "alpha-amylase (maltotriose to glucose)",
     "bigg_id": "MAR08581",
     "reversibility": false,
     "label_x": 668.9,
@@ -2980,38 +2986,38 @@
      }
     ],
     "segments": {
-     "472": {
-      "from_node_id": "470",
-      "to_node_id": "469",
-      "b1": null,
-      "b2": null
-     },
-     "473": {
-      "from_node_id": "469",
+     "474": {
+      "from_node_id": "472",
       "to_node_id": "471",
       "b1": null,
       "b2": null
      },
-     "474": {
-      "from_node_id": "101",
-      "to_node_id": "470",
-      "b1": null,
-      "b2": null
-     },
      "475": {
-      "from_node_id": "92",
-      "to_node_id": "470",
+      "from_node_id": "471",
+      "to_node_id": "473",
       "b1": null,
       "b2": null
      },
      "476": {
-      "from_node_id": "471",
-      "to_node_id": "102",
+      "from_node_id": "101",
+      "to_node_id": "472",
       "b1": null,
       "b2": null
      },
      "477": {
-      "from_node_id": "471",
+      "from_node_id": "92",
+      "to_node_id": "472",
+      "b1": null,
+      "b2": null
+     },
+     "478": {
+      "from_node_id": "473",
+      "to_node_id": "102",
+      "b1": null,
+      "b2": null
+     },
+     "479": {
+      "from_node_id": "473",
       "to_node_id": "103",
       "b1": null,
       "b2": null
@@ -4051,593 +4057,603 @@
     "node_is_primary": true
    },
    "104": {
+    "node_type": "metabolite",
+    "x": 4612.5,
+    "y": 1440.2,
+    "bigg_id": "MAM02039c",
+    "name": "H+",
+    "label_x": 4624.5,
+    "label_y": 1446.9,
+    "node_is_primary": false
+   },
+   "105": {
     "node_type": "midmarker",
     "x": 4775.0,
     "y": 1951.2
    },
-   "105": {
+   "106": {
     "node_type": "multimarker",
     "x": 4795.0,
     "y": 1951.2
    },
-   "106": {
+   "107": {
     "node_type": "multimarker",
     "x": 4755.0,
     "y": 1951.2
    },
-   "112": {
+   "113": {
     "node_type": "midmarker",
     "x": 5546.4,
     "y": 1031.0
    },
-   "113": {
+   "114": {
     "node_type": "multimarker",
     "x": 5526.5,
     "y": 1033.1
    },
-   "114": {
+   "115": {
     "node_type": "multimarker",
     "x": 5566.3,
     "y": 1028.9
    },
-   "121": {
+   "122": {
     "node_type": "midmarker",
     "x": 2611.3,
     "y": 861.7
    },
-   "122": {
+   "123": {
     "node_type": "multimarker",
     "x": 2607.9,
     "y": 842.0
    },
-   "123": {
+   "124": {
     "node_type": "multimarker",
     "x": 2614.7,
     "y": 881.4
    },
-   "130": {
+   "131": {
     "node_type": "midmarker",
     "x": 3050.7,
     "y": 1805.7
    },
-   "131": {
+   "132": {
     "node_type": "multimarker",
     "x": 3031.9,
     "y": 1812.5
    },
-   "132": {
+   "133": {
     "node_type": "multimarker",
     "x": 3069.5,
     "y": 1798.9
    },
-   "140": {
+   "141": {
     "node_type": "midmarker",
     "x": 3050.7,
     "y": 1259.0
    },
-   "141": {
+   "142": {
     "node_type": "multimarker",
     "x": 3054.4,
     "y": 1239.3
    },
-   "142": {
+   "143": {
     "node_type": "multimarker",
     "x": 3047.0,
     "y": 1278.7
    },
-   "150": {
+   "151": {
     "node_type": "midmarker",
     "x": 4575.0,
-    "y": 1790.2
-   },
-   "151": {
-    "node_type": "multimarker",
-    "x": 4595.0,
     "y": 1790.2
    },
    "152": {
     "node_type": "multimarker",
+    "x": 4595.0,
+    "y": 1790.2
+   },
+   "153": {
+    "node_type": "multimarker",
     "x": 4555.0,
     "y": 1790.2
    },
-   "160": {
+   "161": {
     "node_type": "midmarker",
     "x": 2611.3,
     "y": 1106.2
    },
-   "161": {
+   "162": {
     "node_type": "multimarker",
     "x": 2607.2,
     "y": 1125.8
    },
-   "162": {
+   "163": {
     "node_type": "multimarker",
     "x": 2615.4,
     "y": 1086.6
    },
-   "169": {
+   "170": {
     "node_type": "midmarker",
     "x": 4432.5,
     "y": 1010.2
    },
-   "170": {
+   "171": {
     "node_type": "multimarker",
     "x": 4412.8,
     "y": 1013.6
    },
-   "171": {
+   "172": {
     "node_type": "multimarker",
     "x": 4452.2,
     "y": 1006.8
    },
-   "180": {
+   "181": {
     "node_type": "midmarker",
     "x": 4232.5,
     "y": 1212.3
    },
-   "181": {
+   "182": {
     "node_type": "multimarker",
     "x": 4214.2,
     "y": 1220.3
    },
-   "182": {
+   "183": {
     "node_type": "multimarker",
     "x": 4250.8,
     "y": 1204.3
    },
-   "191": {
+   "192": {
     "node_type": "midmarker",
     "x": 4575.0,
     "y": 1375.2
    },
-   "192": {
-    "node_type": "multimarker",
-    "x": 4571.1,
-    "y": 1394.8
-   },
    "193": {
     "node_type": "multimarker",
-    "x": 4578.9,
-    "y": 1355.6
+    "x": 4562.1,
+    "y": 1390.5
    },
-   "201": {
+   "194": {
+    "node_type": "multimarker",
+    "x": 4587.9,
+    "y": 1359.9
+   },
+   "203": {
     "node_type": "midmarker",
     "x": 4897.0,
     "y": 1575.2
    },
-   "202": {
+   "204": {
     "node_type": "multimarker",
     "x": 4904.5,
     "y": 1556.6
    },
-   "203": {
+   "205": {
     "node_type": "multimarker",
     "x": 4889.5,
     "y": 1593.8
    },
-   "211": {
+   "213": {
     "node_type": "midmarker",
     "x": 4897.0,
     "y": 1121.5
    },
-   "212": {
+   "214": {
     "node_type": "multimarker",
     "x": 4897.0,
     "y": 1101.5
    },
-   "213": {
+   "215": {
     "node_type": "multimarker",
     "x": 4897.0,
     "y": 1141.5
    },
-   "219": {
+   "221": {
     "node_type": "midmarker",
     "x": 4232.5,
     "y": 810.2
    },
-   "220": {
+   "222": {
     "node_type": "multimarker",
     "x": 4232.5,
     "y": 830.2
    },
-   "221": {
+   "223": {
     "node_type": "multimarker",
     "x": 4232.5,
     "y": 790.2
    },
-   "231": {
+   "233": {
     "node_type": "midmarker",
     "x": 2845.9,
     "y": 1400.9
    },
-   "232": {
+   "234": {
     "node_type": "multimarker",
     "x": 2849.7,
     "y": 1381.3
    },
-   "233": {
+   "235": {
     "node_type": "multimarker",
     "x": 2842.1,
     "y": 1420.5
    },
-   "240": {
+   "242": {
     "node_type": "midmarker",
     "x": 3882.5,
     "y": 1010.2
    },
-   "241": {
+   "243": {
     "node_type": "multimarker",
     "x": 3902.4,
     "y": 1012.6
    },
-   "242": {
+   "244": {
     "node_type": "multimarker",
     "x": 3862.6,
     "y": 1007.8
    },
-   "250": {
+   "252": {
     "node_type": "midmarker",
     "x": 4394.7,
     "y": 1951.2
    },
-   "251": {
+   "253": {
     "node_type": "multimarker",
     "x": 4414.7,
     "y": 1951.2
    },
-   "252": {
+   "254": {
     "node_type": "multimarker",
     "x": 4374.7,
     "y": 1951.2
    },
-   "260": {
+   "262": {
     "node_type": "midmarker",
     "x": 3319.2,
     "y": 1014.8
    },
-   "261": {
+   "263": {
     "node_type": "multimarker",
     "x": 3337.4,
     "y": 1006.6
    },
-   "262": {
+   "264": {
     "node_type": "multimarker",
     "x": 3301.0,
     "y": 1023.0
    },
-   "270": {
+   "272": {
     "node_type": "midmarker",
     "x": 4232.5,
     "y": 1575.2
    },
-   "271": {
+   "273": {
     "node_type": "multimarker",
     "x": 4223.2,
     "y": 1592.9
    },
-   "272": {
+   "274": {
     "node_type": "multimarker",
     "x": 4241.8,
     "y": 1557.5
    },
-   "280": {
+   "282": {
     "node_type": "midmarker",
     "x": 2845.9,
     "y": 1014.8
    },
-   "281": {
+   "283": {
     "node_type": "multimarker",
     "x": 2864.9,
     "y": 1008.6
    },
-   "282": {
+   "284": {
     "node_type": "multimarker",
     "x": 2826.9,
     "y": 1021.0
    },
-   "290": {
+   "292": {
     "node_type": "midmarker",
     "x": 3573.7,
     "y": 1172.2
    },
-   "291": {
+   "293": {
     "node_type": "multimarker",
     "x": 3578.6,
     "y": 1191.6
    },
-   "292": {
+   "294": {
     "node_type": "multimarker",
     "x": 3568.8,
     "y": 1152.8
    },
-   "300": {
+   "302": {
     "node_type": "midmarker",
     "x": 3573.7,
     "y": 1499.2
    },
-   "301": {
+   "303": {
     "node_type": "multimarker",
     "x": 3589.1,
     "y": 1512.0
    },
-   "302": {
+   "304": {
     "node_type": "multimarker",
     "x": 3558.3,
     "y": 1486.4
    },
-   "310": {
+   "312": {
     "node_type": "midmarker",
     "x": 3573.7,
     "y": 1808.1
    },
-   "311": {
+   "313": {
     "node_type": "multimarker",
     "x": 3580.3,
     "y": 1827.0
    },
-   "312": {
+   "314": {
     "node_type": "multimarker",
     "x": 3567.1,
     "y": 1789.2
    },
-   "320": {
+   "322": {
     "node_type": "midmarker",
     "x": 5546.4,
     "y": 836.1
    },
-   "321": {
+   "323": {
     "node_type": "multimarker",
     "x": 5555.4,
     "y": 818.3
    },
-   "322": {
+   "324": {
     "node_type": "multimarker",
     "x": 5537.4,
     "y": 853.9
    },
-   "330": {
+   "332": {
     "node_type": "midmarker",
     "x": 3327.3,
     "y": 1977.9
    },
-   "331": {
+   "333": {
     "node_type": "multimarker",
     "x": 3308.6,
     "y": 1985.0
    },
-   "332": {
+   "334": {
     "node_type": "multimarker",
     "x": 3346.0,
     "y": 1970.8
    },
-   "340": {
+   "342": {
     "node_type": "midmarker",
     "x": 533.4,
     "y": 1568.4
    },
-   "341": {
+   "343": {
     "node_type": "multimarker",
     "x": 533.4,
     "y": 1548.4
    },
-   "342": {
+   "344": {
     "node_type": "multimarker",
     "x": 533.4,
     "y": 1588.4
    },
-   "350": {
+   "352": {
     "node_type": "midmarker",
     "x": 1974.8,
     "y": 807.8
    },
-   "351": {
+   "353": {
     "node_type": "multimarker",
     "x": 1994.8,
     "y": 807.8
    },
-   "352": {
+   "354": {
     "node_type": "multimarker",
     "x": 1954.8,
     "y": 807.8
    },
-   "360": {
+   "362": {
     "node_type": "midmarker",
     "x": 1981.9,
     "y": 1732.1
    },
-   "361": {
+   "363": {
     "node_type": "multimarker",
     "x": 2001.7,
     "y": 1729.5
    },
-   "362": {
+   "364": {
     "node_type": "multimarker",
     "x": 1962.1,
     "y": 1734.7
    },
-   "369": {
+   "371": {
     "node_type": "midmarker",
     "x": 1568.8,
     "y": 1462.0
    },
-   "370": {
+   "372": {
     "node_type": "multimarker",
     "x": 1548.8,
     "y": 1462.0
    },
-   "371": {
+   "373": {
     "node_type": "multimarker",
     "x": 1588.8,
     "y": 1462.0
    },
-   "379": {
+   "381": {
     "node_type": "midmarker",
     "x": 1138.7,
     "y": 1134.4
    },
-   "380": {
+   "382": {
     "node_type": "multimarker",
     "x": 1118.7,
     "y": 1134.4
    },
-   "381": {
+   "383": {
     "node_type": "multimarker",
     "x": 1158.7,
     "y": 1134.4
    },
-   "389": {
+   "391": {
     "node_type": "midmarker",
     "x": 947.8,
     "y": 1461.2
    },
-   "390": {
+   "392": {
     "node_type": "multimarker",
     "x": 927.8,
     "y": 1462.4
    },
-   "391": {
+   "393": {
     "node_type": "multimarker",
     "x": 967.8,
     "y": 1460.0
    },
-   "400": {
+   "402": {
     "node_type": "midmarker",
     "x": 1561.9,
     "y": 1134.4
    },
-   "401": {
+   "403": {
     "node_type": "multimarker",
     "x": 1541.9,
     "y": 1134.4
    },
-   "402": {
+   "404": {
     "node_type": "multimarker",
     "x": 1581.9,
     "y": 1134.4
    },
-   "410": {
+   "412": {
     "node_type": "midmarker",
     "x": 801.8,
     "y": 1735.8
    },
-   "411": {
+   "413": {
     "node_type": "multimarker",
     "x": 781.8,
     "y": 1735.8
    },
-   "412": {
+   "414": {
     "node_type": "multimarker",
     "x": 821.8,
     "y": 1735.8
    },
-   "420": {
+   "422": {
     "node_type": "midmarker",
     "x": 591.3,
     "y": 1134.4
    },
-   "421": {
+   "423": {
     "node_type": "multimarker",
     "x": 571.6,
     "y": 1131.2
    },
-   "422": {
+   "424": {
     "node_type": "multimarker",
     "x": 611.0,
     "y": 1137.6
    },
-   "429": {
+   "431": {
     "node_type": "midmarker",
     "x": 1138.7,
     "y": 807.8
    },
-   "430": {
+   "432": {
     "node_type": "multimarker",
     "x": 1158.7,
     "y": 807.8
    },
-   "431": {
+   "433": {
     "node_type": "multimarker",
     "x": 1118.7,
     "y": 807.8
    },
-   "439": {
+   "441": {
     "node_type": "midmarker",
     "x": 1974.8,
     "y": 1134.4
    },
-   "440": {
+   "442": {
     "node_type": "multimarker",
     "x": 1954.8,
     "y": 1134.4
    },
-   "441": {
+   "443": {
     "node_type": "multimarker",
     "x": 1994.8,
     "y": 1134.4
    },
-   "449": {
+   "451": {
     "node_type": "midmarker",
     "x": 1561.9,
     "y": 807.8
    },
-   "450": {
+   "452": {
     "node_type": "multimarker",
     "x": 1581.9,
     "y": 807.8
    },
-   "451": {
+   "453": {
     "node_type": "multimarker",
     "x": 1541.9,
     "y": 807.8
    },
-   "459": {
+   "461": {
     "node_type": "midmarker",
     "x": 1979.4,
     "y": 1462.0
    },
-   "460": {
+   "462": {
     "node_type": "multimarker",
     "x": 1959.4,
     "y": 1462.0
    },
-   "461": {
+   "463": {
     "node_type": "multimarker",
     "x": 1999.4,
     "y": 1462.0
    },
-   "469": {
+   "471": {
     "node_type": "midmarker",
     "x": 744.8,
     "y": 807.8
    },
-   "470": {
+   "472": {
     "node_type": "multimarker",
     "x": 764.8,
     "y": 807.8
    },
-   "471": {
+   "473": {
     "node_type": "multimarker",
     "x": 724.8,
     "y": 807.8
    }
   },
   "text_labels": {
-   "479": {
+   "481": {
     "text": "Lysosome",
     "x": 5309.6,
     "y": 624.2
    },
-   "480": {
+   "482": {
     "text": "Cytosol",
     "x": 2462.3,
     "y": 620.0
    },
-   "481": {
+   "483": {
     "text": "Extracellular",
     "x": 350.1,
     "y": 620.4
    },
-   "482": {
+   "484": {
     "text": "Starch and sucrose metabolism",
     "x": 2723.4,
     "y": 364.5

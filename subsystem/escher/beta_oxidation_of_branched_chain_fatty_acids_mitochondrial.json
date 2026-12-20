@@ -1,8 +1,8 @@
 [
  {
-  "map_name": "Beta oxidation of branched-chain fatty acids (mitochondrial) (Human-GEM 2.1.1)",
+  "map_name": "Beta oxidation of branched-chain fatty acids (mitochondrial) (Human-GEM 2.2.0)",
   "map_id": "beta_oxidation_of_branched_chain_fatty_acids_mitochondrial",
-  "map_description": "Beta oxidation of branched-chain fatty acids (mitochondrial): a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Beta oxidation of branched-chain fatty acids (mitochondrial): a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
@@ -14,7 +14,7 @@
     "reversibility": false,
     "label_x": 1047.2,
     "label_y": 991.6,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
@@ -23,6 +23,10 @@
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
+     },
+     {
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      },
      {
       "bigg_id": "ENSG00000138796",
@@ -176,7 +180,7 @@
     "reversibility": false,
     "label_x": 608.1,
     "label_y": 1024.6,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000167315",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -318,7 +322,7 @@
     "reversibility": false,
     "label_x": 1540.8,
     "label_y": 1455.3,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
@@ -327,6 +331,10 @@
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
+     },
+     {
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      },
      {
       "bigg_id": "ENSG00000138796",
@@ -406,7 +414,7 @@
     "reversibility": false,
     "label_x": 2017.9,
     "label_y": 1387.3,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000167315",
     "genes": [
      {
       "bigg_id": "ENSG00000084754",
@@ -482,21 +490,13 @@
     "name": "acetyl-CoA C-acyltransferase (3-oxo-(2S)-methylisocapryloyl-CoA)",
     "bigg_id": "MAR03530",
     "reversibility": false,
-    "label_x": 2477.8,
-    "label_y": 991.6,
-    "gene_reaction_rule": "ENSG00000084754 and ENSG00000138029 and ENSG00000167315",
+    "label_x": 2491.9,
+    "label_y": 969.6,
+    "gene_reaction_rule": "ENSG00000075239",
     "genes": [
      {
-      "bigg_id": "ENSG00000084754",
-      "name": "HADHA"
-     },
-     {
-      "bigg_id": "ENSG00000138029",
-      "name": "HADHB"
-     },
-     {
-      "bigg_id": "ENSG00000167315",
-      "name": "ACAA2"
+      "bigg_id": "ENSG00000075239",
+      "name": "ACAT1"
      }
     ],
     "metabolites": [
@@ -884,7 +884,7 @@
     "reversibility": false,
     "label_x": 2980.0,
     "label_y": 781.1,
-    "gene_reaction_rule": "ENSG00000072506 and ENSG00000084754 and ENSG00000138796",
+    "gene_reaction_rule": "(ENSG00000084754 and ENSG00000138029) or ENSG00000138796 or ENSG00000072506",
     "genes": [
      {
       "bigg_id": "ENSG00000072506",
@@ -893,6 +893,10 @@
      {
       "bigg_id": "ENSG00000084754",
       "name": "HADHA"
+     },
+     {
+      "bigg_id": "ENSG00000138029",
+      "name": "HADHB"
      },
      {
       "bigg_id": "ENSG00000138796",

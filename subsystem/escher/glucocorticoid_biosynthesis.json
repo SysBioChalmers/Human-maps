@@ -1,15 +1,15 @@
 [
  {
-  "map_name": "Glucocorticoid biosynthesis (Human-GEM 2.1.1)",
+  "map_name": "Glucocorticoid biosynthesis (Human-GEM 2.2.0)",
   "map_id": "glucocorticoid_biosynthesis",
-  "map_description": "Glucocorticoid biosynthesis: a Metabolic Atlas map of Human-GEM 2.1.1, converted from its SVG map. Its labels are placed for descriptive names.",
+  "map_description": "Glucocorticoid biosynthesis: a Metabolic Atlas map of Human-GEM 2.2.0, converted from its SVG map. Its labels are placed for descriptive names.",
   "homepage": "https://escher.github.io",
   "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
  },
  {
   "reactions": {
    "76": {
-    "name": "cytochrome P450 (progesterone)",
+    "name": "cytochrome P450 (progesterone to 17alpha-hydroxyprogesterone)",
     "bigg_id": "MAR01981",
     "reversibility": false,
     "label_x": 1615.3,
@@ -367,11 +367,11 @@
     }
    },
    "122": {
-    "name": "cytochrome P450 (17alpha-hydroxyprogesterone)",
+    "name": "cytochrome P450 (17alpha-hydroxyprogesterone to 4-androstene-3,17-dione)",
     "bigg_id": "MAR01985",
     "reversibility": false,
     "label_x": 1625.3,
-    "label_y": 898.3,
+    "label_y": 684.8,
     "gene_reaction_rule": "ENSG00000148795",
     "genes": [
      {
@@ -695,7 +695,7 @@
     }
    },
    "162": {
-    "name": "cytochrome P450 (17alpha-hydroxyprogesterone)",
+    "name": "cytochrome P450 (17alpha-hydroxyprogesterone to 11-deoxycortisol)",
     "bigg_id": "MAR01988",
     "reversibility": false,
     "label_x": 1661.2,
@@ -795,7 +795,7 @@
     }
    },
    "176": {
-    "name": "steroid 11beta-monooxygenase (cortisol)",
+    "name": "steroid 17,20-lyase (cortisol)",
     "bigg_id": "MAR01999",
     "reversibility": false,
     "label_x": 1080.9,
@@ -917,9 +917,9 @@
     }
    },
    "189": {
-    "name": "cytochrome P450 (17alpha-hydroxyprogesterone)",
+    "name": "cytochrome P450 (17alpha-hydroxyprogesterone to 4-androstene-3,17-dione)",
     "bigg_id": "MAR01987",
-    "reversibility": true,
+    "reversibility": false,
     "label_x": 2347.8,
     "label_y": 916.2,
     "gene_reaction_rule": "ENSG00000148795",
